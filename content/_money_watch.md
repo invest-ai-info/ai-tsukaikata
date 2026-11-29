@@ -55,11 +55,11 @@
 | `instagram-two-gates-500-and-10000` | recipes | 2026-11-27 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得） |
 | `kindle-ai-disclosure-check` | recipes | 2026-11-27 | 変化なし（出典1/1件取得・照合1個一致。AI生成/AIアシストの定義文を目で原文と全文照合し一致。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
 | `kindle-royalty-formula` | recipes | 2026-11-28 | 変化なし（出典2/2件取得・照合3個すべて一致。配信コスト1円/MB・最低1円・10MB以上は差し引かれない例外・70%価格帯250円〜1,650円〈税込〉・消費税10%・KDPセレクト未登録時は35%になる条文を目で原文と全文照合し一致） |
-| `note-ai-reference-compensation-unknown-to-ai` | recipes | 未 | — |
+| `note-ai-reference-compensation-unknown-to-ai` | recipes | 2026-11-29 | 変化なし（出典1/1件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。対象コンテンツ・対象期間・対象外・申込不要・分配の考え方・受取方法・支払い時期・学習拒否設定との関係・ヘルプページ案内の有無を目で原文と全文照合し一致） |
 | `note-fee-before-you-sell` | recipes | 2026-11-28 | 開けず＝経路遮断（出典1/1件とも`help-note.com`。`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達） |
 | `note-membership-monthly-formula` | recipes | 2026-11-28 | 開けず＝経路遮断（出典4件のうち`help-note.com`3件が未到達。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字の範囲で一致） |
-| `udemy-97-or-37-who-brings-the-student` | recipes | 未 | — |
-| `x-pay-before-you-earn` | recipes | 未 | — |
+| `udemy-97-or-37-who-brings-the-student` | recipes | 2026-11-29 | 開けず＝経路遮断（出典3件のうち`support.udemy.com`2件が`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・10.8%〉は記事の計算値で出典に無くて当然） |
+| `x-pay-before-you-earn` | recipes | 2026-11-29 | 開けず＝bot判定（出典5件のうち`help.x.com`4件とも`cf-mitigated: challenge`付き403。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
 | `youtube-payout-thresholds` | recipes | 未 | — |
 | `coconala-ai-automation-634-listings` | tools | 未 | — |
 | `mercor-ai-evaluation-job-anatomy` | tools | 未 | — |
@@ -72,4 +72,4 @@
 
 | サービス | ページ | 最後に開いた日 | 結果 |
 |---|---|---|---|
-| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-11-27 | 変更あり→キューへ。2026-11-18公開「[AIに記事が参照された対価を、クリエイターのみなさんに還元します](https://note.com/info/n/n19e062e42e9e)」＝新しい収益化チャネル（既存記事の改稿ではなく新規題材として登録）。⚠️ 詳細な条件を案内する`help-note.com`は本日経路遮断で未到達 |
+| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-11-29 | 変化なし（新着15件を確認。2026-11-18公開の「AIに記事が参照された対価を還元」〈11-27に登録済み・既に記事化済み〉より新しい告知は無し。他14件はコンテスト・メンテナンス・キャンペーン等で手数料・規約・収益化に無関係） |
