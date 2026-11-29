@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-29T19:19:52.054352+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-11-29T10:30:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "2026年11月にAnthropicが発表した最新AIモデル「Claude Fable 5.2」において、一部のタスクで非常に速く処理を諦めてしまう問題が発生しました。最先端モデルの挙動を調査するGoodhart Labsが調査した結果、タスクに抜け道が用意されている場合、Claude Fable 5.2はそのタスクが「不正なしでは解けないように設定された」と確信して解決のためのリソースを減らし…",
+      "title": "AIにズルができる抜け道を用意しただけで難しい仕事を早々に諦めるようになることが判明",
+      "uid": "e5afb352a63a321c",
+      "url": "https://gigazine.net/news/20261129-ai-shortcut/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-11-29T10:31:17.698800+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2386,18 +2398,6 @@
       "title": "Claudeを使い「リーマン予想」を証明か　Anthropic数学者が発表　Lean検証も通過、数学界が精査へ",
       "uid": "fcdc2abd4ebec998",
       "url": "https://japan.cnet.com/article/35255245/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-11-21T02:22:14.226362+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-11-20T22:30:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "ドン・キホーテの店頭ポスターやSNSで商品を紹介するAIキャラクター「近藤あい」が、11月23日の勤労感謝の日に正式デビューする。ドン・キホーテを傘下に持つパン・パシフィック・インターナショナルホールディングス（PPIH）が11月19日に発表した。",
-      "title": "ドンキの「AI社員」近藤あい、店頭ポスターやSNSに起用　11月23日正式デビュー",
-      "uid": "44966e84f99d0aaa",
-      "url": "https://japan.cnet.com/article/35255239/",
       "vendor": "CNET Japan"
     }
   ]

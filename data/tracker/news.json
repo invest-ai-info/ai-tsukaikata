@@ -6183,18 +6183,6 @@
       "uid": "f0394e146fe2c31e",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.252",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-08-31T23:53:13.286183+00:00",
-      "importance": "minor",
-      "label": "Anthropic 公式ニュース",
-      "published": "2026-08-31T15:00:00+00:00",
-      "source_id": "anthropic-news",
-      "summary": "",
-      "title": "Improving our alignment and security efforts",
-      "uid": "37ceb0820d3e35d8",
-      "url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
-      "vendor": "Anthropic"
     }
   ]
 }
