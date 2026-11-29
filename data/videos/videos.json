@@ -1712,39 +1712,462 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-11-29T13:01:22.339415+00:00"
+  },
+  {
+   "video_id": "OHyFwTDHeyE",
+   "title": "【喋るだけで仕事が進む❗️】AIに仕事を任せて大金を稼ぐ人の作業環境を完全暴露❗️【チャットGPT】【Claude】【AI副業】",
+   "url": "https://www.youtube.com/watch?v=OHyFwTDHeyE",
+   "published": "2026-11-28T11:00:07+00:00",
+   "channel_key": "abemutsuki",
+   "channel_name": "あべむつき【ラッキーマイン】",
+   "default_category": "earn",
+   "description": "【PR】提供：LiberNovo（リベルノヴォ）\n\n━━━━━━━━━━━━━\nLiberNovoのブラックフライデー、ついに開幕！\n最大43％OFFの本番セール開催中\n━━━━━━━━━━━━━\n■ LiberNovo Omni Pro\n詳細はこちら：\nhttps://bit.ly/4zsgKn8\n\n■ ブラックフライデー本番セール開催中🎁\n2026年11月27日（金）0:00〜12月7日（月）23:59まで、最大43%OFF。\nさらに、ご注文金額に応じた限定ギフトや、ポイント3倍の特典も！\n\nまた、\n・LiberNovo Omni SE\n・LiberNovo Omni Gen\n・LiberNovo Maxis Airflow\nなども販売しておりますので、ぜひあわせてご覧ください。\n\n■ 展示体験店舗一覧\nhttps://jp.libernovo.com/pages/where-to-buy\n\n■ 保証・30日返品の条件\nhttps://jp.libernovo.com/pages/warranty-policy\n\n動画で紹介した椅子：LiberNovo Omni（リベルノヴォ オムニ）Pro\n（LiberNovo電動ワークチェア／LiberNovo動的エルゴノミクスチェア）\n\n*🎁10万部突破のベストセラー、無料で立ち読み版はコチラ‼️📖*\n👇️下記URLから専用のLINEに友だち追加して、無料立ち読み版をお受け取りください👇️https://ibosalon.com/abe99\n\n*❇️書籍『2ヶ月で月30万円を実現する 超初心者でも稼げるAI活用法』ご購入はコチラ‼️❇️*\nhttps://amzn.to/421Bp4p\n\n*⚠️今回の動画の特典‼️絶対に受け取ってください⚠️*\nこの動画に出てきた物を、買った順番と大体の値段つきで1枚にまとめた「僕の作業環境の全部リスト」を無料でプレゼント中です‼️\n👇下記URLをタップして専用のLINEに友だち追加してください👇\nhttps://ibosalon.com/abe99\n※過去の動画の特典・AI副業スタートダッシュ特典（33ページ）も、同じLINEで全部まとめて受け取れます。\n\nまた、全ての動画特典をまとめたものも同じLINEで無料プレゼント中です‼️\nhttps://ibosalon.com/abe99\n\n*期間限定⚠️noteマガジン6ヶ月無料クーポン配布中🔥*\nあべむつきのAI活用法noteマガジン6ヶ月無料購読はクーポンコードをコピーして下記URLからお申し込みください❗️*\n👇\nhttps://note.com/belnon/m/m6d89446ee1c0\n\n*期間限定⚠️6ヶ月無料クーポンコードはコチラ*\n69c2thJz8Vmo\n※初月無料＋6ヶ月無料で、7ヶ月間無料になります。\n\n*あべむつきのInstagramはこちら❗️*\n👇\nhttps://www.instagram.com/abe_chatgpt/\n\n*オンラインサロンあべラボはコチラ*\n👇\nhttps://abe-labo.biz/pages/landing/\n\n【コラボ依頼・企業案件等お仕事のご依頼は下記メールアドレスまたはXやInstagramのDMまで】\n\nメールアドレス\nryoyabe1995@gmail.com\n\nあべむつき X\nhttps://twitter.com/abe_belnon\n\n#お金を稼ぐ方法 #AI副業 #ラッキーマイン",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "_fVvOtJq36Q",
+   "title": "【AIに丸投げ】Claude Codeでスキマ時間で月10万以上目指せる在宅ワークを３つ厳選して紹介しちゃいます！【在宅副業】【AI副業】",
+   "url": "https://www.youtube.com/watch?v=_fVvOtJq36Q",
+   "published": "2026-11-29T11:00:01+00:00",
+   "channel_key": "yura",
+   "channel_name": "ゆら【在宅ワーク・AI副業でマイホームを目指す2児ママ】",
+   "default_category": "earn",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "Claude Codeを活用して月10万円以上を目指す在宅ワークとして、Threads×楽天アフィリ、note、インスタの3つを紹介している。",
+    "Claude Codeを用いてSNSやnoteのリサーチ、本文作成、画像や動画台本の作成などを半自動化する手順を実演している。",
+    "副業を継続するためには作業をAIに任せて資産化することや、相談できる環境に身を置くことが重要だと説明している。"
+   ],
+   "for_whom": "スキマ時間を活かしてAIを使った在宅副業を始めたい人",
+   "caution": "動画内で示される月数十万円といった収益例は投稿者の主張であり個人差があります。また、特典の配布や特別企画への参加案内として公式LINEへの登録や個別相談会へ誘導しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-11-29T13:11:12.369146+00:00"
+  },
+  {
+   "video_id": "LRCei6g0XF4",
+   "title": "【2027年版】これからAI副業で稼ぎ続けたいなら、正直これ一択やで！",
+   "url": "https://www.youtube.com/watch?v=LRCei6g0XF4",
+   "published": "2026-11-21T11:00:07+00:00",
+   "channel_key": "yura",
+   "channel_name": "ゆら【在宅ワーク・AI副業でマイホームを目指す2児ママ】",
+   "default_category": "earn",
+   "description": "#AI副業 #在宅ワーク #在宅副業\n ▽概要欄はこちらです▽\n\n動画を見ていただきありがとうございます！✨\n一歩踏み出すきっかけになれば嬉しいです🥹\n\n動画でお伝えした\nゆら公式LINEはこちらです👇\nhttps://utage-system.com/line/open/DiKlWtTBWHQ1?mtid=N0x1dkOvpgT0\n\nどうしてもコメントでの特典配布が間に合わないので、\n公式LINEでの特典配布とさせていただいております😌\n\n何かご質問や相談がありましたらお気軽にご連絡ください！\n（返信は遅くなることがあります）\n\nまた、ご希望の方にはYouTubeでは話し切れないAI副業＆在宅ワークの特別企画をご案内します！\n「興味あり」をタップしてくださいね！\n\n※「興味なし」をタップされた方には基本的には配信を行いませんのでご安心ください。\n\n#AI #AI副業 #在宅ワーク #在宅副業 #主婦 #ママ #副業",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "PL0YuDLKea8",
+   "title": "【スマホ×PIXTA】アルバムの趣味写真を売って月24万！？最初の40枚は売上0円だった42歳が直した\"たった1つの名前\"とは？初心者向けに完全解説【おすすめ 副業】【AI副業】【ChatGPT】",
+   "url": "https://www.youtube.com/watch?v=PL0YuDLKea8",
+   "published": "2026-11-29T10:00:05+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "PIXTAなどのストックフォトサイトで、趣味で撮った写真を販売して収益化する副業の流れを解説している。",
+    "ChatGPTに写真を読み込ませて検索用タグを生成させ、不正確な名称を自分の知識で修正して登録する手法を紹介している。",
+    "PIXTAでの販売手順に加え、Adobe Stockなど複数のサイトへ展開して継続的な収益化を目指す方法を説明している。"
+   ],
+   "for_whom": "スマホに趣味の写真がたくさんあり、ChatGPTを活用してストックフォト副業を始めてみたい人",
+   "caution": "動画内では半年で月24万円を達成した事例が紹介されていますが、再現性には個人差があります。また、特典配布を名目とした公式LINEへの誘導が行われています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-11-29T13:11:12.369146+00:00"
+  },
+  {
+   "video_id": "6DWOJzqMFt8",
+   "title": "【AI×Spotify】音楽経験ゼロ48歳が曲配信で月15万！？4曲出して収益0円だったのにSunoへの\"たった1つの頼み方\"で聴かれ始めた理由と\"雪の夜の古民家\"の曲作りを完全解説【おすすめ 副業】",
+   "url": "https://www.youtube.com/watch?v=6DWOJzqMFt8",
+   "published": "2026-11-26T10:00:14+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "description": "✅鈴木宗久【公式LINE】\nhttps://ialoop.net/lineadd?ap=pIgzcOgIq9\n\n◆◇◆ 今回の動画は… ◆◇◆\nChatGPTとSunoを使って音楽を作り、Spotifyで収益化を目指す方法をご紹介します🎹\n\n楽器が弾けなくても、楽譜が読めなくても、音楽制作の経験がなくても大丈夫👍\n曲のテーマになるのは、あなた自身の思い出です✨\n\n子どものころに過ごした祖父母の家や、懐かしい田舎の風景🖼\nそんな記憶に残る景色を、AIを使って1曲の音楽に変えていきます🎶\n\n今回取り上げるのは、雪の夜、古民家の囲炉裏端で読書をする時間に流すピアノ曲♩\n\nChatGPTで曲のテーマを決め、Sunoにお願いするだけで音楽が完成します🎵\n\nさらに、ジャケット画像もAIで作成🖼\n\n完成した曲は、DistroKidを通じてSpotifyへ配信します🎧\n\n一度配信した曲は、その後も聴かれることで収益につながる可能性があります💡\nただ曲を作るだけではなく、どんな曲が繰り返し聴かれるのかも重要なポイント✏️\n\n今回は、半年で月約15万円の収益につながった48歳男性の事例もご紹介しました👱‍♂️\n\n曲の作り方から配信方法、聴いてもらうための工夫まで、実際の画面を交えながら解説しています📢\n\nあなたの思い出が、世界の誰かの大切な時間に寄り添う音楽になるかもしれません🌿\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼\n【公式SNS】\nLINE ID：https://ialoop.net/lineadd?ap=pIgzcOgIq9\n\nX ID：＠suzukimunehisa\nhttps://x.com/suzukimunehisa\n\nInstagram ID：suzukimunehisa017526\nhttps://www.instagram.com/suzukimunehisa017526/\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\nタイムテーブル\n00:00 楽譜を読めない方でも音楽で収益化！？\n06:21 STEP1：ChatGPTで、曲のテーマと聴く場面を決める\n08:41 STEP2：Sunoで1曲作って、出す前に聴いて確かめる\n12:36 STEP3：ChatGPTで、ジャケット画像を作る\n14:10 STEP4：DistroKidに登録して、曲を預ける \n16:13 STEP5：Spotifyへの配信を申請し、聴かれ方を見る\n18:25 最後に\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\n【関連動画】\nほなみ【在宅ワーク・副業のトリセツ】\nAIでズルい稼ぎ方ができる！まだ知られていない穴場の在宅副業3選\nhttps://www.youtube.com/watch?v=Ni9oBLODSnk&t=215s\n\nClaudeを使えば苦労しない | フィアナ\n【AI時代の稼ぎ方】今ガチで稼げる最新AI副業はこれ｜AI歴13年のプロが初心者でもできる稼ぎ方を徹底解説\nhttps://www.youtube.com/watch?v=OY9x36Q47Gs&t=36s\n\nゆら【在宅ワーク・AI副業でマイホームを目指す2児ママ】\n【完全実録】2児ワンオペ限界ママが1日30分AI使って月30万以上。実際の手順や収益化のやり方を全部公開するよ！【AI副業】\nhttps://www.youtube.com/watch?v=agDMOLMUJ5c&t=20s\n\nあべむつ",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "oPco_540cmQ",
+   "title": "【スマホでOK】最新AI「Muse」を使った作業で月8万！ココナラで受注！寝る前に頼めば朝には仕事が進む！？収益化方法を初心者向けに完全解説【おすすめ 副業】",
+   "url": "https://www.youtube.com/watch?v=oPco_540cmQ",
+   "published": "2026-11-24T10:26:34+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "description": "✅鈴木宗久【公式LINE】\nhttps://ialoop.net/lineadd?ap=ZDnxRiDcf9\n\n◆◇◆ 今回の動画は… ◆◇◆\nMetaの最新AI「Muse」を使って、スマホから収入につなげる新しい方法をご紹介します📱\n\nMuseは、お願いした調べ物や写真加工を、自分の代わりに進めてくれるAI🤖\n\n例えば、条件に合うお店を20件探して、一覧表にまとめる仕事💡\n\nこの作業をココナラで販売すると、1件4,000円。手数料を引いて約3,120円が手元に残ります💰\n\nさらに、商品写真の背景を整える代行なら、3枚5,000円で手取り約3,900円✨\n\n実際に61歳の島田さんは、この2つの仕事を組み合わせ、1か月で約8万円の手取り収入につなげました🎉\n\nしかもMuseなら、寝る前に作業を予約して、翌朝から調べ物を進めてもらうことも可能✏️\n\nもちろん、AIが集めた情報や加工した写真は、自分の目で確認することが大切です👍\n\n動画では、Museの始め方から具体的な指示の出し方、ココナラへの出品・納品まで実際の画面で解説しています💡\n\n特別な資格や難しい技術よりも大切なのは、誰かが困っている作業を見つけること🔎\n\n「AIを使って収入を増やしたいけど、何から始めればいいか分からない」\nそんな方にこそ、ぜひ最後までご覧いただきたい内容です😊\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼\n【公式SNS】\nLINE ID：https://ialoop.net/lineadd?ap=ZDnxRiDcf9\n\nX ID：＠suzukimunehisa\nhttps://x.com/suzukimunehisa\n\nInstagram ID：suzukimunehisa017526\nhttps://www.instagram.com/suzukimunehisa017526/\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\nタイムテーブル\n\n最新AI Museを使った副業で、スマホだけで月8万円の収入を得る方法を解説します。寝る前の予約作業で朝には仕事が完了する仕組みです。\n\n今回の動画では、Metaの新しいAIツールであるMuseを活用し、人から依頼された調べ物や写真加工を効率的にこなす手順を紹介します。実際に61歳の男性がこの方法を取り入れ、ココナラで受注を重ねて収益化に成功しました。AI副業を始めたいけれど何から手をつければ良いか迷っている方へ、具体的な指示の出し方や納品までの流れを実演しています。\n\n特別なスキルがなくても、誰かの困りごとを解決する作業を見つけることが収入への近道です。AIを単なるツールとして使うだけでなく、実際の業務でどのように役立てるかを学びましょう。中高年副業としても取り組みやすく、隙間時間を活用して老後資金の足しにしたい方にも最適です。\n\n今後もAIを活用した収益化のヒントを配信しますので、ぜひチャンネル登録をして最新情報をチェックしてください。Museを使ってどんな仕事に挑戦してみたいか、コメント欄で教えてください。\n\n00:00 最新AImuseで誰よりも早く収益化!!\n05:41 STEP1：Museでできることを知る\n10:48 STEP2：お店を20件探して、一覧表にまとめる\n14:23 STEP3：商品写真を、販売用に仕上げる\n16:57 STEP4：ココナラに出品して、納品する\n18:54 最後に\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "lYogaOUMT-M",
+   "title": "【動くLINEスタンプ販売】言葉と動きを選ぶだけで月11万！？「返信不要です」が最初は5セットだった45歳が直した\"たった1か所\"とは？初心者向け完全解説【おすすめ副業】【AI副業】",
+   "url": "https://www.youtube.com/watch?v=lYogaOUMT-M",
+   "published": "2026-11-22T10:00:38+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "description": "✅鈴木宗久【公式LINE】\nhttps://ialoop.net/lineadd?ap=jXjb042SsR\n\n◆◇◆ 今回の動画は… ◆◇◆\nChatGPTを使って「動くLINEスタンプ」を作り、販売する方法をご紹介します🐰\n\n絵が描けなくても、難しい編集技術がなくても大丈夫👍\n\n普段LINEで使っている何気ない一言が、収入につながるかもしれません💡\n\n今回登場するのは、測量の仕事をしている45歳の矢島さん👱‍♂️\n\n以前は休日に単発のアルバイトをしていましたが、本業が忙しくなり続けられなくなってしまいました💦\n\nそこで始めたのが、ChatGPTで作る「動くLINEスタンプ」の販売📱\n\n「返信不要です」「急ぎません」など、相手を気づかう言葉を、かわいいうさぎの動きと組み合わせて商品に✨\n\nところが、最初の1か月で売れたのはわずか5セット…🤔\n\nそんなとき、娘さんの何気ない一言が大きな転機になります✨\n\nある部分を直したことで少しずつ売れ始め、半年後には月11万円ほどの収益に💰\n\n動画では、売れなかった原因と改善のポイントはもちろん、ChatGPTでキャラクターを作り、16コマの絵を動くスタンプに変換する方法まで実演しています🎥\n\nさらに、LINE Creators Marketへの登録方法や、2セット目以降の商品を増やす考え方も解説📢\n\nスマホとAIを使って、自分だけのオリジナル商品を作ってみたい方は、ぜひ最後までご覧ください\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼\n【公式SNS】\nLINE ID：https://ialoop.net/lineadd?ap=jXjb042SsR\n\nX ID：＠suzukimunehisa\nhttps://x.com/suzukimunehisa\n\nInstagram ID：suzukimunehisa017526\nhttps://www.instagram.com/suzukimunehisa017526/\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\nタイムテーブル\n00:00 絵心ないおじさんでも収益化！LINEスタンプ副業\n05:48 STEP1：探す人がいるか確かめて、8つの言葉を選ぶ \n08:48 STEP2：キャラクターの見本を作り、言葉に合ったしぐさで動かす\n13:56 STEP3：5つの欄を埋めて、LINEのお店に並べる \n15:51 STEP4：送る相手を変えて、2セット目、3セット目につなげる\n17:46 最後に\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\n【関連動画】\nここなのAI大学\n【必見】この習慣で劇的に人生が変わりました【特別公開】\nhttps://www.youtube.com/watch?v=MPWojezLvps&t=86s\n\n太朗のおもてなし。\n【初心者必見】絶対にやってほしい副業術｜ノースキルでも月5万円は誰でも稼げる！スキマ時間にAIに働いてもらう｜物価高だからこそ副業｜AIでお金を稼ぐ！収入を増やすための2つの実践｜Dreamina\nhttps://www.youtube.com/watch?v=C0bLJ5FskyQ\n\nかな | 社会人の勉強部屋\n【在宅ワーク】会社員の人におすすめしたいiPadで出来る副業5選！\nhttps://www.youtube.com/watch?v=D3lU-wSy8P0\n\nAI副業オタク【副業特化AIツール紹介】\n【 不労所得 】月 50万 目指",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "Quv1NdmOoO0",
+   "title": "【スマホ×無在庫】在庫ゼロのデータ販売で月14万！？53歳男性が初月1冊から売上を伸ばした4つの改善方法を完全解説【おすすめ 副業】【AI副業】【Etsy】",
+   "url": "https://www.youtube.com/watch?v=Quv1NdmOoO0",
+   "published": "2026-11-19T10:00:33+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "description": "✅鈴木宗久【公式LINE】\nhttps://ialoop.net/lineadd?ap=3WVLVMI3ne\n\n◆◇◆ 今回の動画は… ◆◇◆\n長年続けてきた経験をChatGPTでPDF商品に変えて、収益化する方法をご紹介します😊\n\n実践したのは、食品工場で働く53歳の村瀬さん👱‍♂️\n20年間続けてきた家庭菜園の経験を、12ページの記録帳にまとめて販売しました💡\n\nところが、最初の1か月で売れたのは、たったの1冊…💦\nそこで見直したのが、記録帳の中身でした✏️\n\n初めて家庭菜園に挑戦した頃の失敗を思い出し、4つの欄を追加📕\nすると注文が入り始め、半年後には月約14万円の利益につながったんです💡\n\n今回使うのは、ChatGPTとEtsyという通販サイト💰\n\nPDF商品なので、在庫を持つ必要も、発送する手間もありません✋\n\n動画では、経験から売れる商品のテーマを考える方法から、ChatGPTでのPDF制作、Etsyへの出品までを実演📱\n\n特別な資格や難しい技術よりも大切なのは、これまで自分が経験してきたこと✨\n\n何年も続けてきた趣味や日常の経験が、誰かの役に立つ商品になるかもしれません👍\n\n「自分には売れるものなんてない」と思っている方にこそ、ぜひ最後まで見てほしい内容です🎥\n\nあなたの経験を収入につなげる第一歩として、参考にしてみてください😊\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼\n【公式SNS】\nLINE ID：https://ialoop.net/lineadd?ap=3WVLVMI3ne\n\nX ID：＠suzukimunehisa\nhttps://x.com/suzukimunehisa\n\nInstagram ID：suzukimunehisa017526\nhttps://www.instagram.com/suzukimunehisa017526/\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\nタイムテーブル\n00:00 何年も続けてきたことを、ChatGPTでまとめれば収益に!?\n06:06 STEP1：自分の経験から誰が何に困っているかを決め ChatGPTで骨組みを作る\n08:57 STEP2：経験者の目で中身を足して PDFに仕上げる\n12:30 STEP3：売れている商品と値段を確かめて Etsyに出品する\n16:20 最後に\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\n【関連動画】\nルパン15世【在宅で稼ぐ顔出しなしアフィリエイト】\n【2026年最新】今からAI使って稼げるAI副業を大公開します！【アフィリエイト】\nhttps://www.youtube.com/watch?v=a5lOLWTum1E\n\n両学長 リベラルアーツ大学\n【2026年最新版】AIを駆使して稼ごう！リベ大おすすめ副業19選＆稼ぎ方の実例を紹介【リベ大公式切り抜き】\nhttps://www.youtube.com/watch?v=jsFZuWYjqAU&t=32s\n\nあべむつき【ラッキーマイン】\n【必ず見て❗️】ガチの億万長者はAIでこう稼ぐ❗️AIを使って秒速で1億円稼ぐ方法を超初心者向け徹底討論❗️【AI副業 与沢翼 チャットGPT】\nhttps://www.youtube.com/watch?v=_y2h2T697EQ\n\nうと-在宅スキルアップの講座\n【AI丸投げ】有料noteを15分で作る全工程｜月10万超えの実績あり\nhttps://www.youtub",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "yvcVpC7yddI",
+   "title": "【スマホOK】普通の写真をデータ販売して月17万！？56歳男性が売上ゼロから抜け出した写真の売り方に秘密があった【ChatGPT】【在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=yvcVpC7yddI",
+   "published": "2026-11-17T10:10:41+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "description": "✅鈴木宗久【公式LINE】\nhttps://ialoop.net/lineadd?ap=Mz7T2nr7cL\n\n◆◇◆ 今回の動画は… ◆◇◆\nスマホに眠っている何気ない風景写真を、海外向けのウォールアートとして販売する方法をご紹介📱\n\n商店街や路地、通勤途中に撮った街並みなど、普段は見返すだけの写真が収入につながる可能性があります💡\n\n実際にこの方法に取り組んだ56歳の菅原さんは、地方の自動車教習所に26年間勤務✏️\n\n将来の収入に不安を感じ、休日にアルバイトを始めたものの、体力的に続けるのが難しい状況でした💦\n\nそこで始めたのが、スマホで撮りためた写真を使ったデジタル販売💡\n\n最初の1ヶ月は売上ゼロでしたが、写真の見せ方を変えたことで注文が入り始め、半年後には月17万円ほどが手元に残るように💰\n\n今回使うのは、ChatGPTと無料で使えるCanva🤖\n\n写真を白黒やセピアに整え、額に入れて部屋に飾ったイメージ画像を作り、Etsyで販売していきます✨\n\nしかも、販売するのは写真のデータなので、印刷・梱包・発送の必要はありません✋\n\nさらに、1枚ずつ販売するだけでなく、3枚セットにして1件あたりの収入を増やす工夫も解説📢\n\n写真の選び方から、印刷サイズの確認、英語の商品ページ作成、実際の出品手順まで画面を見せながら進めます👍\n\n特別なカメラも、写真の専門知識も必要ありません🙅\n\nまずはスマホの写真フォルダを開いて、いつもの街並みを探してみてください😊\n\nあなたが何気なく撮った1枚が、誰かの部屋に飾られる商品になるかもしれません👍\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼\n【公式SNS】\nLINE ID：https://ialoop.net/lineadd?ap=Mz7T2nr7cL\n\nX ID：＠suzukimunehisa\nhttps://x.com/suzukimunehisa\n\nInstagram ID：suzukimunehisa017526\nhttps://www.instagram.com/suzukimunehisa017526/\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\nタイムテーブル\n00:00 普段撮った写真、無料ツールで簡単に色を変えるだけで…？\n06:06 STEP1 普通の日本の風景写真が、海外でインテリア商品になる理由\n08:28 STEP2 スマホの写真を選んで、売れる形に整える\n11:01 STEP3 ChatGPTで、部屋に飾った完成イメージを作る\n12:48 STEP4 3枚セットにして、1件の手元を上げる\n14:46 STEP5 ChatGPTで英語の商品ページを作り、Etsyで販売する\n16:42 最後に\n\n▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△▼△\n\n【関連動画】\n両学長 リベラルアーツ大学\n【AI時代の稼ぎ方】最新版リベ大おすすめ副業19選＆稼げるマインドセット【切り抜き超まとめ】\nhttps://www.youtube.com/watch?v=aJgWtXLiMUQ\n\nほなみ【在宅ワーク・副業のトリセツ】\nAIでズルい稼ぎ方ができる！まだ知られていない穴場の在宅副業3選\nhttps://www.youtube.com/watch?v=Ni9oBLODSnk&t=116s\n\nあべむつき【ラッキーマイン】\n【必ず見て❗️】2026年最新❗️無料で不労所得❗️寝てる間にAIが稼ぐ仕組みの作り方❗️AI×自動",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "EukwNrHc5zM",
+   "title": "【AI絵本副業】絵本市場は368億円！簡単な絵本の作り方を紹介｜Kindle出版・YouTubeで世界へ届ける方法",
+   "url": "https://www.youtube.com/watch?v=EukwNrHc5zM",
+   "published": "2026-11-21T11:40:29+00:00",
+   "channel_key": "maria",
+   "channel_name": "AI副業チャンネル AIクリエーターMARIA",
+   "default_category": "earn",
+   "description": "📺 AI絵本の作り方と著作権が学べる無料セミナー \nhttps://youtu.be/mnRHuwfyw5U\n\n🎁 絵本づくり用の無料プロンプトは公式LINEでプレゼント \n公式LINEはこちらから→https://lin.ee/xiLPvR3\n\n\nこの動画では、AIの質問に番号で答えながら、物語やキャラクターを決め、表紙と本文を形にする方法を実演します。作った絵本をKindleや紙の本として出版したい方、YouTubeの読み聞かせ動画でも届けたい方に向けた動画です。\n\n\n私がAmazonで出版した絵本1冊の累計推定ロイヤリティは125,698円でした。動画では、紙の本と電子書籍のロイヤリティの内訳や、海外で購入された実績も、KDPの販売レポートをお見せしながら紹介します。金額は私の作品1冊の実績です。\n\n・この動画でわかること\n\n- 2024年の絵本の推定販売額は368億円。絵本が世代を超えて愛され、贈り物にも選ばれる理由\n- 1冊の絵本を読み聞かせ動画にして、YouTubeやSNSで紹介するアイデア\n- ChatGPTの質問に番号で答えて、絵本のテーマ・主人公・物語を決める流れ\n- AIで作った絵や文章を出版する前に確認したい著作権とAmazon KDPのルール\n\n・よくある質問\n\nQ. 絵本のアイデアがなくても始められますか？\nはい。無料プロンプトをChatGPTに貼り付けると、対象年齢・テーマ・主人公などを一問ずつ聞いてくれます。番号で選びながら、自分が作りたいお話を見つけていけます。\n\nQ. 自分で作った絵本をYouTubeにも活用できますか？ \nはい。絵本を読み聞かせ動画にしたり、お気に入りの場面をショート動画で紹介したりできます。動画で作品を知った方が本を探せるように、読み聞かせ動画の概要欄に購入リンクを載せる方法も紹介しています。\n\nQ. AI絵本の出版前に、何を確認すればいいですか？  \n絵や文章に他の作品の権利を侵害する内容が含まれていないか、Amazon KDPでAI生成コンテンツをどう申告するかを確認しましょう。無料セミナーでは、絵本づくりの実演とあわせて、出版前に確認したいポイントを解説しています。\n\n⭐️タイムスタンプ\n00:00 AI絵本1冊の出版実績｜累計推定ロイヤリティ125,698円\n01:09 絵本市場は368億円｜絵本が長く愛される理由\n03:24 贈り物に選ばれる紙の絵本と海外での販売実績\n04:33 絵本を読み聞かせ動画にしてYouTubeで届ける\n05:46 大人も楽しめる読み聞かせ｜「ねむり屋」の事例\n06:55 ChatGPTで絵本を作る実演｜質問に番号で答えるだけ\n08:07 AI絵本の著作権とAmazon KDPの申告ルール\n09:25 無料セミナーと公式LINEの無料プロンプトのご案内\n\n#AI絵本 #絵本の作り方 #ChatGPT #Kindle出版 #読み聞かせ動画",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "vTPA4vxznq0",
+   "title": "【2027年版】Claude Code新モデル「Fable5.2]で活用できる神プロンプトを５つご紹介【AI副業・在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=vTPA4vxznq0",
+   "published": "2026-11-23T10:06:39+00:00",
+   "channel_key": "ai-youtube-michi",
+   "channel_name": "AIを使ってYouTubeで稼ぐ道",
+   "default_category": "earn",
+   "description": "🔸LINE追加で下記の「超豪華５大特典プレゼント」を無料で受け取ることができます！\n\n1️⃣今から稼げる伸びるゆっくりジャンル 10選\n2️⃣YouTube必須ツール 10選\n3️⃣ステルスYouTubeが爆伸びするサムネテンプレ７選\n4️⃣副業で成功するための５つの法則\n5️⃣無料相談\n\n⏬無料LINE登録はこちら⏬\nhttps://utage-system.com/line/open/YH9PCQoqPNoZ\n#LINE登録で５大特典プレゼント中です",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "PZj238euX2A",
+   "title": "【45歳のリアル】押し入れで寝ながら、ボロ部屋からClaude Codeで月384本投稿してる",
+   "url": "https://www.youtube.com/watch?v=PZj238euX2A",
+   "published": "2026-11-29T10:00:28+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "Claude CodeなどのAIツールを活用して動画編集やSNS投稿を自動化し、月数百本の投稿を行っていると述べている。",
+    "作業の成功手順や失敗の回避策をAIのスキルとして蓄積することで、コンテンツ作成を効率化できると説明している。",
+    "Brain販売や独自コンテンツによるマネタイズ実績を挙げ、高額スクールに頼らず実践を繰り返す重要性を説いている。"
+   ],
+   "for_whom": "AIツールを活用してSNS発信やコンテンツ制作を自動化し、副業で収益化を目指したい人。",
+   "caution": "概要欄で公式LINEへの登録を案内しています。また、動画内で示されている売上や収益実績は出演者の主張であり、一部モザイク処理で詳細な根拠が確認できない点に留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-11-29T13:11:12.369146+00:00"
+  },
+  {
+   "video_id": "sv_hFYdery8",
+   "title": "【2026年最新版】AIが代わりにしゃべる顔出しなしYouTube｜案内役キャラの作り方 全手順",
+   "url": "https://www.youtube.com/watch?v=sv_hFYdery8",
+   "published": "2026-11-28T21:00:30+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🔥 Higgsfieldのブラックフライデーセール中！新規登録でプランが最大75%オフになります 👉 https://higgsfield.ai/s/make-your-first-ai-video-magi-2-hiroki-ai-gcTcuO\n（🔥 Black Friday Sale, get up to 75% off Higgsfield plans 👉 上のリンク）\n※この動画はHiggsfieldの提供（プロモーション）を含みます\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\n顔出しなし・撮影なしでYouTubeを始めたい人へ。Higgsfieldのウェブ版で、チャンネルのバナー（Seedream 5.5）・縦長のショート（MAGI-2）・決まり文句の声（Text to Speech）・しゃべる案内役の予告編（Cinema Studio × MAGI-2）を、空っぽの状態から作る全手順です。使ったクレジットは実測でおよそ66（プランのプラスの値段で2ドルいかない）でした。\n\n【目次】\n0:00 これ、全部AIで作った？\n1:05 どのプランで始めればいい？\n1:46 画面のどこに何がある？\n2:07 チャンネルのバナーはどう作る？\n3:02 ショートはいくらで作れる？\n4:38 自分の声なしで決まり文句は作れる？\n5:36 毎回同じキャラを出すには？\n6:53 予告編はどう作る？\n8:14 全部でいくらかかった？\n9:20 つまずきやすい所は？\n9:59 作った素材はYouTubeのどこに使う？\n10:45 完成した広告はどうなった？\n\n▼ 今回の特典もLINEから\nhttps://line.me/R/ti/p/@506vfbsk\n\n#AI動画 #顔出しなし #Higgsfield",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "xre-krQb7pU",
+   "title": "【価格破壊】Seedance 2.5の約3分の1の値段。新しい動画AI「MAGI-2」が来た",
+   "url": "https://www.youtube.com/watch?v=xre-krQb7pU",
+   "published": "2026-11-28T10:00:34+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🔥 Higgsfieldのブラックフライデーセール中！プランが最大70%オフ👉 https://higgsfield.ai/s/magi-2-on-higgsfield-yt-hiroki-ai-YHkqwR\n（🔥 Black Friday Sale, get up to 70% off Higgsfield plans 👉）\n※この動画はHiggsfieldの提供です（プロモーションを含みます）。 Sponsored by Higgsfield.\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\nHiggsfield の新しい動画AI「MAGI-2」で、ロボットが店長の架空のゲーム屋さんの広告を1か月分（30秒の広告3本＋店長の売り込み15秒3本）作りました。撮影ゼロ・全部ウェブ版の画面で生成。売り物のゲームも Higgsfield で作り、本物のプレイ画面を参照に入れて広告の中に映しています。AI video generator の使い方（how to make AI videos）と、かかったクレジットを全部見せます。\n\n【目次】\n0:00 これ全部AI？1か月分の広告はいくら？\n0:46 撮影なしで、お店の広告は作れる？\n1:29 売り物のゲームまでAIで作れる？\n2:00 商品の広告は、どうやって作るの？\n5:27 キャラクターに売り込みさせられる？Seedance 2.5と比べると？\n7:58 1か月分作ると、いくらかかる？どのプランがいい？\n9:32 これ、どうお金につなげるの？\n10:30 まとめと、今日の指示文はもらえる？\n\n【今回の実測】\n・作った広告：6本（30秒×3・15秒×3）\n・使ったクレジット：337.5（最初の2回の無料を使ったので、実際は187.5）\n・お金にすると：187.5クレジットは、おすすめのUltra（年払い・月40ドルで毎月3,000クレジット）で計算して約2.5ドル（約400円）＝コーヒー1杯くらい。プランによって1クレジットの値段は変わります\n・撮影と編集を頼んだ場合の目安：1本3万円〜（ネットの撮影・編集サービスの出品価格）→ 6本で18万円〜\n・同じ指示文で Seedance 2.5 と比較：15秒で Seedance 2.5 は105クレジット（720p）、MAGI-2 は37.5クレジット（1080p）\n・ランキング：MAGI-2 は6モデル中2位・勝率60.5%（11月24日時点・Higgsfield の紹介ページより）\n\n【知っておいてほしいこと】\n・料金とセールの内容は撮影時点の表示です。申し込む前に Higgsfield の料金ページで確認してください。\n・Higgsfield にスマホのアプリはありません。パソコンのブラウザで使います。\n・売上や収入を保証する内容ではありません。\n\n▼ 今回の特典もLINEから\nhttps://line.me/R/ti/p/@506vfbsk\n\n👇 Higgsfield Black Friday（MAGI-2・Higgsfield AI のプラン）\nhttps://higgsfield.ai/s/magi-2-on-higgsfield-yt-hiroki-ai-YHkqwR\n\n#MAGI2 #Higgsfield #AI動画",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "PPASwibG2qY",
+   "title": "【完全公開】バズってる「もしも」動画をAIで実写化。指示文ぜんぶ＋失敗した5つの落とし穴",
+   "url": "https://www.youtube.com/watch?v=PPASwibG2qY",
+   "published": "2026-11-26T10:00:27+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🔥 Higgsfieldのブラックフライデーセール中！プランが最大70%オフ 👉 https://higgsfield.ai/s/make-money-with-ai-yt-hiroki-ai-KIwBIS\n（🔥 Black Friday Sale, get up to 70% off Higgsfield plans 👉 https://higgsfield.ai/s/make-money-with-ai-yt-hiroki-ai-KIwBIS）\n※この動画はHiggsfieldの提供です（プロモーションを含みます）。 Sponsored by Higgsfield.\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\nいま伸びている「もしも」系の顔出しなしアニメを、AIで実写のゾンビドラマにしてみました。Claude と Higgsfield をつないで、まずは Content Factory でお題1行から60秒のショートを自動で作り（約40分・約2クレジット）、次に実写版の第1話（18カット・約1分半）を作りました。試しも作り直しも全部込みで約670クレジット（約1,500円）。どうやってお金にするか（make money with AI / AI side hustle / faceless YouTube AI）まで、実際の数字で見せています。\n\n【目次】\n0:00 実写のゾンビドラマ、1本いくらで作れる？\n0:49 なぜ「もしも」シリーズなのか？\n1:40 Claudeに頼むだけで、ショートはできる？\n4:14 アニメではなく実写にしたら？\n6:49 実写で作って分かった落とし穴は？\n8:11 結局1本いくら？毎日出したら？\n8:54 どうやってお金にするの？\n10:06 どのプランを選べばいい？\n\n【今回の実測】\n・自動版（Content Factory）：約40分・約2クレジット（約4円）\n・実写版 第1話：約670クレジット（約1,500円・試しと作り直し込み）\n・ショート動画の編集を人に頼んだ場合の相場：1本5,000円（ネットの仕事サイト20件の真ん中の値段・編集だけ）\n・円は Ultra 年払い（45ドルで毎月3,000クレジット）・1ドル150円で換算\n\n【知っておいてほしいこと】\n・料金とセールの内容は撮影時点の表示です。申し込む前に Higgsfield の料金ページで確認してください。\n・Higgsfield はパソコンで使うのがおすすめです。スマホの公式アプリはありません（アプリストアの似た名前のアプリは公式とは無関係です）。\n・再生数や収入を保証する内容ではありません。AIで作った動画は「AIで作った」と申告しましょう。\n\n▼ 今回の特典もLINEから\nhttps://line.me/R/ti/p/@506vfbsk\n\n👇 Higgsfield Black Friday（Higgsfield AI・AI video generator・AI UGC ads）\nhttps://higgsfield.ai/s/make-money-with-ai-yt-hiroki-ai-KIwBIS\n\n#HiggsfieldAI #AI副業 #AI動画",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "17-uz_etQQM",
+   "title": "【検証】Claude Codeが0円！？全部試したら中身は別物だった",
+   "url": "https://www.youtube.com/watch?v=17-uz_etQQM",
+   "published": "2026-11-25T11:33:31+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\n海外で「Claude Code が完全無料になった」という動画が20万〜30万回再生されています。月額を払って毎日使っている僕が、本物と0円版2種類（自分のPCの中のAI・ネットの無料枠）に同じ仕事をさせて、時間と出来を全部比べました。0円で動くのはほんま。でも中身は Claude ではありませんでした。\n\n【目次】\n0:00 Claude Code が完全無料？\n1:42 何が0円なのか（手足と頭の仕組み）\n4:29 比べ方：お題は3つ\n5:06 本物の結果\n6:36 0円その1 自分のPCの中のAI\n9:58 0円その2 ネットの無料枠\n12:25 無料枠の注意3つ\n14:43 結論：僕はどうするか\n17:44 甘い話に注意\n18:12 今回の特典\n18:28 最後に\n\n【実測（2026年11月・僕の環境）】\n・本物（Sonnet 5.5）：ファイル11秒／台本21秒／ホームページ45秒・写真5枚\n・自分のPC（ゲーミングPC・RTX 3070 8GB）：ホームページ10分48秒・写真0枚\n・ネットの無料枠（OpenRouter の無料モデル）：ホームページ2分13秒・写真4枚・使った金額0円\n・無料のAIの回数の上限は OpenRouter 公式ページを確認（1日50回／10ドル以上買った人は1日1000回）\n\n▼ 今回の特典もLINEから\n「クロード比べ」と送ると、比べた表と0円で動かす手順書（コピペで頼める文つき）が届きます\nhttps://line.me/R/ti/p/@506vfbsk\n\n#ClaudeCode #AI自動化 #AIエージェント",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "TLx1IbQQn0Y",
+   "title": "【実演】Claude Fable 5.2で会社経営。AI社員7人に動画1本を丸ごと任せたら17分で終わった",
+   "url": "https://www.youtube.com/watch?v=TLx1IbQQn0Y",
+   "published": "2026-11-24T10:00:00+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🔥 Higgsfieldのブラックフライデーセール中！おすすめのUltraが65%オフ 👉 https://higgsfield.ai/s/claude-fable-5-2-yt-hiroki-ai-TeANYa\n（🔥 Black Friday Sale, get up to 60% off Higgsfield plans 👉）\n※この動画はHiggsfieldの提供です（プロモーションを含みます）。 Sponsored by Higgsfield.\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\nClaude Fable 5.2 に Higgsfield MCP をつないで、AIの部長1人と6つの部署の「AI社員」を雇わせてみました。社長の指示は最初の1回だけ・予算は1,000クレジットまで。リサーチ・台本・サムネ・動画の入社試験・縦のショート・登録ページ（AI landing page）まで、約17分・158クレジットで全部できました。Claude で動画を作る方法（how to make videos with Claude）と Claude MCP のつなぎ方を、登録から全部画面で見せています。\n\n【目次】\n0:00 結果を先に\n0:26 今日のルール\n0:55 会社の組織図\n2:08 そもそもAI社員で何ができる？\n3:14 入社手続き：登録と案内ページ\n3:36 入社手続き：Claudeにつなぐ\n4:11 社長の指示は1回だけ\n4:57 リサーチ部と台本部\n5:43 サムネ部\n6:20 映像部の入社試験\n7:42 ショート部\n8:06 宣伝部\n8:42 経費の明細\n10:12 正直な弱点\n11:23 プランとUltra\n12:05 特典とブラックフライデー\n\n【今回の実測】\n・指示を送ってから全部そろうまで：約17分\n・使ったクレジット：158（予算1,000の8割以上が残り）\n・人に頼んだ場合の目安：約12万円（ココナラの出品の値段・5つの仕事の真ん中の値段の合計）\n\n【知っておいてほしいこと】\n・料金とセールの内容は撮影時点の表示です。申し込む前に Higgsfield の料金ページで確認してください。\n・AIの部長は動画の音を聞けません。最後の確認は人がやる前提です。再生数や収入を保証する内容ではありません。\n\n▼ 今回の特典もLINEから\nhttps://line.me/R/ti/p/@506vfbsk\n\n👇 Higgsfield Black Friday（Higgsfield MCP・Higgsfield AI のプラン）\nhttps://higgsfield.ai/s/claude-fable-5-2-yt-hiroki-ai-TeANYa\n\n#ClaudeFable52 #HiggsfieldMCP #AI社員",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "Vs23vQQczGw",
+   "title": "【100万回の型】ヒット縦型ドラマの作り方を、AIで丸ごとまねしてみた",
+   "url": "https://www.youtube.com/watch?v=Vs23vQQczGw",
+   "published": "2026-11-23T10:00:26+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🔥 Higgsfieldのブラックフライデーセール中！プランが最大65%オフになります 👉 https://higgsfield.ai/s/higgsfield-ai-short-drama-yt-hiroki-ai-wuUyOZ\n（Black Friday Sale, get up to 65% off Higgsfield plans）\n※この動画はHiggsfieldの提供（プロモーションを含みます）です\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\n台本1枚から縦型AIドラマを作る流れを、HiggsfieldのサイトとClaude（MCP）の両方で最初から最後まで実測しました。画風替え・全自動3話・料金プランまで。\n\n【目次】\n0:00 本当に台本1枚でドラマが作れるの？\n1:30 今どんなAIドラマが伸びてるの？\n3:01 サイトだけでどうやって作るの？\n5:37 Claudeに話しかけるだけで作れるの？\n7:37 同じ話を別の画風にしたらどうなる？\n8:42 Claudeに続きを全自動で作らせたら？\n9:59 これでどうやって稼ぐの？\n10:35 どのプランを選べばいい？\n\n▼ 使ったもの\nHiggsfield ショートドラマ（サイト／Claude＋MCP）・Seedance 2.5 Edit・Kling 4.0\nHiggsfieldは、パソコンで使うのが一番です。スマホのアプリはありません。ストアにある似た名前のアプリは、Higgsfieldとは関係ありません。\n\n▼ AI生成について\n映像・ドラマ・声はAIで作成しています（声は本人の声をAIで再現）。収益や再生数を保証するものではありません。\n\n▼ 今回の特典もLINEから\nhttps://line.me/R/ti/p/@506vfbsk\n\n#ショートドラマ #AI動画 #Higgsfield",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "2ZtisjbHiRE",
+   "title": "【自動化】一言しゃべっただけで動画が2本できた｜作業は30分もなかった",
+   "url": "https://www.youtube.com/watch?v=2ZtisjbHiRE",
+   "published": "2026-11-22T11:00:38+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\nClaude Codeに一言頼んで、占いとスピリチュアルの縦ショート動画を2本作らせました。散歩と筋トレの間に完成し、作り直しの途中でAIが止まる場面までを実演します。\n\n【目次】\n0:00 自動化おじさんの近況\n4:54 今日やること：一言でショート2本\n6:27 散歩から帰ったら完成\n8:48 ここからが大事：自分の味付け\n9:59 ヒロキ流に作り直す\n10:59 筋トレから帰ったら完成\n12:42 Brainの報告\n13:13 まとめ：仕組み化とスキル化\n14:56 最後に：釣り・詐欺に注意\n16:59 今日の特典\n\n▼ 今回の商材（ショート全自動投稿キット）の詳細\nhttps://brain-market.com/u/hiroki_ai/a/b5cTN1cjMgoTZsNWa0JXY\n\n今回の特典の受け取り方は動画内で案内しています。公式LINEから受け取れます。\nhttps://line.me/R/ti/p/@506vfbsk\n\n【クレジット】\nVOICEVOX:冥鳴ひまり / VOICEVOX:東北イタコ\nBGM：甘茶の音楽工房\n\n#ClaudeCode #AI動画 #自動化",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "-QMAa6UmMNk",
+   "title": "【新機能】Seedance 2.5が4Kに！AI映画の画質、ここまで来た",
+   "url": "https://www.youtube.com/watch?v=-QMAa6UmMNk",
+   "published": "2026-11-21T10:00:01+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🔥 Black Friday Sale, get up to 65% off Higgsfield plans 👉 https://higgsfield.ai/s/higgsfield-seedance-2-5-4k-yt-hiroki-ai-EAiIiZ\n※この動画はHiggsfieldの提供です（プロモーションを含みます）。 Sponsored by Higgsfield.\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n今回の特典（怪物映画の型と、5本分の指示文を全部）の受け取り方は動画内で案内しています。\n\nHiggsfield の Seedance 2.5 が 4K で作れるようになりました。海外で1,318万回見られた怪物映画の「構成の型」だけを借りて、オリジナルの75秒の怪物映画を、サイトの画面で最初から最後まで作りました。Seedance 2.5 4K で映画を作る方法（how to make a cinematic AI film with Seedance 2.5 4K）を、下書き→4Kの順で全部見せています。\n\n目次\n00:00 完成した怪物映画はどんな作品？\n00:47 海外で1,318万回の型って何？\n02:45 中身は全部、自分で作れる？\n03:17 Seedance 2.5 の4Kで何が変わった？\n03:51 怪物はどうやって形を決める？\n04:56 本物の素材はどう当てる？\n05:56 下書きで選んで、4Kは1回だけって？\n08:24 完成した作品はどうなった？\n10:29 特典はどう受け取る？\n10:45 どのプランを選べばいい？\n11:03 セールとコンテストのお知らせ\n\n【今回の実測】\n・下書き（15秒）：45クレジット\n・4K（15秒）：420クレジット。75秒の映画は、15秒を5本つないでいます\n・まず下書きで選び、4Kにするのは選んだ1本だけ\n・この映画の合計（下書き・直し・画像を含む）：2,705クレジット。最初から全部4Kなら約4,200クレジットでした\n\n【コミュニティコンテスト】\nHiggsfield のコミュニティコンテストが開催中です（応募は11月26日まで）。Seedance 2.5 の4Kで作った作品でも応募できます。\n\n【知っておいてほしいこと】\n・Seedance 2.5 の4Kは、アメリカでは使えません（撮影時点）。\n・パソコンのブラウザで使うのがおすすめです（公式のスマホアプリはありません）。\n・料金とセールの内容は撮影時点の表示です。申し込む前に公式の画面で確認してください。\n・映画の人物・怪物・舞台は全部オリジナルです。参考にしたのは構成の型だけで、元の動画や作品の映像は使っていません。再生数や収入を保証する内容ではありません。\n👇 Get up to 65% off Higgsfield plans（Higgsfieldのプランが最大65％オフ）\nhttps://higgsfield.ai/s/higgsfield-seedance-2-5-4k-yt-hiroki-ai-EAiIiZ",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "UdyeNJn6N9U",
+   "title": "【完全自動化】動画編集0分・サムネ0分の僕がやってる、Claude Code放置設定",
+   "url": "https://www.youtube.com/watch?v=UdyeNJn6N9U",
+   "published": "2026-11-20T11:00:28+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\n動画編集0分・サムネ0分の僕が、Claude Code を任せっぱなしにするためにやっている4つの設定を、完全初心者向けに全部見せます。黒い画面は使いません。アプリの画面で日本語で頼むだけです。\n\n【目次】\n0:00 自動化で使う道具と、向いてない人\n8:55 任せっぱなしにできない理由\n12:38 その1 許可のモードを切り替える\n15:37 その2 これだけはやめての見張り\n18:15 その3 うまくいったらスキルにする\n20:11 その4 最初に送る指示文\n21:37 僕の朝の流れ\n21:58 よくあるつまずき3つ\n22:23 まとめ\n22:41 今日の特典\n\n▼ 今回の特典もLINEから\n「放置設定」と送ると、頼む文4つ（コピペで使える）が届きます\nhttps://line.me/R/ti/p/@506vfbsk\n\n#ClaudeCode #AI自動化 #AIエージェント",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "qy7Ln9XSLkU",
+   "title": "【自動化】🔰裏でこっそりやってたAI副業、全部バラします",
+   "url": "https://www.youtube.com/watch?v=qy7Ln9XSLkU",
+   "published": "2026-11-19T11:00:31+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\nAI副業を始めて1年半。ノートの収益画面、10月のAI課金11万7千円、放置でも収益が続くチャンネル、メルカリ・光回線の乗り換え・セルフバックの小遣い稼ぎまで、全部見せます。\n\n【目次】\n0:00 撮影部屋と使っている道具\n1:26 1年半やってみた今の状態\n4:03 ノートの収益画面\n4:39 10月のAI課金 11万7千円\n7:08 ミューズをすすめる理由\n8:19 裏で全自動のアカウント\n10:38 収益化が止まった話と、生きている2チャンネル\n13:33 裏の副業① メルカリ\n14:40 裏の副業② 光回線の乗り換え\n16:29 裏の副業③ セルフバック\n17:28 サブチャンネルの今\n17:46 初心者ほど気をつけてほしいこと\n\n▼ 無料特典はLINEから\nhttps://line.me/R/ti/p/@506vfbsk\n\n#AI副業 #自動化 #副業",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "TaSKAc27b-I",
+   "title": "【ヤバすぎる】GPT-6.2 Astraでゲームを作ったら、30分で遊べた【ChatGPT新モデル】",
+   "url": "https://www.youtube.com/watch?v=TaSKAc27b-I",
+   "published": "2026-11-18T10:00:02+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🔥 Black Friday Sale, get up to 65% off Higgsfield plans 👉 https://higgsfield.ai/s/first-impression-on-astra-6-2-hiroki-ai-KTxMle\n※この動画はHiggsfieldの提供です（プロモーションを含みます）。 Sponsored by Higgsfield.\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\nChatGPT の新しいモデル GPT-6.2 Astra（ChatGPT Astra 6.2）の第一印象です。Higgsfield が先に試して作った作例20本（ゲーム・Blender のアニメーション・コードで作ったアニメーション・不動産の内覧・ウェブサイト）を1本ずつ見て、すごいところも気になったところも本音で話しました。後半は Higgsfield MCP（Higgsfield plugin in ChatGPT）を ChatGPT につなぐ手順を実際の画面で見せたうえで、僕自身も GPT-6.2 Astra に頼んで（ひと声足して2回）、ブラウザで遊べるゲーム「ヒロキロボットのAI副業クエスト」を作ってみました（約30分・Higgsfield は 4.5 クレジット）。Astra 6.2 first impressions / new ChatGPT model / Higgsfield AI\n\n目次\n00:00 GPT-6.2 Astra、何がヤバい？\n00:22 今日見る作例20本\n00:39 GPT-6.2 Astra って何？\n01:13 ゲームはどこまで作れる？\n02:00 Blender のアニメーションは？\n02:48 コードで作ったアニメーションは？\n03:41 不動産の内覧動画は使える？\n04:14 ウェブサイトはどこまで動く？\n04:54 全部見た正直な結論は？\n05:21 誰が試すべき？\n05:42 ChatGPT に Higgsfield をつなぐには？\n06:13 実際に Astra でゲームを作ったら？\n08:44 作ったゲームは遊べる？\n09:41 作ってみて分かったことは？\n11:21 お知らせ\n\n【知っておいてほしいこと】\n・今回の作例は Higgsfield が作ったものです。自分で作った時に毎回同じ出来になるとは限りません。\n・GPT-6.2 Astra は、ChatGPT の「Work」に切り替えるとモデルの一覧に出てきます（撮影時点）。\n・パソコンのブラウザで使うのがおすすめです。\n・料金とセールの内容は撮影時点の表示です。申し込む前に公式の画面で確認してください。\n👇 Get up to 65% off Higgsfield plans（Higgsfieldのプランが最大65％オフ）\nhttps://higgsfield.ai/s/first-impression-on-astra-6-2-hiroki-ai-KTxMle",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "a-VyciwU2Y8",
+   "title": "【初心者必見】完全無料のMuseヤバすぎ！世界で3,000万回バズった動画の型を、月5,280円のGrok Botに再現させた結果",
+   "url": "https://www.youtube.com/watch?v=a-VyciwU2Y8",
+   "published": "2026-11-16T11:00:05+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "description": "🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\n無料のMuseと月5,280円のGrok Botに同じ依頼文を送り、バズった3つの型を再現させて結果を比べた動画です。\n\n【目次】\n0:00 今日の対決（Muse と Grok Bot）\n1:53 先に結論（映像はMuse・字幕はGrok Bot）\n3:09 2つのAIとは\n5:12 勝負の決まり（同じ依頼文・バズった3つの型）\n6:59 1本目 犬の仕返し\n10:15 2本目 顔のある野菜の一生\n12:30 3本目 お父さんの自転車\n14:45 今回の結果（12点対13点）\n16:17 Grok Bot が向いている人\n16:49 Muse の招待コード\n18:16 今回のプレゼント\n18:51 儀式（簡単に稼げる話の見分け方）\n\n▼ 今回の特典もLINEから\nhttps://line.me/R/ti/p/@506vfbsk\n\n#Muse #GrokBot #AIショート動画",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "8BdFllVhhEw",
+   "title": "【自動化で量産】LINEスタンプ副業は来年どうなりそうなのか？【在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=8BdFllVhhEw",
+   "published": "2026-11-29T11:14:55+00:00",
+   "channel_key": "mira",
+   "channel_name": "AI副業の真実 (データ分析) - みら",
+   "default_category": "earn",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "直近のLINEスタンプ副業動画は作り方の解説が多く、なぜ月5万〜30万円稼げるのかという理由の説明は少なかったと指摘している。",
+    "2か月半で約2,800点を出品して売れたのは180点で約2万5,000円だったという、他者の実践データを紹介している。",
+    "LINE利用者の増加は頭打ちの一方でAIによる出品数は急増しており、需給バランスから1点あたりの売上は下がり厳しいと分析している。"
+   ],
+   "for_whom": "AIを使ったLINEスタンプ副業の実際の稼ぎやすさを知りたい人",
+   "caution": "",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-11-29T13:11:12.369146+00:00"
+  },
+  {
+   "video_id": "75n_pAmvG0c",
+   "title": "I Rebuilt This 8-Figure Sourcing Company With AI",
+   "url": "https://www.youtube.com/watch?v=75n_pAmvG0c",
+   "published": "2026-11-24T19:53:47+00:00",
+   "channel_key": "liam-ottley",
+   "channel_name": "Liam Ottley",
+   "default_category": "earn",
+   "description": "👉🏻 Viktor, the AI employee that lives in your Slack ($100 off with code LIAM100OFF): https://ref.viktor.com/liam-ottley\n👉🏻 Railway, hosting for your agents and apps: https://railway.com?referralCode=liam\n👉🏻 CodeRabbit, reviews every change before it ships: https://coderabbit.link/liam-ottley-001\n👉🏻 Apify, pull any data from the web ($5 free every month): https://apify.com?fpr=makeover\n\n🗞️ Join 100K+ founders on my AI-for-business newsletter: https://liamottley.com/join\n🛠 Want me to rebuild YOUR business with AI? https://aimakeover.com\n\nWork w/ Isaac:\nImprint Genius: https://imprintgenius.com\nInstagram: https://instagram.com/thesourcingguy\nYouTube: https://youtube.com/@thesourcingguy\n\n📲 FOLLOW ME\nInstagram: https://instagram.com/liamottley\nLinkedIn: https://www.linkedin.com/in/liamottley\nX: https://twitter.com/liamottley_\n\nSome links above are affiliate links. Using them supports the channel at no extra cost.\n\nIn this AI Makeover, I help Isaac Hetzroni (@thesourcingguy), the founder of Imprint Genius, an 8-figure sourcing company that gets products made in China for big brands. Isaac has been in factories since he was 5, but every deal in his business has to pass through one slow step: the proposal. Each one takes his team five or six days of designers and decks, and in that time the lead goes off and talks to some other sourcing guy. We had one week to build an AI engine that turns a new lead into a finished proposal. The catch: his team isn't technical, so it had to work ins",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "0k4x9YDrWMo",
+   "title": "6 Lessons From Installing AI in Your Business",
+   "url": "https://www.youtube.com/watch?v=0k4x9YDrWMo",
+   "published": "2026-11-20T20:00:12+00:00",
+   "channel_key": "liam-ottley",
+   "channel_name": "Liam Ottley",
+   "default_category": "earn",
+   "description": "🗞️ Join 100K+ founders on my AI-for-business newsletter: https://liamottley.com/join\n🛠 Want me to rebuild YOUR business with AI? https://aimakeover.com\n\nLink to grab the AIOS template: https://liamottley.com/aios\nTry Viktor, the AI employee that lives in your Slack: https://ref.viktor.com/liam-ottley\n\n💻 MY TECH STACK\nViktor (AI employees): https://ref.viktor.com/liam-ottley\nRailway (agent & web hosting): https://railway.com?referralCode=liam\nApify (web scraping): https://apify.com?fpr=makeover\nCodeRabbit (code review): https://coderabbit.link/liam-ottley-qcqw\nGlaido (voice transcription): https://get.glaido.com/liam-ottley\n\nWork w/ Isaac:\nImprint Genius: https://imprintgenius.com\nInstagram: https://instagram.com/thesourcingguy\nYouTube: https://youtube.com/@thesourcingguy\n\n📲 FOLLOW ME\nInstagram: https://instagram.com/liamottley\nLinkedIn: https://www.linkedin.com/in/liamottley\nX: https://twitter.com/liamottley_\n\nSome links above are affiliate links. Using them supports the channel at no extra cost.\n\nIn this video, I break down 6 lessons from my AI makeover of Isaac, the sourcing guy, and his eight-figure custom merch business. We built an AI system that makes custom sales pitches, with branded product photos and videos, for about $4 per pitch, and put an AI employee called Viktor into his team's Slack. I share what worked, like how the team \"audibly gasped\" at a pitch Isaac made the day after we left, and what didn't, like a client saying it \"felt AI\" and $100 of credits burnt ",
+   "first_seen": "2026-11-29T13:11:12.369146+00:00",
+   "status": "pending",
+   "attempts": 0
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-11-29T13:01:22.339415+00:00",
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-11-29T13:01:22.339415+00:00",
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-11-29T13:01:22.339415+00:00",
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-11-29T13:01:22.339415+00:00",
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-11-29T13:01:22.339415+00:00",
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-11-29T13:01:22.339415+00:00",
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-11-29T13:01:22.339415+00:00",
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-11-29T13:01:22.339415+00:00",
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
+   "fail_streak": 0
+  },
+  "abemutsuki": {
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
+   "fail_streak": 0
+  },
+  "yura": {
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
+   "fail_streak": 0
+  },
+  "suzuki-chukonen": {
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
+   "fail_streak": 0
+  },
+  "maria": {
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
+   "fail_streak": 0
+  },
+  "ai-youtube-michi": {
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
+   "fail_streak": 0
+  },
+  "hiroki": {
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
+   "fail_streak": 0
+  },
+  "mira": {
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
+   "fail_streak": 0
+  },
+  "liam-ottley": {
+   "last_ok": "2026-11-29T13:11:12.369146+00:00",
    "fail_streak": 0
   }
  }
