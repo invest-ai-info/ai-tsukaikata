@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-29T02:09:44.250456+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-11-28T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "uid": "2eb94f4bca776d13",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-11-29T02:09:44.250456+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-11-28T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+      "uid": "515c6a4e9a0e7d50",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2026-11-28T13:06:42.421866+00:00",
       "importance": "major",
       "label": "CNET Japan",
@@ -2375,30 +2399,6 @@
       "uid": "2be5c37260a87d6e",
       "url": "https://japan.cnet.com/article/35255226/",
       "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-11-20T12:59:25.945778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-11-20T12:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "RTX SparkはNVIDIAが開発したSoCで、RTX Sparkを搭載したノートPCやミニPCは大規模言語モデルやコンテンツ生成モデルをローカルで実行することができます。そんなRTX Spark搭載ノートPCで画像生成AIや動画生成AIを実行して速度を検証した結果をテクノロジーメディアのLTT Labsが公開しています。 続きを読む...",
-      "title": "RTX Spark搭載ノートPCで画像生成AIや動画生成AIのローカル実行速度を検証した結果が公開される",
-      "uid": "968d827d2c1dd961",
-      "url": "https://gigazine.net/news/20261120-rtx-spark-image-video-generation/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-11-20T12:59:25.945778+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-11-20T10:42:25+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "慶應義塾大学医学部、東海大学医学部、湘南医療大学、日本電気の共同研究チームは11月20日、1回の採血で得られる血液中の「糖ペプチド」と「腫瘍マーカー」をAIで解析し、がんを早期に発見する検査技術「CSGSA法（包括的血清糖ペプチドスペクトル解析）」を開発したと発表した。同研究成果は、7月1日に国際科学誌「Journal of Translational Medicine」に掲載されている。",
-      "title": "NECら、血液の糖ペプチドをAI解析　がん早期発見技術を開発",
-      "uid": "34b2c8325a2860a8",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2158371.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }
