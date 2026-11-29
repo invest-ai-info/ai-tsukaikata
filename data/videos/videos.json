@@ -7663,19 +7663,6 @@
    "summarized_at": "2026-11-17T08:26:08.887672+00:00"
   },
   {
-   "video_id": "zuBVh1TyFJw",
-   "title": "注目AIニュース17選～激動のAI業界のいま！NVIDIA危機・Anthropic上場・Fable 5.2・Gemini 4",
-   "url": "https://www.youtube.com/watch?v=zuBVh1TyFJw",
-   "published": "2026-11-15T06:00:03+00:00",
-   "channel_key": "iketomo",
-   "channel_name": "いけともch",
-   "default_category": "news",
-   "description": "Fable 5.2／Mythos 5.2、Gemini 4 Carbon／Hydrogen、Grok Bot 1.0など、今週の注目AIニュース17選。実際のアウトプット比較やOrcaの実演から、AIに任せられる仕事の幅と、モデルの使い分けを紹介します。\n\nNVIDIAのCEO交代、Anthropicの上場とAI研究開発能力の進化、AIによる購入・取引情報の連携、続くセキュリティ危機も解説します。\n\n▼11/28 AI時代のセキュリティ実践講座\nhttps://luma.com/iketomo261128\n\n▼新刊：システムゼロ\nhttps://link.amazon/B0h56HiRH\n\n▼新刊：Claude 最強のAI自動化術\nhttps://amzn.to/4eTUVG1\n\n▼新刊（10月発売）ひとりビジネスのためのAIエージェント活用術\nhttps://link.amazon/B0cUYGSIe\n\n▼新刊（10月発売）Gemini Notebook 推し技100\nhttps://link.amazon/B05XAyOaL\n▼2時間で学ぶ「いけともハンズオン」\nhttps://luma.com/user/usr-caLu98fa5GLuoT7\n\n▼いけともハンズオンのアーカイブ＆過去アンケート全公開\nhttps://handson.workstyle-evolution.co.jp/\n\n---\n\n▼2/25発売『Nano Banana 最強のAIアウトプット術』\nhttps://amzn.to/4rC67L7\n\n▼3/13発売『中高生のための AIが最強の家庭教師になる自宅学習法』\nhttps://amzn.to/4b15w01\n\n▼『AIの雇い方 部署別・業種別 ChatGPT導入ガイド』\nhttps://amzn.to/4oVajnj\n\n▼『Gemini 最強のAI仕事術』\nhttps://amzn.to/3JmAu7I\n\n----\n\n▼生成AI利用を習慣化するコーチングサービス～ストイシアン\nhttps://stoician.co.jp/\n\n▼Gemini 最強の初心者向けハンズオン研修\nhttps://workstyle-evolution.co.jp/hands-on/gemini\n\n-----\n\n00:00 イントロ\n01:20 Fable 5.2／Mythos 5.2：仕事を丸ごと任せる力\n10:29 ClaudeのSheets・Whiteboards・外部ツール連携\n17:31 Gemini 4 Carbon：Fableとの実力・コスト比較\n26:27 Gemini 4 Hydrogen：毎日使うAIの選び方\n33:20 Antigravity：非開発職向けKnowledge Work\n36:30 ChatGPTの企業プロフィールと接客窓口\n39:40 Grok Bot 1.0：チーム共有と背面タップ実演\n42:56 Museに専用メールアドレスが登場\n46:38 Muse Ember：低価格モデルの実力比較\n50:48 Qwen4-Max-PreviewをWebで試す\n52:14 Orca：複数AIエージェントを一括管理\n55:39 NVIDIAのCEO交代とAI業界への影響\n1:01:49 Anthropic上場：調達・評価額・投資の動き\n1:06:25 AnthropicのAI研究開発能力「閾値到達」とは\n1:12:06 ChatGPT Wallet：dotsによる購入\n1:14:12 GeminiとGoogle Wa",
-   "first_seen": "2026-11-15T19:04:35.364908+00:00",
-   "status": "pending",
-   "attempts": 0
-  },
-  {
    "video_id": "FPJaDdh0vpk",
    "title": "【今週のAIツール・ニュース総まとめ】Anthropicの最先端AIモデル「Claude Fable 5.2」/Googleの最新AIモデル「Gemini 4 Hydrogen」など",
    "url": "https://www.youtube.com/watch?v=FPJaDdh0vpk",
@@ -8102,10 +8089,20 @@
    "channel_key": "openai",
    "channel_name": "OpenAI（公式）",
    "default_category": "news",
-   "description": "A campaign that works in one market can need a different approach in the next. Kim Maniovich, Global Head of Business Marketing at Revolut, shares how her team uses AI to understand local differences and tailor campaigns faster. She also explains why she asks her team to challenge an answer even when it sounds convincing.\n\nRead the full story: https://openai.com/business/customer-stories/revolut/",
    "first_seen": "2026-11-17T21:17:56.558258+00:00",
-   "status": "pending",
-   "attempts": 0
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "RevolutのKim氏は、AIを活用して40市場の法律や規制のニュアンスを把握し、迅速に施策を最適化していると説明している。",
+    "AI出力のハルシネーション対策にとどまらず、人間とAIの双方が批判的思考を持って検証し続ける重要性を強調している。",
+    "社内ツールの多くを内製しており、OpenAI技術を活用して自社に特化した低コストで効率的な仕組みを構築していると述べている。"
+   ],
+   "for_whom": "海外展開や複数市場向けのマーケティングでAI活用を進めたいビジネス担当者",
+   "caution": "",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-11-29T07:54:49.827815+00:00"
   },
   {
    "video_id": "-O0tMcyH4Wo",
@@ -8115,10 +8112,20 @@
    "channel_key": "openai",
    "channel_name": "OpenAI（公式）",
    "default_category": "news",
-   "description": "OpenAI helps Revolut’s financial crime team investigate flagged payments and respond faster to make shopping safer. David Abitbol, AI Lead at Revolut, explains how his team tests AI systems before putting them to work. He also shares how Codex gives engineers more time to weigh up different designs and decide what to build.\n\nRead the full story: https://openai.com/business/customer-stories/revolut/",
    "first_seen": "2026-11-17T21:17:56.558258+00:00",
-   "status": "pending",
-   "attempts": 0
+   "status": "done",
+   "attempts": 0,
+   "category": "news",
+   "summary": [
+    "Revolutの担当者が、Codexを活用して技術スキルの有無に関わらずアイデアを形にできる環境を作っていると語っている。",
+    "急増する顧客対応や金融犯罪調査に対し、AIを活用することでサポート体制をスケーリングしていると説明している。",
+    "コーディング時間が30〜60%削減され、エンジニアが実装よりも設計の議論に多くの時間を割けるようになったと述べている。"
+   ],
+   "for_whom": "生成AIの企業導入事例や、開発業務・問い合わせ対応の自動化に関心があるビジネスパーソン。",
+   "caution": "",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-11-29T07:54:49.827815+00:00"
   },
   {
    "video_id": "hAASMPKkaXA",
@@ -10088,91 +10095,137 @@
    "first_seen": "2026-11-28T20:31:21.963113+00:00",
    "status": "skipped",
    "attempts": 0
+  },
+  {
+   "video_id": "3PPN6YSfY1g",
+   "title": "11/29AI相談会ライブ",
+   "url": "https://www.youtube.com/watch?v=3PPN6YSfY1g",
+   "published": "2026-11-29T05:13:19+00:00",
+   "channel_key": "saki",
+   "channel_name": "【さき】のAIでええやん。",
+   "default_category": "tech",
+   "first_seen": "2026-11-29T07:54:49.827815+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "社内でAI活用を進めようとしても相談できる相手がおらず、業務への落とし込みや普及に悩む人が多い現状を視聴者と共有している。",
+    "AIのトレンドが詳細なプロンプト入力から、AI側から自律的に提案してタスクをこなす自律型エージェントへ移行していると解説している。",
+    "1人での独学や社内推進に行き詰まっている人向けに、少人数で相談しながら進めるオンライン作業会を実施したいと述べている。"
+   ],
+   "for_whom": "仕事でのAI活用を進めたいが社内に相談相手がおらず、最新のAIエージェント動向を知りたい会社員。",
+   "caution": "概要欄にて有料のオフライン研修や無料のオンライン作業会、企業向けコンサルティングへの誘導が行われています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-11-29T07:54:49.827815+00:00"
+  },
+  {
+   "video_id": "C0QAo468zBY",
+   "title": "注目AIニュース11選～世界のAIスタートアップ30社、Claude Duetの日本展開、NVIDIAフアン氏復帰、1Passwordの情報流出",
+   "url": "https://www.youtube.com/watch?v=C0QAo468zBY",
+   "published": "2026-11-29T06:00:08+00:00",
+   "channel_key": "iketomo",
+   "channel_name": "いけともch",
+   "default_category": "news",
+   "first_seen": "2026-11-29T07:54:49.827815+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "news",
+   "summary": [
+    "Claudeで作った自作アプリをPCにインストールしてショートカット等で呼び出せる新機能や、常駐型AIであるClaude Duetの日本展開を紹介している。",
+    "Perplexityが過去のWebページや検索結果を遡って取得できる新機能Time Machineを発表したと解説している。",
+    "NVIDIAのジェンセン・フアン氏のCEO復帰と、評価額100億ドル以上の世界AIスタートアップ30社の分類や動向について解説している。"
+   ],
+   "for_whom": "最新の生成AIツールの進化や、世界の主要AI企業のビジネス動向を効率よく把握したい会社員向け。",
+   "caution": "概要欄で自著や有料のハンズオン研修、公式LINEへの誘導が行われているため、利用を検討する際は内容や費用を確認してください。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-11-29T07:54:49.827815+00:00"
   }
  ],
  "channels": {
   "nyanta": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "keito": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "saki": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "kosuke-google": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "jeff-su": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "two-minute-papers": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "iketomo": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "ai-daigaku": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "masao": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "openai": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "claude": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "google-deepmind": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "ai-explained": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "shizuma": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-11-28T20:31:21.963113+00:00",
+   "last_ok": "2026-11-29T07:54:49.827815+00:00",
    "fail_streak": 0
   }
  }
