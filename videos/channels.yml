@@ -5,7 +5,7 @@
 # `https://www.youtube.com/feeds/videos.xml?channel_id=<ID>` が <entry> を返すのを見てから。
 # ⚠️ 正しい ID でも 404 が何回も続くことがある。1回の 404 で「ID違い」と決めない。
 #
-# 🆕 2026-11-29 オーナー指示「YouTubeの要約もAIで稼ぐ系のものだけを集めて」＝稼ぐ系の8本だけにした。
+# 🆕 2026-11-29 オーナー指示「YouTubeの要約もAIで稼ぐ系のものだけを集めて」＝稼ぐ系の8本だけにした（同日、オーナー指示で8本足して16本）。
 # 外した13本（AI技術系6・AI最新情報系7）は、git の 7b93924d の時点のこのファイルにある。
 # 外した根拠＝それまでの要約済み425本のうち「AIで稼ぐ」は53本で、53本とも稼ぐ系のチャンネルの動画だった
 # （技術系・最新情報系のチャンネルからは1本も出ていない）。要約する本数も、稼ぐ系のチャンネルの分（65本/425本＝約15%）に減る＝Gemini の費用も同じだけ減る。
@@ -67,5 +67,70 @@ channels:
   - key: greg-isenberg
     name: Greg Isenberg
     channel_id: UCPjNBjflYl0-HQtUvOx0Ibw
+    category: earn
+    lang: en
+
+  # --- 2026-11-29 追加（オーナー指示「稼ぐ系のチャンネルもう少し増やして」）---
+  # 選び方＝YouTube の検索（AI副業・ChatGPT 副業・Claude Code 副業・AI automation agency など）の候補を、
+  # RSS で実測して決めた（2026-11-29）。条件は ①直近30日にショート以外の動画がある ②題が「AIで稼ぐ」の話
+  # ③成人向けや「秘密」「極秘」のような題が並んでいない。注意書き（note）は、RSS の概要欄で確かめた誘導だけ書く。
+  # 外した候補と理由（次に探すときの手間を省くため）:
+  #   副業太郎【AIで月5万GET】＝2025-07 から更新なし／AI副業マニアー東大生アオイー＝2026-03 から更新なし
+  #   ゼロからAI副業チャンネル＝ショートだけ／ひより・Yu・TOM＝直近30日にショート以外が0本
+  #   AI収益化ラボ＝成人向けの題と「秘密」「極秘」の題が並ぶ
+  #   ここなのAI大学・AIで副業を効率化_こにし・むっちょ【Claude Code攻略】＝中身がAIの使い方・ニュース中心
+  #   AIで稼ぐラジオ by イケハヤ＝ほぼ毎日・話題が暗号資産などに広い（稼ぐ話でない回の要約に費用がかかる）
+  #   らっこ@副業noteの教科書＝note の売り方が中心で、AIの話ではない
+  - key: abemutsuki
+    name: あべむつき【ラッキーマイン】
+    channel_id: UCPzSiosPjlAmQuO5VjYQFzg
+    category: earn
+    lang: ja
+    note: このチャンネルは概要欄で公式LINEの登録と特典へ誘導しています（2026年11月時点）
+
+  - key: yura
+    name: ゆら【在宅ワーク・AI副業でマイホームを目指す2児ママ】
+    channel_id: UC-46SoBFJ-vSvZoDcAZCzRw
+    category: earn
+    lang: ja
+    note: このチャンネルは概要欄で公式LINEの登録と特典へ誘導しています（2026年11月時点）
+
+  - key: suzuki-chukonen
+    name: 鈴木さん-中高年からのAI副業-
+    channel_id: UCUFAKwcutQ3WvQx4e0RE5tQ
+    category: earn
+    lang: ja
+    note: このチャンネルは概要欄で公式LINEの登録へ誘導しています（2026年11月時点）
+
+  - key: maria
+    name: AI副業チャンネル AIクリエーターMARIA
+    channel_id: UC_IWkSFj0qVD19D34mlL5Aw
+    category: earn
+    lang: ja
+    note: このチャンネルは概要欄で公式LINEの登録と特典へ誘導しています（2026年11月時点）
+
+  - key: ai-youtube-michi
+    name: AIを使ってYouTubeで稼ぐ道
+    channel_id: UCGkKhRbvDNXspkBzlBYOYzg
+    category: earn
+    lang: ja
+    note: このチャンネルは概要欄で公式LINEの登録と特典へ誘導しています（2026年11月時点）
+
+  - key: hiroki
+    name: ヒロキ@AI副業の真実【45歳のリアル】
+    channel_id: UCY8AEzrT6OP9dMSWXl2TPCA
+    category: earn
+    lang: ja
+    note: このチャンネルは概要欄で公式LINEの登録と特典へ誘導しています（2026年11月時点）
+
+  - key: mira
+    name: AI副業の真実 (データ分析) - みら
+    channel_id: UCq13nTJTnNkVu2zcdOvAnSA
+    category: earn
+    lang: ja
+
+  - key: liam-ottley
+    name: Liam Ottley
+    channel_id: UCui4jxDaMb53Gdh-AZUTPAg
     category: earn
     lang: en
