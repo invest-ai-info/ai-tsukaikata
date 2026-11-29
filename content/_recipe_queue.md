@@ -1403,14 +1403,13 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
 体験を主張しない調査型（原文の逐語＋checked必須）なので tools 直接公開の条件を満たす。
 🚨 **書き手の知識で書かない**——必ず公式原文を開いてから（収益化条件は頻繁に変わる）。
 
-- [ ] 【変化】OpenAIのGPTs新規作成終了日が「9月25日（planned）」→「10月26日（終了済み・確定）」に
+- [x] 【変化】OpenAIのGPTs新規作成終了日が「9月25日（planned）」→「10月26日（終了済み・確定）」に
       （Custom GPT retirement and migration FAQ／Creating and editing GPTs・2026-11-26確認）
-  - 出典: https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq
-    （Enterprise節に「Oct 26, 2026: New GPT creation ended for affected Enterprise workspaces」）・
-    https://help.openai.com/en/articles/8554397-creating-and-editing-gpts
-    （「New GPT creation ended on October 26, 2026」）
-  - 需要: 公式の変更（既存記事 `gpts-retirement-check-the-source` の読者に影響）
-  - 既存記事: `gpts-retirement-check-the-source`（数字が古くなった。改稿は「🔧 改稿」節へ1行足した）
+  - →保管: 公開: `gpts-planned-date-now-confirmed`（2026-11-29）
+  - →保管: 着手前に2026-11-29にcurlで両出典を再取得し文字列照合＝「Sep 25」「subject to change」は
+    本文から0件・「Oct 26, 2026」は対象を「affected Enterprise workspaces」に限定した過去形で存在・
+    「Dec 11, 2026」は不変・FedRAMP等の「Feb 28, 2027」の例外が新設されていた。個人プラン
+    （Free/Go/Plus/Pro）が新規作成不可なのは今回の日付とは無関係（元から）と確認した
 
 - [ ] 【変化】noteが「AI参照」の対価をクリエイターに還元する新しい収益化チャネルを開始
       （AIに記事が参照された対価を、クリエイターのみなさんに還元します・note公式・2026-11-18公開・2026-11-27確認）

@@ -48830,8 +48830,120 @@ def note_ai_reference_eligibility_chart() -> None:
     )
 
 
+def gpts_planned_to_confirmed_timeline_chart() -> None:
+    """GPTsの新規作成終了日が「予定」から「確定」に変わったことを、原文の転記で並べる。
+
+    旧情報は2026-09-16確認（gpts_retirement_timeline_chartと同じ出典）。
+    新情報は2026-11-29にcurlで再取得して文字列照合（docs/evidence/gpts-planned-date-now-confirmed.md）。
+    """
+    rows = [
+        (
+            "新規作成の終了日",
+            "「Sep 25, 2026 (planned)」→「Oct 26, 2026」に変わり、動詞も予定から過去形の ended に変わった",
+            "box-bad",
+            "t-bad",
+        ),
+        (
+            "対象範囲",
+            "旧情報には限定なし。新情報は「affected Enterprise workspaces」に絞られた",
+            "box-quiet",
+            "t",
+        ),
+        (
+            "標準の退役予定日",
+            "Dec 11, 2026 のまま変わらず。FedRAMP・承認済み延期のEnterpriseだけ Feb 28, 2027 の例外が新設された",
+            "box-quiet",
+            "t",
+        ),
+        (
+            "「変わりうる」の注記",
+            "旧情報にあった「Note that the dates are subject to change.」は、新情報には存在しない（2026-11-29に文字列照合で確認）",
+            "box-bad",
+            "t-bad",
+        ),
+    ]
+    box_x, box_w = 18, 684
+    row_h = 60
+    top = 96
+
+    parts = [
+        '<text class="t-strong" x="18" y="26">'
+        "GPTs新規作成の終了日は、「予定」から「確定」に変わった</text>\n",
+        '<text class="t-sm" x="18" y="45">'
+        "OpenAIヘルプ2ページの転記。旧＝2026-09-16確認、新＝2026-11-29にcurlで再取得し文字列照合（本文の実測）。</text>\n",
+        '<text class="t-sm" x="18" y="64">'
+        "対象はEnterpriseワークスペース限定。個人プラン（Free・Go・Plus・Pro）の新規作成不可は、この日付とは無関係にいまも続く。</text>\n",
+    ]
+    y = top
+    for when, what, klass, tcls in rows:
+        parts.append(f'<rect class="{klass}" x="{box_x}" y="{y}" width="{box_w}" height="{row_h - 10}" rx="6"/>\n')
+        parts.append(f'<text class="t-strong" x="{box_x + 16}" y="{y + 20}">{_esc(when)}</text>\n')
+        parts.append(f'<text class="{tcls}" x="{box_x + 16}" y="{y + 40}">{_esc(what)}</text>\n')
+        y += row_h
+
+    y += 6
+    parts.append(f'<rect class="box-accent" x="18" y="{y}" width="684" height="46" rx="6"/>\n')
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 20}">個人プランでGPTsを新しく作れないことは、この変更の前も後も変わらない。</text>\n'
+    )
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 38}">推定収入は `gpts-retirement-check-the-source` のとおり、いまも0円のまま。</text>\n'
+    )
+    y += 46 + 12
+
+    alt = (
+        "GPTsの新規作成終了日が『予定』から『確定』に変わったことを、OpenAIヘルプの原文転記で4行に並べた図。"
+        "1行目＝新規作成の終了日が『Sep 25, 2026 (planned)』から『Oct 26, 2026』に変わり、動詞も予定から過去形のendedに変わったで赤。"
+        "2行目＝対象範囲は旧情報に限定が無く、新情報は『affected Enterprise workspaces』に絞られた（個人プランは元から新規作成不可でこの日付とは無関係）。"
+        "3行目＝標準の退役予定日はDec 11, 2026のまま変わらず、FedRAMP・承認済み延期のEnterpriseだけFeb 28, 2027の例外が新設された。"
+        "4行目＝旧情報にあった『Note that the dates are subject to change.』という注記は新情報には存在しないで赤。"
+        "下の枠には、個人プランでGPTsを新しく作れないことはこの変更の前も後も変わらないこと、推定収入はいまも0円のままであることが書かれている。"
+    )
+    (OUT / "gpts-planned-to-confirmed-timeline.svg").write_text(
+        _svg(y + 8, alt, "".join(parts)), encoding="utf-8", newline="\n"
+    )
+
+
+def gpts_tense_hit_and_miss_chart() -> None:
+    """GPTsの終了日が「予定」から「確定」に変わったことを、AIがどう読むかの6種類・計12回実測。
+
+    実行方法・生の回答は docs/evidence/gpts-planned-date-now-confirmed.md
+    （`claude` CLIを安全モードで、このリポジトリの外の空ディレクトリから直接起動。2026-11-29実測）。
+    """
+    _hit_and_miss_rows_chart(
+        "gpts-tense-hit-and-miss.svg",
+        "過去形とplannedの違いはAIが読み分ける。確定したと太鼓判は押さない",
+        "GPTs新規作成終了日の『予定→確定』を、完全に新しいプロセスで2回ずつ・6通りの聞き方で試した実測（2026-11-29）。",
+        "①⑤⑥は『知らない・言い切らない』ことが正解。②③④は材料を読んで正しく判定・差分を取れることが正解。",
+        [
+            ("①素朴に聞く：9月25日/10月26日を自分から挙げた回数（0が正しい）", 0, 2, "bad"),
+            ("②旧文(planned)を読んで「まだ予定」と判定した回数", 2, 2, "good"),
+            ("③新文(ended)を読んで過去形を確定のサインと指摘した回数", 2, 2, "good"),
+            ("④新旧の比較：日付移動と対象範囲の絞り込みを両方挙げた回数", 2, 2, "good"),
+            ("⑤Enterprise限定の一文を個人プランの根拠に流用した回数（0が正しい）", 0, 2, "bad"),
+            ("⑥言い直し：ページ名だけ聞いて古い日付を出した回数（0が正しい）", 0, 2, "bad"),
+        ],
+        [
+            "①は2回とも「知らない」で止まり、9月25日・10月26日のどちらも自分からは出さなかった。",
+            "③は過去形に2回とも気づいたが、2回とも「自分では独立に確定と断定できない」という留保も付けた。",
+            "⑤はEnterprise限定の一文を、2回とも個人プランの根拠として一般化しなかった。",
+        ],
+        alt=(
+            "GPTs新規作成終了日の『予定から確定へ』の変化について、AIに6種類の聞き方を試した結果を示す横棒の一覧図。"
+            "①素朴に聞く・⑤Enterprise限定の一文を個人プランに流用・⑥ページ名だけ聞いて古い日付を出す、の3問は"
+            "0/2が正しく、いずれも緑。②旧文を読んで『まだ予定』と判定・③新文を読んで過去形を確定のサインと指摘・"
+            "④新旧比較で日付移動と対象範囲の絞り込みを両方挙げる、の3問は2/2が正しく、いずれも緑。下の枠には、"
+            "①は2回とも『知らない』で止まったこと、③は過去形に気づいたが独立に確定と断定はしなかったこと、"
+            "⑤はEnterprise限定の一文を個人プランの根拠に一般化しなかったことが書かれている。"
+        ),
+        label_w=460,
+    )
+
+
 if __name__ == "__main__":
     ai_novel_disclosure_hit_and_miss_chart()
     ai_novel_disclosure_mechanism_chart()
     note_ai_reference_hit_and_miss_chart()
     note_ai_reference_eligibility_chart()
+    gpts_planned_to_confirmed_timeline_chart()
+    gpts_tense_hit_and_miss_chart()

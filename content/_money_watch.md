@@ -51,10 +51,11 @@
 | `ai-novel-narou-vs-kakuyomu-disclosure` | recipes | 2026-11-27 | 変化なし（出典2/2件取得・照合1個一致。4区分の定義・禁止条文・カクヨムのタグ文言を目で原文と全文照合し一致） |
 | `ai-stock-images-adobe-vs-pixta` | recipes | 2026-11-26 | 開けず＝経路遮断（pixta.jp・helpx.adobe.comとも許可リスト外） |
 | `ai-writing-rate-below-the-rule-of-thumb` | recipes | 2026-11-26 | 変化なし（出典6/6件取得・照合3個すべて一致） |
-| `gpts-retirement-check-the-source` | recipes | 2026-11-26 | 変化あり→キューへ（GPTs新規作成終了日が9/25予定→10/26終了済みに） |
+| `gpts-retirement-check-the-source` | recipes | 2026-11-29 | 変化あり→記事化済み（GPTs新規作成終了日が9/25予定→10/26終了済みに。follow-up記事`gpts-planned-date-now-confirmed`を2026-11-29公開） |
 | `instagram-two-gates-500-and-10000` | recipes | 2026-11-27 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得） |
 | `kindle-ai-disclosure-check` | recipes | 2026-11-27 | 変化なし（出典1/1件取得・照合1個一致。AI生成/AIアシストの定義文を目で原文と全文照合し一致。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
 | `kindle-royalty-formula` | recipes | 2026-11-28 | 変化なし（出典2/2件取得・照合3個すべて一致。配信コスト1円/MB・最低1円・10MB以上は差し引かれない例外・70%価格帯250円〜1,650円〈税込〉・消費税10%・KDPセレクト未登録時は35%になる条文を目で原文と全文照合し一致） |
+| `gpts-planned-date-now-confirmed` | recipes | 2026-11-29 | 変化なし（出典2/2件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。「Sep 25」「subject to change」の消失・「Oct 26, 2026」確定・「Dec 11, 2026」不変・「Feb 28, 2027」例外新設をcurlで文字列照合し一致） |
 | `note-ai-reference-compensation-unknown-to-ai` | recipes | 2026-11-29 | 変化なし（出典1/1件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。対象コンテンツ・対象期間・対象外・申込不要・分配の考え方・受取方法・支払い時期・学習拒否設定との関係・ヘルプページ案内の有無を目で原文と全文照合し一致） |
 | `note-fee-before-you-sell` | recipes | 2026-11-28 | 開けず＝経路遮断（出典1/1件とも`help-note.com`。`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達） |
 | `note-membership-monthly-formula` | recipes | 2026-11-28 | 開けず＝経路遮断（出典4件のうち`help-note.com`3件が未到達。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字の範囲で一致） |

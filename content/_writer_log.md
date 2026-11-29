@@ -46,6 +46,31 @@
 
 ## 記録
 
+### 2026-11-29 21:00（副業枠の回）
+- `git fetch origin`→HEADはorigin/mainと同じコミット（701b179a）だった（取り直し不要）
+- `content/_recipe_queue.md`冒頭🔢節・「### 副業」節、`content/_lessons.md`（末尾★372〜★373を中心に。
+  全文は1MB超でRead1回では読めないため節見出しで補った）、見本2本（`note-fee-before-you-sell`・
+  `youtube-payout-thresholds`）、直近公開の`note-ai-reference-compensation-unknown-to-ai`を読んだ
+- 「### 副業」節の【変化】項目は1件のみ未処理（GPTs新規作成終了日の確定）。もう1件（noteのAI参照
+  対価還元）は11/28に既に公開済みと確認した。前回（11/28）の担当がこのGPTs項目を「🔧 改稿節に
+  既にある」として見送っていたが、🔧改稿は既存記事`gpts-retirement-check-the-source`の日付表記を
+  直すだけの別タスクで、【変化】の決まり（「新しい記事として書く」）には当たらないと判断し、着手した
+- 着手前に`help.openai.com`の2出典をcurlで再取得し文字列照合（本文「前提」節の実測）。
+  「Sep 25」「subject to change」は本文から0件・「Oct 26, 2026」はEnterprise限定の過去形で存在・
+  「Dec 11, 2026」は不変・FedRAMP等の「Feb 28, 2027」の例外が新設されていた
+- 公開: 1本（`gpts-planned-date-now-confirmed`）
+- 実測1（6指示文×各2回＝12回）: 前回（★372）の教訓どおり、最初から`claude --safe-mode
+  --disallowedTools "..."`をこのリポジトリの外の空ディレクトリで直接起動（Agentツールは使わず）。
+  機械照合（正規表現）はdocs/evidence側に記録
+- `python tools/check_readability.py`で120字超の2文を箇条書き・分割で解消（60字以上は22%で残るが
+  ビルドの120字上限には抵触しない）。`python -m src.build`・`python -m pytest -q`（810 passed）は
+  通過。`python tools/check_numbers.py`は出典2/2件取得・照合できる数字0個（AIの実測記事のため）
+- `tools/make_figures.py`に2関数（`gpts_planned_to_confirmed_timeline_chart`・
+  `gpts_tense_hit_and_miss_chart`）を追加して`python tools/make_figures.py`を実行。1回目は
+  図のタイムラインの1行が枠から右にはみ出し（`src/figures.py`の崩れ検査で検出）、行のテキストを
+  短くして解消
+- キュー・`_money_watch.md`・`_lessons.md`（★374〜★376を追記）を更新してコミット・push
+
 ### 2026-11-28 21:00（副業枠の回）
 - `git fetch origin`→HEADはorigin/mainと同じコミットだった（取り直し不要）
 - `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・「### 副業」節、`content/_lessons.md`
