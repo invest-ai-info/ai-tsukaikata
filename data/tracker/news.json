@@ -6195,60 +6195,6 @@
       "uid": "37ceb0820d3e35d8",
       "url": "https://www.anthropic.com/news/improving-alignment-security-efforts",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-08-31T23:53:13.286183+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-08-31T07:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Polimill uses OpenAI GPT models and Codex to help municipalities search and use administrative knowledge while accelerating development.",
-      "summary_ja": "Polimillが次世代公共AI基盤を構築\nOpenAIのGPTやCodexを活用し\n自治体の行政知識活用や開発を支援",
-      "summary_source": "gemini",
-      "title": "Polimill builds Japan's next-generation public AI infrastructure",
-      "uid": "625c51f7723daf46",
-      "url": "https://openai.com/index/polimill",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-01T10:12:33.666975+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-08-31T07:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI supports California SB 1119, advancing strong, age-appropriate AI safeguards for teens while preserving opportunities to learn, create, and explore.",
-      "summary_ja": "OpenAIが若者のAI利用の安全確保法案を支持\nカリフォルニア州のSB 1119で、ティーン向けに強力な安全策を進める\n学習や創造の機会は奪わない形で進める",
-      "summary_source": "gemini",
-      "title": "OpenAI supports California’s bill to advance youth AI safety",
-      "uid": "ed0def82a1d4e1d9",
-      "url": "https://openai.com/index/supporting-california-bill-advance-ai-youth-safety",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-08-31T13:58:05.785698+00:00",
-      "importance": "major",
-      "label": "DeepSeek 新モデル",
-      "published": "2026-08-31T06:16:18+00:00",
-      "source_id": "hf-deepseek",
-      "summary": "HuggingFace に新しいモデル deepseek-ai/DeepSeek-V4-Flash-Vision-Exp が公開されました。",
-      "title": "deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-      "uid": "f9c2b6679fd1c8d0",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
-      "vendor": "DeepSeek"
-    },
-    {
-      "first_seen": "2026-08-31T20:08:43.772152+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-08-31T04:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "ChatGPT Ads reaches $1 billion in annualized revenue run rate and expands globally, supporting broader access to AI through free and affordable options.",
-      "summary_ja": "ChatGPT広告の年間売上見込みが10億ドルに\n世界展開し、無料や安価な選択肢でAI利用を拡大。",
-      "summary_source": "gemini",
-      "title": "A milestone in expanding access to AI",
-      "uid": "84469385fbefea78",
-      "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads",
-      "vendor": "OpenAI"
     }
   ]
 }

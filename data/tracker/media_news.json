@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-29T10:31:17.698800+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-11-29T09:43:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AI推論エンジン「llama.cpp」をAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」が話題となっています。 続きを読む...",
+      "title": "ローカルでAIを実行するためのllama.cppをAMD製GPU向けに最適化した「llama-cpp-rdna-boosts」",
+      "uid": "67adee8a5149d32b",
+      "url": "https://gigazine.net/news/20261129-llama-cpp-rdna-boosts/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-11-29T02:09:44.250456+00:00",
       "importance": "minor",
       "label": "ITmedia AI+",
@@ -2386,18 +2398,6 @@
       "title": "ドンキの「AI社員」近藤あい、店頭ポスターやSNSに起用　11月23日正式デビュー",
       "uid": "44966e84f99d0aaa",
       "url": "https://japan.cnet.com/article/35255239/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-11-21T02:22:14.226362+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-11-20T22:00:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "Googleの有料AIプラン「Google AI Ultra」に付属するYouTube Premiumが、日本でもファミリープランに変更された。従来は契約者本人だけが利用できる個人プランだったが、契約者本人に加え、同居する家族最大5人も追加料金なしで利用できる。",
-      "title": "「Google AI Ultra」のYouTube Premium、同居家族最大5人と共有可能に　日本も対象",
-      "uid": "2be5c37260a87d6e",
-      "url": "https://japan.cnet.com/article/35255226/",
       "vendor": "CNET Japan"
     }
   ]
