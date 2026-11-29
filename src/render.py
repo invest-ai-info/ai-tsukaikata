@@ -137,7 +137,7 @@ def render_site(
     # noindex＋sitemap 外（build.py の section_paths に入れない）＝検索結果ページを Google に拾わせない
     pages["search/index.html"] = env.get_template("search.html").render(
         page_title="記事を探す",
-        description="記事・AI動画まとめの動画（過去の分も）・直近1か月のニュースから探します。",
+        description="記事・AIで稼ぐ動画まとめの動画（過去の分も）・直近1か月のニュースから探します。",
         canonical=f"{config.SITE_URL}/search/",
         og_type="website",
         hide_header_search=True,   # 本文の大きい窓だけにする（同じ窓が2つ並ばない）
@@ -175,8 +175,8 @@ def render_site(
 
     if videos:
         pages["videos/index.html"] = env.get_template("videos.html").render(
-            page_title="AI動画まとめ",
-            description="YouTube の AI 関連の動画を、AI技術・AIで稼ぐ・AI最新情報の3つに分け、"
+            page_title="AIで稼ぐ動画まとめ",
+            description="YouTube の、AIを使って稼ぐことを扱う動画を集め、"
                         "Gemini が動画を見て日本語で要約した一覧。",
             canonical=f"{config.SITE_URL}/videos/",
             og_type="website",
@@ -189,7 +189,7 @@ def render_site(
             if not section["count"]:
                 continue
             pages[f"videos/{section['key']}/index.html"] = list_template.render(
-                page_title=f"{section['label']}の動画（AI動画まとめ）",
+                page_title=f"{section['label']}の動画（AIで稼ぐ動画まとめ）",
                 description=f"{section['lead']}Gemini が動画を見て日本語で要約した、新しい順の一覧。",
                 canonical=f"{config.SITE_URL}{section['url']}",
                 og_type="website",
@@ -197,7 +197,7 @@ def render_site(
             )
             for month in section["months"]:
                 pages[f"videos/{section['key']}/{month['key']}/index.html"] = list_template.render(
-                    page_title=f"{section['label']}の動画 {month['label']}（AI動画まとめ）",
+                    page_title=f"{section['label']}の動画 {month['label']}（AIで稼ぐ動画まとめ）",
                     description=f"{month['label']}に公開された「{section['label']}」の動画"
                                 f"{month['count']}本を、Gemini が動画を見て日本語で要約した一覧。",
                     canonical=f"{config.SITE_URL}{month['url']}",

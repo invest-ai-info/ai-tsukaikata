@@ -1,96 +1,22 @@
-# AI動画まとめ（/videos/）で集める YouTube チャンネル。
+# AIで稼ぐ動画まとめ（/videos/）で集める YouTube チャンネル。
 #
 # 2026-10-02 に3分類×候補を調べ、すべて RSS が実際に取れることを確かめてから載せた
 # （オーナー承認）。足すときも同じく、channel_id を @ハンドルのページで確かめ、
 # `https://www.youtube.com/feeds/videos.xml?channel_id=<ID>` が <entry> を返すのを見てから。
 # ⚠️ 正しい ID でも 404 が何回も続くことがある。1回の 404 で「ID違い」と決めない。
 #
-# category は「既定の分類」。最終的な分類は動画ごとに Gemini が決める
-# （技術系のチャンネルが稼ぐ話をする回もあるため）。
+# 🆕 2026-11-29 オーナー指示「YouTubeの要約もAIで稼ぐ系のものだけを集めて」＝稼ぐ系の8本だけにした。
+# 外した13本（AI技術系6・AI最新情報系7）は、git の 7b93924d の時点のこのファイルにある。
+# 外した根拠＝それまでの要約済み425本のうち「AIで稼ぐ」は53本で、53本とも稼ぐ系のチャンネルの動画だった
+# （技術系・最新情報系のチャンネルからは1本も出ていない）。要約する本数も、稼ぐ系のチャンネルの分（65本/425本＝約15%）に減る＝Gemini の費用も同じだけ減る。
+# ⚠️ 外したチャンネルの動画は、次の回の videos.run が videos.json から消す（store.prune）。
+#
+# category は「既定の分類」。最終的な分類は動画ごとに Gemini が決める。
+# サイトに載せるのは Gemini が earn と決めた動画だけ（src/videos.py の SECTIONS）。
 #   tech = AI技術系 / earn = AIで稼ぐ系 / news = AI最新情報系
 # note は、カードに出す注意書き（チャンネル単位で確かめた事実だけ書く）。
 
 channels:
-  # --- AI技術系 ---
-  - key: nyanta
-    name: にゃんたのAIチャンネル
-    channel_id: UCZQVTC3uLCyuJUOcRlguazA
-    category: tech
-    lang: ja
-
-  - key: keito
-    name: KEITO【AI&WEB ch】
-    channel_id: UCfapRkagDtoQEkGeyD3uERQ
-    category: tech
-    lang: ja
-
-  - key: saki
-    name: 【さき】のAIでええやん。
-    channel_id: UCCIPlDofGZVef3HArQBRrEw
-    category: tech
-    lang: ja
-
-  - key: kosuke-google
-    name: こーすけ先生のGoogle塾
-    channel_id: UC_kTlZMryHFPMc7QMi4g0VQ
-    category: tech
-    lang: ja
-
-  - key: jeff-su
-    name: Jeff Su
-    channel_id: UCwAnu01qlnVg1Ai2AbtTMaA
-    category: tech
-    lang: en
-
-  - key: two-minute-papers
-    name: Two Minute Papers
-    channel_id: UCbfYPyITQ-7l4upoX8nvctg
-    category: tech
-    lang: en
-
-  # --- AI最新情報系 ---
-  - key: iketomo
-    name: いけともch
-    channel_id: UCpUQnk6MaY4o3NdgJmv10cw
-    category: news
-    lang: ja
-
-  - key: ai-daigaku
-    name: AI大学【AI&ChatGPT最新情報】
-    channel_id: UCXo1SsIDZ_dke2Nr1r3qk6w
-    category: news
-    lang: ja
-
-  - key: masao
-    name: まさおAIじっくり解説ch
-    channel_id: UCvHpETRVi1tXeRJoYiXHJqw
-    category: news
-    lang: ja
-
-  - key: openai
-    name: OpenAI（公式）
-    channel_id: UCXZCJLdBC09xxGZ6gcdrc6A
-    category: news
-    lang: en
-
-  - key: claude
-    name: Claude（Anthropic 公式）
-    channel_id: UCV03SRZXJEz-hchIAogeJOg
-    category: news
-    lang: en
-
-  - key: google-deepmind
-    name: Google DeepMind（公式）
-    channel_id: UCP7jMXSY2xbc3KCAE0MHQ-A
-    category: news
-    lang: en
-
-  - key: ai-explained
-    name: AI Explained
-    channel_id: UCNJ1Ymd5yFuUPtn21xtRbbw
-    category: news
-    lang: en
-
   # --- AIで稼ぐ系（2026-10-02 オーナー判断＝注意書きを付けて載せる）---
   # 誇大さの評価は調査時のもの（概要欄の誘導・題の金額）。
   - key: shizuma

@@ -43,7 +43,7 @@ def build_prompt(video: dict, today: str | None = None) -> str:
     渡さないと「架空の未来のモデル」と注意書きを付ける（2026-10-02 の初回実行で実際に起きた）。"""
     today = today or datetime.now(timezone.utc).date().isoformat()
     description = video.get("description", "").strip() or "（なし）"
-    return f"""あなたは、AIで仕事を自動化したい日本の会社員向けサイトの編集者です。
+    return f"""あなたは、AIで稼ぐことに興味がある日本の人向けサイトの編集者です。
 渡したYouTube動画を見て、次のJSONだけを返してください。説明や前置きは書かないでください。
 
 {{"is_ai": true, "category": "tech", "summary": ["1行目", "2行目", "3行目"], "for_whom": "こんな人向け", "caution": ""}}

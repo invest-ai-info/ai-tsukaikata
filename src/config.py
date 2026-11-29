@@ -21,7 +21,7 @@ TOP_NAV = [
     {"label": "稼ぎ方の調べもの", "url": "/scenes/money/"},
     {"label": "AI詐欺を防ぐ", "url": "/scenes/safety/"},
     {"label": "最新アップデート情報", "url": "/news/"},
-    {"label": "AI動画まとめ", "url": "/videos/"},
+    {"label": "AIで稼ぐ動画まとめ", "url": "/videos/"},   # 2026-11-29〜 稼ぐ系の動画だけ
     {"label": "これまでの記事", "url": "/recipes/"},
 ]
 

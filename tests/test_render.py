@@ -307,7 +307,7 @@ def test_tools_button_left_the_top_nav_but_the_page_stays():
 def test_top_nav_order_puts_money_first():
     from src import config
     assert [i["label"] for i in config.TOP_NAV] == [
-        "はじめての方へ", "稼ぎ方の調べもの", "AI詐欺を防ぐ", "最新アップデート情報", "AI動画まとめ", "これまでの記事"]
+        "はじめての方へ", "稼ぎ方の調べもの", "AI詐欺を防ぐ", "最新アップデート情報", "AIで稼ぐ動画まとめ", "これまでの記事"]
     assert [i["url"] for i in config.TOP_NAV] == [
         "/guide/", "/scenes/money/", "/scenes/safety/", "/news/", "/videos/", "/recipes/"]
 

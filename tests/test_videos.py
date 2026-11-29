@@ -199,6 +199,8 @@ def test_prompt_includes_description_and_caution_rules():
                                   "default_category": "earn", "description": "LINE登録"},
                                  today="2026-10-02")
     assert "LINE登録" in prompt and "出演者の主張" in prompt
+    assert prompt.startswith("あなたは、AIで稼ぐことに興味がある")   # 段1b の読者（2026-11-29）
+    assert "会社員" not in prompt
     # 知らないモデル名を「架空」と書かせない（初回実行で実際に起きた）
     assert "今日は 2026-10-02" in prompt and "実在するもの" in prompt
 
@@ -311,10 +313,34 @@ def test_main_without_key_collects_but_does_not_summarize(tmp_path, monkeypatch)
     assert [v["status"] for v in saved["videos"]] == ["pending"]
 
 
+def test_main_does_not_summarize_videos_of_removed_channels(tmp_path, monkeypatch):
+    """channels.yml から外したチャンネルの要約待ちは、要約する前に片づける（Gemini の費用を使わない）。"""
+    monkeypatch.setenv("GEMINI_API_KEY", "dummy")
+    monkeypatch.setattr(run, "load_channels", lambda: [CHANNEL])
+    monkeypatch.setattr(feed, "fetch_feed", lambda channel_id: FEED)
+    asked = []
+
+    def fake_client(api_key):
+        def call(video):
+            asked.append(video["channel_key"])
+            return _reply(), "gemini-test"
+        return call
+
+    monkeypatch.setattr(gemini, "client", fake_client)
+    data = store.empty()
+    store.merge(data, {**CHANNEL, "key": "dropped"}, [_entry("ZZZZZZZZZZZ")], NOW)
+    path = tmp_path / "videos.json"
+    store.save(path, data)
+    assert run.main(["--data", str(path)], now=NOW) == 0
+    assert asked == ["test"]
+    assert {v["channel_key"] for v in store.load(path)["videos"]} == {"test"}
+
+
 def test_real_channels_file_is_valid():
     channels = run.load_channels()
     assert len(channels) >= 3
-    assert {c["category"] for c in channels} == set(gemini.CATEGORIES)
+    # 2026-11-29 オーナー指示「AIで稼ぐ系のものだけを集めて」＝稼ぐ系のチャンネルだけ
+    assert {c["category"] for c in channels} == {"earn"}
     for channel in channels:
         assert re.fullmatch(r"UC[A-Za-z0-9_-]{22}", channel["channel_id"]), channel["key"]
 
@@ -347,20 +373,37 @@ def test_load_videos_missing_or_no_done_is_none(tmp_path):
 def test_load_videos_groups_and_forces_youtube_link(tmp_path):
     result = site_videos.load_videos(_write(tmp_path, _done_data()), run.CHANNELS_PATH)
     sections = {s["key"]: s for s in result["sections"]}
-    assert list(sections) == ["tech", "earn", "news"]
+    assert list(sections) == ["earn"]
     entry = sections["earn"]["latest"][0]
     assert entry["url"] == "https://www.youtube.com/watch?v=AAAAAAAAAAA"
     assert entry["thumbnail"].startswith("https://i.ytimg.com/vi/AAAAAAAAAAA/")
     assert "LINE" in entry["note"]          # channels.yml の注意書きが付く
     assert sections["earn"]["url"] == "/videos/earn/"
-    assert sections["tech"]["latest"] == [] and sections["tech"]["count"] == 0
 
 
-def _many(count, category="tech", start=datetime(2026, 10, 31, 0, 0, tzinfo=timezone.utc)):
+def test_load_videos_shows_only_earn(tmp_path):
+    """Gemini が tech / news に分けた動画は載せない（稼ぐ系のチャンネルでも、稼ぐ話でない回がある）。"""
+    data = _done_data()
+    base = data["videos"][0]
+    data["videos"] += [{**base, "video_id": "TTTTTTTTTTT", "category": "tech"},
+                       {**base, "video_id": "NNNNNNNNNNN", "category": "news"}]
+    result = site_videos.load_videos(_write(tmp_path, data), run.CHANNELS_PATH)
+    assert [s["key"] for s in result["sections"]] == ["earn"]
+    assert [e["video_id"] for e in result["sections"][0]["latest"]] == ["AAAAAAAAAAA"]
+    assert result["total"] == 1
+
+
+def test_load_videos_without_earn_is_none(tmp_path):
+    """稼ぐ話の動画が1本も無い＝ページもボタンも出さない。"""
+    path = _write(tmp_path, _done_data(category="tech"))
+    assert site_videos.load_videos(path, run.CHANNELS_PATH) is None
+
+
+def _many(count, category="earn", start=datetime(2026, 10, 31, 0, 0, tzinfo=timezone.utc)):
     """1日1本ずつ過去へさかのぼる要約済み動画。"""
     return [
         {"video_id": f"V{i:010d}", "title": f"題{i}", "url": "x",
-         "published": (start - timedelta(days=i)).isoformat(), "channel_key": "nyanta",
+         "published": (start - timedelta(days=i)).isoformat(), "channel_key": "greg-isenberg",
          "channel_name": "ch", "status": "done", "category": category,
          "summary": [f"要約{i}"], "for_whom": "", "caution": ""}
         for i in range(count)
@@ -378,16 +421,16 @@ def test_load_videos_splits_top_latest_and_months(tmp_path):
     # 10/31 から70日さかのぼる＝10月・9月・8月（日付は日本時間で数える）
     assert [m["key"] for m in months] == ["2026-10", "2026-09", "2026-08"]
     assert [m["label"] for m in months] == ["2026年10月", "2026年9月", "2026年8月"]
-    assert months[1]["url"] == "/videos/tech/2026-09/"
+    assert months[1]["url"] == "/videos/earn/2026-09/"
     assert sum(m["count"] for m in months) == 70
     assert all(len(m["entries"]) == m["count"] for m in months)
     # 飛び先＝分類のページに並ぶ20本は分類のページ、それより前は月のページ
-    assert section["latest"][0]["page_url"] == "/videos/tech/#v-V0000000000"
-    assert section["latest"][-1]["page_url"] == "/videos/tech/#v-V0000000019"
-    assert months[-1]["entries"][-1]["page_url"] == "/videos/tech/2026-08/#v-V0000000069"
+    assert section["latest"][0]["page_url"] == "/videos/earn/#v-V0000000000"
+    assert section["latest"][-1]["page_url"] == "/videos/earn/#v-V0000000019"
+    assert months[-1]["entries"][-1]["page_url"] == "/videos/earn/2026-08/#v-V0000000069"
     assert site_videos.page_paths({"sections": [section]}) == (
-        "/videos/", "/videos/tech/",
-        "/videos/tech/2026-10/", "/videos/tech/2026-09/", "/videos/tech/2026-08/")
+        "/videos/", "/videos/earn/",
+        "/videos/earn/2026-10/", "/videos/earn/2026-09/", "/videos/earn/2026-08/")
 
 
 def test_load_videos_months_use_japan_time(tmp_path):
@@ -447,6 +490,11 @@ def test_build_renders_videos_page_and_button(tmp_path):
     assert 'href="/videos/earn/"' in top
     assert "要約の一行目です" not in top
     assert "題&lt;b&gt;" in top
+    # 稼ぐ系だけになった（2026-11-29）＝名前は「AIで稼ぐ動画まとめ」、分類のタブは出さない
+    assert "AIで稼ぐ動画まとめ</h1>" in top
+    assert 'class="video-tabs"' not in top and 'class="video-tabs"' not in page
+    assert "AIで稼ぐ動画まとめ</a>" in page             # パンくず
+    assert "AIで稼ぐ動画まとめ" in files["index.html"]  # トップのボタン
     # 動画が0本の分類はページを作らず、リンクも出さない
     assert "videos/tech/index.html" not in files
     assert 'href="/videos/tech/"' not in top
@@ -488,8 +536,8 @@ def test_search_index_has_past_videos_with_month_page_links(tmp_path):
     assert errors == []
     hits = {e["title"]: e["url"] for e in json.loads(files["search-videos.json"])}
     assert len(hits) == 25
-    assert hits["題0"] == "/videos/tech/#v-V0000000000"
-    assert hits["題24"] == "/videos/tech/2026-10/#v-V0000000024"
+    assert hits["題0"] == "/videos/earn/#v-V0000000000"
+    assert hits["題24"] == "/videos/earn/2026-10/#v-V0000000024"
     # 飛び先のカードが実際にそのページにある
     for url in hits.values():
         path, anchor = url.split("#")

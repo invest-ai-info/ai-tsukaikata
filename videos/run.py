@@ -96,6 +96,9 @@ def main(argv=None, now: datetime | None = None) -> int:
     print(f"チャンネル {len(channels)}本を確認します")
     added = collect(data, channels, now)
 
+    # 要約より先に片づける＝channels.yml から外したチャンネルの要約待ちに Gemini の費用を使わない（2026-11-29）
+    removed = store.prune(data, now, {c["key"] for c in channels})
+
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     summarized = 0
     if args.no_summarize:
@@ -106,7 +109,6 @@ def main(argv=None, now: datetime | None = None) -> int:
         print(f"要約します（最大{args.max_summaries}本）")
         summarized = summarize(data, gemini.client(api_key), now, args.max_summaries)
 
-    removed = store.prune(data, now, {c["key"] for c in channels})
     store.save(args.data, data)
 
     counts = {}

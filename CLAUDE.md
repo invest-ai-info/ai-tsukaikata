@@ -37,7 +37,7 @@ API同期で「SYNC禁忌」ルールがあるが、こちらは**普通のgit�
 | GitHub | `invest-ai-info/ai-tsukaikata`（public） |
 | ドメイン | `ai-tsukaikata.com`（2026-08-01 取得済み。GitHub Pages への接続は2段目の作業） |
 | Python | 3.12.10。依存は `requirements.txt`（feedparser / PyYAML / pytest / Jinja2 / Markdown） |
-| テスト | `python -m pytest -q` → **810 passed**（2026-11-28 実測） |
+| テスト | `python -m pytest -q` → **813 passed**（2026-11-29 実測） |
 | 記事の数字の照合 | `python tools/check_numbers.py <記事>` → 出典に無い数字を報告（ビルドには組み込まない） |
 | 図の生成 | `python tools/make_figures.py` → `static/images/` に再生成。**座標は計算で出す** |
 
@@ -408,13 +408,22 @@ major で絞っても37件が25件になるだけで絞り込みにならない�
 | コピー | `static/js/copy.js` が指示文にコピーボタンを足す。JSが無くても指示文は読める |
 | 配信 | `.github/workflows/build.yml` — push で テスト → ビルド → Pages |
 
-### 🎬 AI動画まとめ（/videos/・2026-10-02）
+### 🎬 AIで稼ぐ動画まとめ（/videos/・2026-10-02。2026-11-29 に稼ぐ系だけへ絞った）
 
-YouTube の AI 動画を集め、Gemini に**動画そのものを見せて**日本語で要約する。分類は AI技術／AIで稼ぐ／AI最新情報。
+YouTube の動画を集め、Gemini に**動画そのものを見せて**日本語で要約する。
 設計＝`docs/superpowers/specs/2026-10-02-ai-videos-design.md`（オーナーの決定事項もここ）。
 
+🆕 **2026-11-29 オーナー指示「YouTubeの要約もAIで稼ぐ系のものだけを集めて」**:
+
+- **チャンネルは稼ぐ系の8本だけ**（`videos/channels.yml`）。外した13本（AI技術系6・AI最新情報系7）は `7b93924d` の時点の同じファイルにある
+- 根拠＝それまでの要約済み425本のうち「AIで稼ぐ」は53本で、**53本とも稼ぐ系のチャンネルの動画**だった（ほかの13本からは0本）
+- **載せるのは Gemini が `earn` と決めた動画だけ**（`src/videos.py` の `SECTIONS`）。稼ぐ系のチャンネルでも tech / news の回は載せない
+- 名前は「**AIで稼ぐ動画まとめ**」（トップのボタン・題・パンくず）。URL は `/videos/` と `/videos/earn/`（`/videos/tech/`・`/videos/news/` は無くなった）
+- 外したチャンネルの動画は、次の `videos.run` が `videos.json` から消す（`store.prune`）。**要約より先に片づける**ように順番を変えた＝外したチャンネルの要約待ちに Gemini の費用を使わない
+- 要約する本数は約15%（65本/425本）に減る＝**Gemini の費用も同じだけ減る見込み**（10月 ¥500）
+
 - **トラッカーとは別の仕組み**（`videos/`・`.github/workflows/videos.yml`・6時間おき）。メール通知を巻き込まないため
-- チャンネル＝`videos/channels.yml`（21本・2026-10-02 オーナー承認）。足すときは RSS が `<entry>` を返すのを見てから
+- チャンネル＝`videos/channels.yml`（21本・2026-10-02 オーナー承認 → **2026-11-29 に稼ぐ系の8本へ**）。足すときは RSS が `<entry>` を返すのを見てから
 - 🚨 **YouTube の RSS は正しい ID でも 404/500 を何回も返す**（調査で最大30回）。`feed.py` が再試行する。
   1回の 404 で「ID違い」と決めない。チャンネルごとの連続失敗は `videos.json` の `channels` に残る
 - 要約＝1回4本・最初の30分だけ・**低い画質**（2026-11-19〜）。🚨 **無料枠ではない**＝キーは marketwatch と同じ課金ありの

@@ -1,14 +1,17 @@
 {% extends "base.html" %}
 {% block content %}
 {% import "_macros.html" as macros %}
-<h1 class="article-title">AI動画まとめ</h1>
-<p class="article-meta">YouTube の AI 関連の動画を自動で集め、Google の AI（Gemini）が動画を見て日本語で要約した一覧です。要約は機械が作ったもので、運営者は内容を確かめていません。長い動画は最初の30分から要約しています。</p>
+<h1 class="article-title">AIで稼ぐ動画まとめ</h1>
+<p class="article-meta">YouTube の、AIを使って稼ぐことを扱う動画を自動で集め、Google の AI（Gemini）が動画を見て日本語で要約した一覧です。要約は機械が作ったもので、運営者は内容を確かめていません。長い動画は最初の30分から要約しています。</p>
 
+{# 分類のタブは、分類が2つ以上あるときだけ（2026-11-29〜 稼ぐ系の1つだけ） #}
+{% if videos.sections | selectattr("count") | list | length > 1 %}
 <nav class="video-tabs" aria-label="動画の分類">
   {% for section in videos.sections if section.count %}
   <a class="video-tab" href="{{ section.url }}">{{ section.label }}<span class="video-tab-count">{{ section.count }}</span></a>
   {% endfor %}
 </nav>
+{% endif %}
 
 {# 入口は分類ごとに最新の数本だけ（題とサムネ）。要約は分類のページで読む（2026-10-06 オーナー指示「長くて見づらい」） #}
 {% for section in videos.sections %}

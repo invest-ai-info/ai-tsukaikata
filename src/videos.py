@@ -1,5 +1,8 @@
 # -*- coding: utf-8 -*-
-"""data/videos/videos.json を読んで、/videos/（AI動画まとめ）に渡す形へ整える。
+"""data/videos/videos.json を読んで、/videos/（AIで稼ぐ動画まとめ）に渡す形へ整える。
+
+🆕 2026-11-29 オーナー指示「AIで稼ぐ系のものだけを集めて」＝載せる分類は earn だけ（SECTIONS）。
+Gemini が tech / news に分けた動画は、データに残っていても載せない。
 
 ページは3段（2026-10-06・オーナー判断「長くて見づらい・過去の動画も見たい」）:
   /videos/                 入口。分類ごとに最新 TOP_PER_SECTION 本（題とサムネだけ）
@@ -25,10 +28,9 @@ JST = timezone(timedelta(hours=9))
 PER_SECTION = 20        # 分類のページに並べる本数（＝サイト内検索に入る本数）
 TOP_PER_SECTION = 6     # 入口に並べる本数
 
+# 載せる分類（2026-11-29〜 earn だけ。それまでは tech「AI技術」・news「AI最新情報」もあった）
 SECTIONS = (
-    ("tech", "AI技術", "AIの仕組みや、ツールの使い方・設定・自動化の手順を解説している動画。"),
     ("earn", "AIで稼ぐ", "AIを使った副業・仕事の受注・販売などを扱う動画。"),
-    ("news", "AI最新情報", "新しいモデルや新機能、各社の発表を扱う動画。"),
 )
 
 VIDEO_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
@@ -129,7 +131,9 @@ def load_videos(path: Path, channels_path: Path, per_section: int = PER_SECTION,
         raise VideoError(f"{path} の形が違います（videos の一覧がありません）")
 
     notes = load_notes(channels_path)
-    entries = [_entry(v, notes) for v in data["videos"] if v.get("status") == "done"]
+    shown = {key for key, _, _ in SECTIONS}
+    entries = [_entry(v, notes) for v in data["videos"]
+               if v.get("status") == "done" and v.get("category") in shown]
     if not entries:
         return None
     entries.sort(key=lambda e: e["published"], reverse=True)

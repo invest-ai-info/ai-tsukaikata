@@ -17,7 +17,7 @@
   var DEBOUNCE_MS = 150;
   // 当たり方の点。タイトル > タグ > 説明文 > 見出し。語ごとに最も高い当たり方を採る
   var WEIGHTS = { title: 4, tags: 3, description: 2, headings: 1 };
-  var EMPTY_HINT = "言葉を入れると、記事・AI動画まとめの動画（過去の分も）・直近1か月のニュースから探します。例: Gmail、副業、GitHub Actions";
+  var EMPTY_HINT = "言葉を入れると、記事・AIで稼ぐ動画まとめの動画（過去の分も）・直近1か月のニュースから探します。例: Gmail、副業、GitHub Actions";
   // 動画の索引の状態（"loading" / "done" / "failed"）。結果の件数の後ろに添える
   var videoState = "loading";
 
