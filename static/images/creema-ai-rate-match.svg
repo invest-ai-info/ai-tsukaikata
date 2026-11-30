@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="294" viewBox="0 0 720 294" role="img" aria-label="Creemaの手数料について、AIに素朴に聞いた6回と、原文の数字を貼って計算させた2回の正答率を比べた横棒グラフ。素朴に聞いた6回中、公式の成約手数料10.67パーセントと答えた回数は0/6。素朴に聞いた6回中、公式の振込手数料200円と答えた回数は0/6。原文を貼った2回中、正しい振込額8,733円を計算した回数は2/2。下の枠には、率と振込額は知識だけで聞くと外れるが、原文を貼って計算だけさせれば2回とも正しいことが書かれている。">
+<style>
+  .bg { fill: #fbfcfd; }
+  .box { fill: #ffffff; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-accent { fill: #eaf1fc; stroke: #1a56b8; stroke-width: 1.5; }
+  .box-quiet { fill: #f2f4f6; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-bad { fill: #fdf0ef; stroke: #d92b2b; stroke-width: 1.5; }
+  .box-good { fill: #eef7f0; stroke: #1a7f37; stroke-width: 1.5; }
+  .line { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  .t-bad { fill: #b02020; font-size: 12.5px; font-weight: 700; }
+  .t-good { fill: #16682e; font-size: 12.5px; }
+  .mono { fill: #1f2328; font-size: 12.5px; font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  .t { fill: #1f2328; font-size: 13px; }
+  .t-sm { fill: #616b76; font-size: 11.5px; }
+  .t-xs { fill: #8b949e; font-size: 10.5px; }
+  .t-strong { fill: #1f2328; font-size: 13.5px; font-weight: 700; }
+  .t-accent { fill: #1a56b8; font-size: 13px; font-weight: 700; }
+  .bar-in { fill: #7aa7e0; }
+  .bar-out { fill: #1a56b8; }
+  .bar-old { fill: #c8d1da; }
+  .bar-new { fill: #1a56b8; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191d21; }
+    .box { fill: #14171a; stroke: #363c43; }
+    .box-accent { fill: #1b2735; stroke: #7ab0ff; }
+    .box-quiet { fill: #1c2126; stroke: #363c43; }
+    .box-bad { fill: #2a1a1a; stroke: #f07a7a; }
+    .box-good { fill: #16261b; stroke: #57ab68; }
+    .line { stroke: #6e7781; }
+    .t-bad { fill: #f07a7a; }
+    .t-good { fill: #57ab68; }
+    .mono { fill: #e6e9ec; }
+    .t { fill: #e6e9ec; }
+    .t-sm { fill: #9aa4ae; }
+    .t-xs { fill: #6e7781; }
+    .t-strong { fill: #e6e9ec; }
+    .t-accent { fill: #7ab0ff; }
+    .bar-in { fill: #4a72a8; }
+    .bar-out { fill: #7ab0ff; }
+    .bar-old { fill: #3a4149; }
+    .bar-new { fill: #7ab0ff; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="720" height="294"/>
+<text class="t-strong" x="18" y="26">素朴に聞くと0回、原文を貼ると2回とも正解</text>
+<text class="t-sm" x="18" y="45">「Creemaで作品を売ると手数料はいくら引かれますか」等を素朴に6回、原文の数字を貼って計算だけさせる版を2回試した。</text>
+<text class="t-sm" x="18" y="64">素朴な6回は毎回「11%(税込、または税別で税込12.1%)」「172円」前後で、公式の10.67%・200円とは一度も一致しなかった。</text>
+<text class="t-xs" x="420" y="88">正解した回数</text>
+<text class="t" x="18" y="125">素朴に聞いた6回中、10.67%と答えた回数</text>
+<rect class="bar-in" x="420" y="113" width="2" height="16" rx="3"/>
+<text class="t-strong" x="610" y="125">0/6</text>
+<text class="t" x="18" y="165">素朴に聞いた6回中、200円(振込手数料)と答えた回数</text>
+<rect class="bar-in" x="420" y="153" width="2" height="16" rx="3"/>
+<text class="t-strong" x="610" y="165">0/6</text>
+<text class="t" x="18" y="205">原文を貼った2回中、8,733円と答えた回数</text>
+<rect class="bar-out" x="420" y="193" width="180" height="16" rx="3"/>
+<text class="t-strong" x="610" y="205">2/2</text>
+<rect class="box-accent" x="18" y="240" width="678" height="40" rx="6"/>
+<text class="t-accent" x="34" y="265">率と振込額は、知識だけで聞くと外れる。原文を貼って計算だけさせれば、2回とも正しい。</text>
+</svg>

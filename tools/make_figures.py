@@ -48830,8 +48830,148 @@ def note_ai_reference_eligibility_chart() -> None:
     )
 
 
+def creema_payout_waterfall_chart() -> None:
+    """Creemaで10,000円の作品が1点(送料・オプションなし)売れたとき、振込までに2回引かれる様子。
+
+    実測ではなく原文の式の転記(2026-11-30確認・www.creema.jp/page/legal/trading)。
+    成約手数料及び決済手数料10.67%(税込)→残額に振込手数料200円(税込・合計金額30,000円未満)。
+    """
+    stages = [
+        ("売上(決済総額)", 10000, ""),
+        ("成約手数料及び決済手数料 10.67% を引く", 8933, "－1,067円"),
+        ("振込手数料 200円(30,000円未満) を引く", 8733, "－200円"),
+    ]
+    label_x = 18
+    bar_x = 300
+    max_bar_w = 280
+    top = 108
+    row_h = 46
+
+    parts = [
+        '<text class="t-strong" x="18" y="26">'
+        "10,000円の売上から、振込までに2回引かれる</text>\n",
+        '<text class="t-sm" x="18" y="45">'
+        "送料・オプションなしの作品が1点売れた場合。原文(特定商取引法に基づく表記・2026-11-30確認)の"
+        "順どおりに当てはめた。</text>\n",
+        '<text class="t-sm" x="18" y="64">'
+        "振込手数料は「合計金額」が30,000円未満のときの額(30,000円以上は275円)。</text>\n",
+        f'<text class="t-xs" x="{bar_x}" y="{top - 20}">残額（円）</text>\n',
+    ]
+
+    y = top
+    for label, amount, delta in stages:
+        ty = y + 18
+        parts.append(f'<text class="t" x="{label_x}" y="{ty}">{_esc(label)}</text>\n')
+        w = max(4, round(max_bar_w * amount / 10000))
+        cls = "bar-out" if amount in (10000, 8733) else "bar-in"
+        parts.append(
+            f'<rect class="{cls}" x="{bar_x}" y="{ty - 15}" width="{w}" height="20" rx="3"/>\n'
+        )
+        amount_label = f"{amount:,}円" + (f"（{delta}）" if delta else "")
+        parts.append(
+            f'<text class="t-strong" x="{bar_x + w + 8}" y="{ty}">{_esc(amount_label)}</text>\n'
+        )
+        y += row_h
+
+    y += 8
+    parts.append(f'<rect class="box-accent" x="18" y="{y}" width="678" height="40" rx="6"/>\n')
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 25}">'
+        "振込額8,733円(10,000円の87.33%)。振込申請は出品者が行い、翌月末に振り込まれる。</text>\n"
+    )
+    y += 40
+
+    notes = [
+        ("t-sm", "※ 10.67%はフード以外(作品・ヴィンテージ品・素材)の料率。フードは15.4%。"),
+        ("t-xs", "原文(特定商取引法に基づく表記・2026-11-30確認)から計算。料率は変わるため、使う前に開いて確かめること。"),
+    ]
+    y += 24
+    for css, text in notes:
+        parts.append(f'<text class="{css}" x="18" y="{y}">{_esc(text)}</text>\n')
+        y += 19
+
+    height = y + 10
+    alt = (
+        "Creemaで10,000円の作品が送料・オプションなしで1点売れたときの振込額の内訳を示す図。"
+        "売上10,000円から成約手数料及び決済手数料10.67パーセントの1,067円が引かれて8,933円になり、"
+        "さらに振込手数料200円(合計金額が30,000円未満の場合)が引かれて、最終的な振込額は8,733円になる。"
+        "10,000円に対して87.33パーセントが手元に残る計算。"
+        "振込手数料は合計金額が30,000円以上になると275円に変わる。"
+        "成約手数料及び決済手数料の10.67パーセントはフード以外の料率で、フードを販売する場合は15.4パーセントになる。"
+    )
+    (OUT / "creema-payout-waterfall.svg").write_text(
+        _svg(height, alt, "".join(parts)), encoding="utf-8", newline="\n"
+    )
+
+
+def creema_ai_rate_match_chart() -> None:
+    """Creemaの手数料をAIに素朴に聞いた6回と、原文を貼って計算させた2回の正答率を比べる。
+
+    実測(2026-11-30・claude --safe-mode --tools "" -p を独立6+2回)。
+    真値=成約手数料10.67%(税込)・振込手数料200円(30,000円未満)・振込額8,733円(10,000円の例)。
+    """
+    rows = [
+        ("素朴に聞いた6回中、10.67%と答えた回数", 0, 6),
+        ("素朴に聞いた6回中、200円(振込手数料)と答えた回数", 0, 6),
+        ("原文を貼った2回中、8,733円と答えた回数", 2, 2),
+    ]
+    label_x = 18
+    plot_x = 420
+    plot_w = 180
+    top = 110
+    row_h = 40
+
+    parts = [
+        '<text class="t-strong" x="18" y="26">'
+        "素朴に聞くと0回、原文を貼ると2回とも正解</text>\n",
+        '<text class="t-sm" x="18" y="45">'
+        "「Creemaで作品を売ると手数料はいくら引かれますか」等を素朴に6回、原文の数字を貼って"
+        "計算だけさせる版を2回試した。</text>\n",
+        '<text class="t-sm" x="18" y="64">'
+        "素朴な6回は毎回「11%(税込、または税別で税込12.1%)」「172円」前後で、公式の"
+        "10.67%・200円とは一度も一致しなかった。</text>\n",
+        f'<text class="t-xs" x="{plot_x}" y="{top - 22}">正解した回数</text>\n',
+    ]
+
+    y = top
+    for label, n, total in rows:
+        ty = y + 15
+        parts.append(f'<text class="t" x="{label_x}" y="{ty}">{_esc(label)}</text>\n')
+        w = max(4, round(plot_w * n / total)) if n else 2
+        cls = "bar-in" if n == 0 else "bar-out"
+        parts.append(
+            f'<rect class="{cls}" x="{plot_x}" y="{ty - 12}" width="{w}" height="16" rx="3"/>\n'
+        )
+        parts.append(
+            f'<text class="t-strong" x="{plot_x + plot_w + 10}" y="{ty}">{n}/{total}</text>\n'
+        )
+        y += row_h
+
+    y += 10
+    parts.append(f'<rect class="box-accent" x="18" y="{y}" width="678" height="40" rx="6"/>\n')
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 25}">'
+        "率と振込額は、知識だけで聞くと外れる。原文を貼って計算だけさせれば、2回とも正しい。</text>\n"
+    )
+    y += 40 + 14
+
+    height = y
+    alt = (
+        "Creemaの手数料について、AIに素朴に聞いた6回と、原文の数字を貼って計算させた2回の正答率を比べた"
+        "横棒グラフ。素朴に聞いた6回中、公式の成約手数料10.67パーセントと答えた回数は0/6。"
+        "素朴に聞いた6回中、公式の振込手数料200円と答えた回数は0/6。原文を貼った2回中、"
+        "正しい振込額8,733円を計算した回数は2/2。下の枠には、率と振込額は知識だけで聞くと外れるが、"
+        "原文を貼って計算だけさせれば2回とも正しいことが書かれている。"
+    )
+    (OUT / "creema-ai-rate-match.svg").write_text(
+        _svg(height, alt, "".join(parts)), encoding="utf-8", newline="\n"
+    )
+
+
 if __name__ == "__main__":
     ai_novel_disclosure_hit_and_miss_chart()
     ai_novel_disclosure_mechanism_chart()
     note_ai_reference_hit_and_miss_chart()
     note_ai_reference_eligibility_chart()
+    creema_payout_waterfall_chart()
+    creema_ai_rate_match_chart()

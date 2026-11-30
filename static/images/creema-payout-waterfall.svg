@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="366" viewBox="0 0 720 366" role="img" aria-label="Creemaで10,000円の作品が送料・オプションなしで1点売れたときの振込額の内訳を示す図。売上10,000円から成約手数料及び決済手数料10.67パーセントの1,067円が引かれて8,933円になり、さらに振込手数料200円(合計金額が30,000円未満の場合)が引かれて、最終的な振込額は8,733円になる。10,000円に対して87.33パーセントが手元に残る計算。振込手数料は合計金額が30,000円以上になると275円に変わる。成約手数料及び決済手数料の10.67パーセントはフード以外の料率で、フードを販売する場合は15.4パーセントになる。">
+<style>
+  .bg { fill: #fbfcfd; }
+  .box { fill: #ffffff; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-accent { fill: #eaf1fc; stroke: #1a56b8; stroke-width: 1.5; }
+  .box-quiet { fill: #f2f4f6; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-bad { fill: #fdf0ef; stroke: #d92b2b; stroke-width: 1.5; }
+  .box-good { fill: #eef7f0; stroke: #1a7f37; stroke-width: 1.5; }
+  .line { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  .t-bad { fill: #b02020; font-size: 12.5px; font-weight: 700; }
+  .t-good { fill: #16682e; font-size: 12.5px; }
+  .mono { fill: #1f2328; font-size: 12.5px; font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  .t { fill: #1f2328; font-size: 13px; }
+  .t-sm { fill: #616b76; font-size: 11.5px; }
+  .t-xs { fill: #8b949e; font-size: 10.5px; }
+  .t-strong { fill: #1f2328; font-size: 13.5px; font-weight: 700; }
+  .t-accent { fill: #1a56b8; font-size: 13px; font-weight: 700; }
+  .bar-in { fill: #7aa7e0; }
+  .bar-out { fill: #1a56b8; }
+  .bar-old { fill: #c8d1da; }
+  .bar-new { fill: #1a56b8; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191d21; }
+    .box { fill: #14171a; stroke: #363c43; }
+    .box-accent { fill: #1b2735; stroke: #7ab0ff; }
+    .box-quiet { fill: #1c2126; stroke: #363c43; }
+    .box-bad { fill: #2a1a1a; stroke: #f07a7a; }
+    .box-good { fill: #16261b; stroke: #57ab68; }
+    .line { stroke: #6e7781; }
+    .t-bad { fill: #f07a7a; }
+    .t-good { fill: #57ab68; }
+    .mono { fill: #e6e9ec; }
+    .t { fill: #e6e9ec; }
+    .t-sm { fill: #9aa4ae; }
+    .t-xs { fill: #6e7781; }
+    .t-strong { fill: #e6e9ec; }
+    .t-accent { fill: #7ab0ff; }
+    .bar-in { fill: #4a72a8; }
+    .bar-out { fill: #7ab0ff; }
+    .bar-old { fill: #3a4149; }
+    .bar-new { fill: #7ab0ff; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="720" height="366"/>
+<text class="t-strong" x="18" y="26">10,000円の売上から、振込までに2回引かれる</text>
+<text class="t-sm" x="18" y="45">送料・オプションなしの作品が1点売れた場合。原文(特定商取引法に基づく表記・2026-11-30確認)の順どおりに当てはめた。</text>
+<text class="t-sm" x="18" y="64">振込手数料は「合計金額」が30,000円未満のときの額(30,000円以上は275円)。</text>
+<text class="t-xs" x="300" y="88">残額（円）</text>
+<text class="t" x="18" y="126">売上(決済総額)</text>
+<rect class="bar-out" x="300" y="111" width="280" height="20" rx="3"/>
+<text class="t-strong" x="588" y="126">10,000円</text>
+<text class="t" x="18" y="172">成約手数料及び決済手数料 10.67% を引く</text>
+<rect class="bar-in" x="300" y="157" width="250" height="20" rx="3"/>
+<text class="t-strong" x="558" y="172">8,933円（－1,067円）</text>
+<text class="t" x="18" y="218">振込手数料 200円(30,000円未満) を引く</text>
+<rect class="bar-out" x="300" y="203" width="245" height="20" rx="3"/>
+<text class="t-strong" x="553" y="218">8,733円（－200円）</text>
+<rect class="box-accent" x="18" y="254" width="678" height="40" rx="6"/>
+<text class="t-accent" x="34" y="279">振込額8,733円(10,000円の87.33%)。振込申請は出品者が行い、翌月末に振り込まれる。</text>
+<text class="t-sm" x="18" y="318">※ 10.67%はフード以外(作品・ヴィンテージ品・素材)の料率。フードは15.4%。</text>
+<text class="t-xs" x="18" y="337">原文(特定商取引法に基づく表記・2026-11-30確認)から計算。料率は変わるため、使う前に開いて確かめること。</text>
+</svg>
