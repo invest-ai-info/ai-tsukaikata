@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-11-30T11:43:30.940202+00:00",
+      "importance": "minor",
+      "label": "Sakana AI Blog",
+      "published": "2026-11-29T15:00:00+00:00",
+      "source_id": "sakana-blog",
+      "summary": "",
+      "title": "Sakana AI、防衛・インテリジェンス領域専門子会社「Sakana Defense」を設立",
+      "uid": "0b442319da8a7bdc",
+      "url": "https://sakana.ai/sakana-defense/",
+      "vendor": "Sakana AI"
+    },
+    {
       "first_seen": "2026-11-26T09:36:11.304139+00:00",
       "importance": "minor",
       "label": "Sakana AI Blog",
