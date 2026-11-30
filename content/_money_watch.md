@@ -60,11 +60,9 @@
 | `note-membership-monthly-formula` | recipes | 2026-11-28 | 開けず＝経路遮断（出典4件のうち`help-note.com`3件が未到達。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字の範囲で一致） |
 | `udemy-97-or-37-who-brings-the-student` | recipes | 2026-11-29 | 開けず＝経路遮断（出典3件のうち`support.udemy.com`2件が`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・10.8%〉は記事の計算値で出典に無くて当然） |
 | `x-pay-before-you-earn` | recipes | 2026-11-29 | 開けず＝bot判定（出典5件のうち`help.x.com`4件とも`cf-mitigated: challenge`付き403。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
-| `youtube-payout-thresholds` | recipes | 未 | — |
-| `coconala-ai-automation-634-listings` | tools | 未 | — |
-| `mercor-ai-evaluation-job-anatomy` | tools | 未 | — |
-| `mercor-hourly-week20-formula` | tools | 未 | — |
-| `money-map-three-routes` | tools | 未 | — |
+| `youtube-payout-thresholds` | recipes | 2026-11-30 | 変化なし（出典4/4件取得・照合3個すべて一致。お支払い基準額の表〈税務情報なし・認証$10相当・お支払い方法1,000円・お支払い8,000円・キャンセル1,000円・米ドル口座100ドル〉と、収益分配率55%／45%／70%、参加条件〈登録者1,000人＋総再生時間4,000時間またはShorts視聴1,000万回〉を目で原文と照合し一致。⚠️ 参考＝ページに「2027-02-01からYPPの規約を更新」の予告があるが、しきい値等の具体的な変更内容は書かれていないため記事に反映する数字は無い。次回以降、2027-02-01が近づいたら要再照合） |
+| `coconala-ai-automation-634-listings` | tools | 2026-11-30 | 開けず＝bot判定（手数料ページ`help.coconala.com`が`cf-mitigated: challenge`付き403で未到達。コンプラ節の⏸項目〈2026-11-26確認〉と同じ結果。一覧ページ`coconala.com/categories/1002/775`とJILPT PDFは取得できた。手数料率20%×1.1=22%の再照合は今回もできず） |
+| `mercor-ai-evaluation-job-anatomy` | tools | 2026-11-30 | 開けず＝経路遮断（`work.mercor.com`・`talent.docs.mercor.com`とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。mercor.comがこの環境の許可リストに無い。国民生活センターの注意喚起ページとJILPT PDFは取得できた） |
 
 ## 見張るお知らせページ
 
