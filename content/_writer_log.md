@@ -46,6 +46,25 @@
 
 ## 記録
 
+### 2026-12-01 21:00（副業枠の回）
+- `git fetch origin`→HEADはorigin/mainと同じコミットだった（取り直し不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`content/_lessons.md`（★370〜★373を中心に）、
+  見本2本（`note-fee-before-you-sell`・`youtube-payout-thresholds`）を読んだ
+- `content/_recipe_queue.md`の「### 副業」節から【変化】項目2件を確認。1件（noteのAI参照対価還元）は
+  既に`→保管`の索引行があり公開済みと判明したが、**本体行の`[ ]`が`[x]`に直っていないバグ**を発見
+  （★374として記録し、この回でチェックボックスを直した）。もう1件（OpenAIのGPTs新規作成終了日が
+  「9月25日planned」→「10月26日・Enterprise限定で確定」）を選んだ
+- 着手前に`help.openai.com`の2記事(20001519・8554397)をcurlで実測し200を確認
+- 公開: 1本（`gpts-creation-deadline-moved-to-october`）
+- 実測（6指示文・①②③は各3回・④⑤⑥は各2回＝計15回）: Agentツール`general-purpose`
+  （①〜③・⑤・⑥。前置きでツール不使用を指示し`tool_uses: 0`を確認）＋`claude --safe-mode
+  --disallowedTools="WebSearch,WebFetch,Bash,Read,Grep,Glob,Write,Edit"`でこのリポジトリの外の
+  空ディレクトリから①・④を再確認（★372対応。題材がCLAUDE.mdに無いことも先に`grep`で確認済み）
+- 効かなかった言い直し: 無し（⑤「古い情報は今も正しいか」は、AIが正しく「確認できない」で
+  止まる想定どおりの結果だったので、記事では「言い直しても確かめられない」の実例として採用した）
+- `python tools/check_readability.py`で120字未満だが60字以上が19%出たため、長文3つを
+  箇条書き・2文分割に直して11%まで下げた（ビルドの120字上限自体は最初から通っていた）
+
 ### 2026-11-28 21:00（副業枠の回）
 - `git fetch origin`→HEADはorigin/mainと同じコミットだった（取り直し不要）
 - `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・「### 副業」節、`content/_lessons.md`

@@ -51,6 +51,7 @@
 | `ai-novel-narou-vs-kakuyomu-disclosure` | recipes | 2026-11-27 | 変化なし（出典2/2件取得・照合1個一致。4区分の定義・禁止条文・カクヨムのタグ文言を目で原文と全文照合し一致） |
 | `ai-stock-images-adobe-vs-pixta` | recipes | 2026-12-01 | 開けず＝経路遮断（pixta.jp・helpx.adobe.comとも`CONNECT tunnel failed, response 403`で未到達。前回と同じ状態） |
 | `ai-writing-rate-below-the-rule-of-thumb` | recipes | 2026-12-01 | 変化なし（出典6/6件取得・照合3個すべて一致。crowdworks.jp/pages/guides/employee/feeのシステム利用料率20%／10%／5%・計算例〈契約額10,000円（税抜）→受取8,580円〉・振込手数料〈楽天銀行100円・他行500円〉を目で原文と全文照合し一致） |
+| `gpts-creation-deadline-moved-to-october` | recipes | 2026-12-01 | 変化なし（公開直後。出典2/2件取得・照合できる数字0個〈AIの実測記事のため〉。「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」の3日付を目で原文と全文照合し一致） |
 | `gpts-retirement-check-the-source` | recipes | 2026-12-01 | 変化あり→キューへ（既に項目登録済み・再確認のみ）。help.openai.comの2ページで「Oct 26, 2026: New GPT creation ended」を再確認、記事が引く「Sep 25, 2026 (planned)」の文言は両ページから引き続き見つからない |
 | `instagram-two-gates-500-and-10000` | recipes | 2026-11-27 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得） |
 | `kindle-ai-disclosure-check` | recipes | 2026-11-27 | 変化なし（出典1/1件取得・照合1個一致。AI生成/AIアシストの定義文を目で原文と全文照合し一致。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |

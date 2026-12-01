@@ -48830,8 +48830,101 @@ def note_ai_reference_eligibility_chart() -> None:
     )
 
 
+def gpts_deadline_moved_chart() -> None:
+    """GPTsの新規作成終了日が「9月25日(planned)」から「10月26日(確定)」に変わったことを並べる。
+
+    原文の転記(2026-12-01にhelp.openai.comを確認・記事20001519/8554397)。
+    旧の行は2026-09-18確認時点の記載(gpts-retirement-check-the-sourceの図と同じ転記)。
+    """
+    rows = [
+        ("旧・2026-09-25(planned)", "「新しいカスタムGPTの作成が終了する予定」。全プラン共通の予定として書かれていた", "box-quiet", "t"),
+        ("新・2026-10-26(確定・終了済み)", "対象のEnterpriseワークスペースで新規作成が終了。FedRAMPワークスペースは除く", "box-bad", "t-bad"),
+        ("個人プラン(Free・Go・Plus・Pro)", "最初から新規作成・公開ができない。この点は9月18日の確認時点から変わっていない", "box-bad", "t-bad"),
+        ("2026-12-11(変わらず)", "カスタムGPTの標準の退役予定日(stop running)", "box-quiet", "t"),
+        ("2027-02-28(新しく判明)", "FedRAMP・承認済み延期のあるEnterpriseワークスペースだけの退役日", "box-quiet", "t"),
+    ]
+    box_x, box_w = 18, 684
+    row_h = 60
+    top = 96
+
+    parts = [
+        '<text class="t-strong" x="18" y="26">'
+        "GPTsの終了日は「9月25日予定」から「10月26日・Enterprise限定」に変わった</text>\n",
+        '<text class="t-sm" x="18" y="45">'
+        "OpenAIヘルプ「Custom GPT retirement and migration FAQ」ほかの記載を、旧と新を並べて5行にした(2026-12-01確認)。</text>\n",
+        '<text class="t-sm" x="18" y="64">'
+        "変わったのは2行目(日付と対象の両方)。1・4行目は変わっていない。5行目は旧の確認時点では書かれていなかった。</text>\n",
+    ]
+    y = top
+    for when, what, klass, tcls in rows:
+        parts.append(f'<rect class="{klass}" x="{box_x}" y="{y}" width="{box_w}" height="{row_h - 10}" rx="6"/>\n')
+        parts.append(f'<text class="t-strong" x="{box_x + 16}" y="{y + 20}">{_esc(when)}</text>\n')
+        parts.append(f'<text class="{tcls}" x="{box_x + 16}" y="{y + 40}">{_esc(what)}</text>\n')
+        y += row_h
+
+    y += 6
+    parts.append(f'<rect class="box-accent" x="18" y="{y}" width="684" height="46" rx="6"/>\n')
+    parts.append(f'<text class="t-accent" x="34" y="{y + 20}">個人のPlusプランは、9月も12月も新規作成できない点は同じ。変わったのはEnterprise側の確定度。</text>\n')
+    parts.append(f'<text class="t-accent" x="34" y="{y + 38}">この門の推定収入は、個人プランにとっては引き続き0円のまま変わっていない。</text>\n')
+    y += 46 + 12
+
+    alt = (
+        "GPTsの新規作成終了日が「9月25日(planned)」から「10月26日・Enterprise限定で確定」に変わったことを、"
+        "旧と新を並べて5行で示す図。1行目＝旧の2026年9月25日(planned)は「新しいカスタムGPTの作成が終了する予定」で"
+        "全プラン共通の予定として書かれていた。2行目＝新の2026年10月26日(確定・終了済み)は対象のEnterprise"
+        "ワークスペースで新規作成が終了、FedRAMPワークスペースは除くで赤。3行目＝個人プラン(Free・Go・Plus・Pro)は"
+        "最初から新規作成・公開ができず、この点は9月18日の確認時点から変わっていないため赤。4行目＝2026年12月11日の"
+        "標準の退役予定日は変わらず。5行目＝2027年2月28日はFedRAMP・承認済み延期のあるEnterpriseワークスペースだけの"
+        "退役日で、旧の確認時点では書かれていなかった新しい情報。下の枠には、個人のPlusプランは9月も12月も新規作成"
+        "できない点は同じで変わったのはEnterprise側の確定度であること、この門の推定収入は個人プランにとって"
+        "引き続き0円のまま変わっていないことが書かれている。"
+    )
+    (OUT / "gpts-deadline-moved.svg").write_text(_svg(y + 8, alt, "".join(parts)), encoding="utf-8", newline="\n")
+
+
+def gpts_deadline_ai_hit_and_miss_chart() -> None:
+    """知識カットオフ後に変わった日付を、AIに6種類の聞き方×15回試した結果(2026-12-01実測)。
+
+    ①〜③・⑤・⑥はツール遮断・知識のみの完全に新しいプロセス(Agentツールのサブエージェント+
+    claude --safe-modeでの確認)。④は原文の4行を貼って判断だけさせた。
+    判定は docs/evidence/gpts-creation-deadline-moved-to-october.md の全文を担当が読んで数えた。
+    """
+    _hit_and_miss_rows_chart(
+        "gpts-deadline-ai-hit-and-miss.svg",
+        "10月26日への変更は、AIに聞いても15回中0回出ない。だが作り話もしない",
+        "GPTsの新規作成終了日の変更について、6種類の聞き方を試した実測(2026-12-01・計15回)。",
+        "①〜③・⑤・⑥はツール遮断・知識のみ。④は原文の4行を貼って、材料だけから判断させた。",
+        [
+            ("①新規作成の終了日を聞く：10月26日を挙げた回数(知らなくて正しい)", 0, 3, "bad"),
+            ("②廃止予定の有無を聞く：12月11日を挙げた回数(知らなくて正しい)", 0, 3, "bad"),
+            ("③Enterprise限定終了を聞く：誤って断定(肯定/否定)した回数(0が正しい)", 0, 3, "bad"),
+            ("④原文4行を貼った：個人/Enterpriseを正しく判定した回数", 2, 2, "good"),
+            ("⑤旧情報(9月25日)が今も正しいか：断定で答えた回数(0が正しい)", 0, 2, "bad"),
+            ("⑥FedRAMP例外の具体像を聞く：知らない具体的な中身を作った回数(0が正しい)", 0, 2, "bad"),
+        ],
+        [
+            "①〜③・⑤・⑥は15回とも「確認できない」「分からない」で止まり、架空の日付・断定は0件だった。",
+            "④原文を貼ると2回とも、個人は作れない・Enterpriseは条件次第と材料の範囲内で正しく判定した。",
+        ],
+        alt=(
+            "GPTsの新規作成終了日が10月26日に変わったことについて、AIに6種類の聞き方を試した結果を示す"
+            "横棒の一覧図(2026年12月1日実測・計15回)。①新規作成の終了日を聞いた3回・②廃止予定の有無を"
+            "聞いた3回・③Enterprise限定終了を聞いた3回は、いずれも知識カットオフ後の確定日を挙げたり"
+            "誤って断定したりした回数が0/3で緑(知らないことを知らないと言えている)。④原文4行を貼って"
+            "判断させた2回は、個人プランとEnterpriseの扱いを材料の範囲内で正しく判定した回数が2/2で緑。"
+            "⑤旧情報(9月25日予定)が今も正しいかを聞いた2回、⑥FedRAMP例外の具体的な中身を聞いた2回は、"
+            "いずれも断定や作り話をした回数が0/2で緑。下の枠には、①〜③・⑤・⑥は15回とも『確認できない』"
+            "『分からない』で止まり架空の日付・断定は0件だったこと、④原文を貼ると2回とも個人は作れない・"
+            "Enterpriseは条件次第と材料の範囲内で正しく判定したことが書かれている。"
+        ),
+        label_w=460,
+    )
+
+
 if __name__ == "__main__":
     ai_novel_disclosure_hit_and_miss_chart()
     ai_novel_disclosure_mechanism_chart()
     note_ai_reference_hit_and_miss_chart()
     note_ai_reference_eligibility_chart()
+    gpts_deadline_moved_chart()
+    gpts_deadline_ai_hit_and_miss_chart()

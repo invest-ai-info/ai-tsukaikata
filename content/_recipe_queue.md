@@ -1403,7 +1403,7 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
 体験を主張しない調査型（原文の逐語＋checked必須）なので tools 直接公開の条件を満たす。
 🚨 **書き手の知識で書かない**——必ず公式原文を開いてから（収益化条件は頻繁に変わる）。
 
-- [ ] 【変化】OpenAIのGPTs新規作成終了日が「9月25日（planned）」→「10月26日（終了済み・確定）」に
+- [x] 【変化】OpenAIのGPTs新規作成終了日が「9月25日（planned）」→「10月26日（終了済み・確定）」に
       （Custom GPT retirement and migration FAQ／Creating and editing GPTs・2026-11-26確認）
   - 出典: https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq
     （Enterprise節に「Oct 26, 2026: New GPT creation ended for affected Enterprise workspaces」）・
@@ -1411,8 +1411,9 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
     （「New GPT creation ended on October 26, 2026」）
   - 需要: 公式の変更（既存記事 `gpts-retirement-check-the-source` の読者に影響）
   - 既存記事: `gpts-retirement-check-the-source`（数字が古くなった。改稿は「🔧 改稿」節へ1行足した）
+  - →保管: 公開: `gpts-creation-deadline-moved-to-october`（2026-12-01）
 
-- [ ] 【変化】noteが「AI参照」の対価をクリエイターに還元する新しい収益化チャネルを開始
+- [x] 【変化】noteが「AI参照」の対価をクリエイターに還元する新しい収益化チャネルを開始
       （AIに記事が参照された対価を、クリエイターのみなさんに還元します・note公式・2026-11-18公開・2026-11-27確認）
   - 出典: https://note.com/info/n/n19e062e42e9e（note公式ブログ本体。クラウドから到達済み・本文全文を取得して確認）
   - 需要: 公式の新発表。既存の「原文で確かめる」シリーズ（`note-fee-before-you-sell`・
