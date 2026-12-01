@@ -49,9 +49,9 @@
 | slug | 種類 | 最後に照合した日 | 結果 |
 |---|---|---|---|
 | `ai-novel-narou-vs-kakuyomu-disclosure` | recipes | 2026-11-27 | 変化なし（出典2/2件取得・照合1個一致。4区分の定義・禁止条文・カクヨムのタグ文言を目で原文と全文照合し一致） |
-| `ai-stock-images-adobe-vs-pixta` | recipes | 2026-11-26 | 開けず＝経路遮断（pixta.jp・helpx.adobe.comとも許可リスト外） |
-| `ai-writing-rate-below-the-rule-of-thumb` | recipes | 2026-11-26 | 変化なし（出典6/6件取得・照合3個すべて一致） |
-| `gpts-retirement-check-the-source` | recipes | 2026-11-26 | 変化あり→キューへ（GPTs新規作成終了日が9/25予定→10/26終了済みに） |
+| `ai-stock-images-adobe-vs-pixta` | recipes | 2026-12-01 | 開けず＝経路遮断（pixta.jp・helpx.adobe.comとも`CONNECT tunnel failed, response 403`で未到達。前回と同じ状態） |
+| `ai-writing-rate-below-the-rule-of-thumb` | recipes | 2026-12-01 | 変化なし（出典6/6件取得・照合3個すべて一致。crowdworks.jp/pages/guides/employee/feeのシステム利用料率20%／10%／5%・計算例〈契約額10,000円（税抜）→受取8,580円〉・振込手数料〈楽天銀行100円・他行500円〉を目で原文と全文照合し一致） |
+| `gpts-retirement-check-the-source` | recipes | 2026-12-01 | 変化あり→キューへ（既に項目登録済み・再確認のみ）。help.openai.comの2ページで「Oct 26, 2026: New GPT creation ended」を再確認、記事が引く「Sep 25, 2026 (planned)」の文言は両ページから引き続き見つからない |
 | `instagram-two-gates-500-and-10000` | recipes | 2026-11-27 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得） |
 | `kindle-ai-disclosure-check` | recipes | 2026-11-27 | 変化なし（出典1/1件取得・照合1個一致。AI生成/AIアシストの定義文を目で原文と全文照合し一致。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
 | `kindle-royalty-formula` | recipes | 2026-11-28 | 変化なし（出典2/2件取得・照合3個すべて一致。配信コスト1円/MB・最低1円・10MB以上は差し引かれない例外・70%価格帯250円〜1,650円〈税込〉・消費税10%・KDPセレクト未登録時は35%になる条文を目で原文と全文照合し一致） |
@@ -70,4 +70,4 @@
 
 | サービス | ページ | 最後に開いた日 | 結果 |
 |---|---|---|---|
-| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-11-29 | 変化なし（新着15件を確認。2026-11-18公開の「AIに記事が参照された対価を還元」〈11-27に登録済み・既に記事化済み〉より新しい告知は無し。他14件はコンテスト・メンテナンス・キャンペーン等で手数料・規約・収益化に無関係） |
+| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-01 | 変化なし（新着15件を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み〉より新しい告知は無し。他14件〈ラジオ投稿コンテスト審査結果・お題企画・おすすめnote10選・タイミーコンテスト・書籍まとめ・PayPayポイントキャンペーン・年間ランキング中間発表等〉は手数料・規約・収益化に無関係） |
