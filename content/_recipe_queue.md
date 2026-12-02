@@ -2142,11 +2142,15 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
 #### 補充（2026-11-01・ネタ探し担当。副業の着手可能が2件〈床3件を下回る〉のため源①②で補充）
 
 - [ ] フリマ・ハンドメイドの手数料と入金を、原文で確かめる
-  - ▶️ **着手できる**（2026-11-26 クラウドで到達を確認）＝`curl -sS -o /dev/null -w "%{http_code}"`
-    で再測定したところ`jp.mercari.com`=200・`www.creema.jp`=200・`minne.com`=200（許可リストが
-    広がった）。⚠️ `www.mercari.com/jp/help_center/article/833/`のみ403（`cf-mitigated`無しだが
-    `__cf_bm`クッキー付きのcloudflare応答＝先方のbot判定の疑い）。**出典には`jp.mercari.com`・
-    `www.creema.jp`・`minne.com`のいずれかを使うこと**（着手時に改めてURLごとの到達を確認）
+  - ⏸ **いま着手できない**（2026-12-02 レシピ担当が再測定・経路遮断）＝トップドメイン
+    （`jp.mercari.com`=200・`www.creema.jp`=200・`minne.com`=200）は通るが、**手数料の原文がある
+    実際のヘルプページは別サブドメインで、そこが経路遮断**。`help.jp.mercari.com`・`help.creema.jp`・
+    `help.minne.com`はいずれも`curl`で`CONNECT tunnel failed, response 403`。WebSearchでも
+    `help.creema.jp`・`help.minne.com`配下の個別URLは特定できなかった（第三者の引用記事しか出ない）。
+    **印を消す条件**＝上の3つの`help.*`サブドメインのいずれかが200になること
+  - ⚠️ 旧記録（2026-11-26）は「着手できる」だったが、**トップドメインの到達確認だけでは不十分**
+    だったと判明（AI動画編集ツールの項目と同じ罠）。トップが通ることは、個別の手数料ページが
+    通ることを意味しない
   - 根拠: 源①＝`content/tools/money-map-three-routes.md`（「お金の流れ」シリーズの地図・③型
     〈買い手から直接〉の実例がnote・Kindleのみ）と`content/recipes/listing-only-what-you-checked.md`
     （メルカリ系の需要はdemand研究で確認済み＝`docs/superpowers/notes/2026-08-10-demand-research.md:231`
@@ -2190,11 +2194,14 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
   - →保管: ✅ **2026-11-07 公開**＝`recipes/kindle-royalty-search-band-two-
 
 - [ ] アフィリエイト（ASP）の原資・門・入金は、「お金の流れ」6つの質問にどう答えるか
-  - ▶️ **着手できる**（2026-11-26 クラウドで到達を確認）＝`curl -sS -o /dev/null -w "%{http_code}"`
-    で再測定したところ`www.a8.net`=200・`support.a8.net`=200・`www.afi-b.com`=200（許可リストが
-    広がった）。⚠️ `support.af-moshimo.com`は`502 Bad Gateway`（agent-proxyのログ曰く
-    「ホストは許可されているが接続できない」＝DNSかホスト側の問題で許可リストの話ではない）。
-    **出典には`www.a8.net`か`www.afi-b.com`を使うこと**
+  - ⏸ **いま着手できない**（2026-12-02 レシピ担当が再測定・URLが特定できない）＝
+    `www.a8.net`=200・`support.a8.net`=200・`www.afi-b.com`=200でトップは到達できるが、
+    **`support.a8.net`は実際にはEUC-JPのmeta refreshで`www.a8.net`へ即転送されるだけで、
+    報酬の最低支払金額・振込手数料・支払いサイクルを書いたFAQ本文のURLが見つからない**。
+    `curl`で素のHTMLを取得して`<a>`タグを洗っても該当リンクは出ず、WebSearchでも
+    `site:support.a8.net`は0件、`www.a8.net`のFAQページの直接URLも特定できなかった
+    （第三者の解説記事が公式の言葉を引用しているだけ）。**印を消す条件**＝公式FAQのURLが
+    特定できること。会員登録後のログイン画面の中にある可能性があり、未ログインでは探せない恐れがある
   - 根拠: 源①＝`content/tools/money-map-three-routes.md:119`「**アフィリエイト**はこの記事の出典では扱っていません。使うASP（仲介会社）の原文に、上の6つの質問をそのまま当てて確かめてください」。「お金の流れ」シリーズ総論が明示的に対象外とした1マス
   - ⚠️ **着手前に必ず到達確認**＝調査時点（2026-11-04・リサーチ用セッション）で`www.a8.net`・`support.a8.net`・`support.af-moshimo.com`・`www.afi-b.com`はいずれも`CONNECT tunnel failed, response 403`（経路遮断。先方のbot判定ではない）。執筆担当の環境は別設定の可能性があるため、着手時に`curl -sS -o /dev/null -w "%{http_code}"`で実測してから進める。到達できなければ①`www.conmark.jp`（64行目）・②`kdp.amazon.co.jp`（491行目）・③`www.mercari.com`等（2054行目）と同じ扱いで「着手できない」の印を付けてよい
   - 実測の芯: 実際のASP（例: A8.net）の公式ヘルプ・規約の原文を貼り、①原資②門③金額の決まり方④入金の経路と時期⑤引かれるもの⑥必要なものの6問を既存シリーズと同じ形式でAIに答えさせる。原文を貼らずに聞いた回と、貼って聞いた回を比較し、最低入金額・振込手数料・入金サイクルなどの数字が原文と一致するかをテキスト照合
@@ -2237,7 +2244,7 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
 - [x] AI利用可のライティング案件、単価は実際いくつあるか
   - →保管: 公開: `recipes/ai-writing-rate-below-the-rule-of-thumb`
 
-- [ ] AI動画編集ツールの「商用利用」範囲を、規約原文で確かめる
+- [x] AI動画編集ツールの「商用利用」範囲を、規約原文で確かめる
   - ▶️ **着手できる**（2026-11-26 クラウドで到達を確認）＝`curl`で再測定したところ
     `www.capcut.com`=200・`www.wondershare.jp`=200・`filmora.wondershare.com`=200（許可リストが
     広がった。トップは通るがURL直下の`ja-jp/terms-of-service`等の個別パスは404＝ページが
@@ -2245,6 +2252,10 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
     `cf-mitigated: challenge`の403＝**先方のbot判定（許可リストでは直らない）**。
     `www.vrew.ai`はwwwは通るが転送先の`vrew.ai`（apex）が許可リスト外。
     **CapCut/Filmoraの2本に絞って進めるのが無難**
+  - ✅ **2026-12-02 実際に使ったURL**＝`www.capcut.com/clause/material-license-agreement`・
+    `www.capcut.com/trust/legal`（CapCut）・`filmora.wondershare.com/filmora-commercial-use-license.html`
+    （Filmora・`.jp`は経路遮断だったので`.com`のグローバル版を使った）。いずれも200で原文取得できた
+  - →保管: 公開: `video-editing-tools-commercial-use-check-the-source`（2026-12-02）
   - 根拠: 源③発。`docs/topic-candidates/2026-11-07-earn.md`「動画編集」分類（実質95語）の
     「ai 動画編集 商用利用」「稼ぐ」「仕事」
   - 実測の芯: 副業で使われがちな編集ツール2〜3本の利用規約を原文で確認し、「商用利用可」の範囲・

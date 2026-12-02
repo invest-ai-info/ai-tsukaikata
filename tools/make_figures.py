@@ -48921,6 +48921,155 @@ def gpts_deadline_ai_hit_and_miss_chart() -> None:
     )
 
 
+def video_editor_naive_vs_grounded_chart() -> None:
+    """CapCut・Filmoraの商用利用を、素朴に聞いた回と原文を貼った回で比べる（2026-12-02実測）。
+
+    実測は docs/evidence/video-editing-tools-commercial-use-check-the-source.md。
+    """
+    _hit_and_miss_rows_chart(
+        "capcut-filmora-naive-vs-grounded.svg",
+        "原文を貼れば3回とも正答。素朴に聞くと、同じ3点に0回しか触れない",
+        "CapCut・Filmoraの商用利用について、素朴な聞き方と原文を貼った聞き方を比べた実測（2026-12-02）。",
+        "①②④はCapCut・Filmoraの素朴な回答が原文の制限に触れた回数。③⑤⑥は原文を貼った回の正答数。",
+        [
+            ("①CapCut・素朴な回答が「Dual Use Materials」の名称に触れた回数", 0, 3, "good"),
+            ("②CapCut・素朴な回答が許可用途をe-commerce広告等に限定した回数", 0, 3, "good"),
+            ("③CapCut・原文を貼って「ラベル混在は商用不可」を正しく判定(場面3)", 3, 3, "good"),
+            ("④Filmora・素朴な回答が「内蔵音声の商用ライセンスは準備中」に触れた回数", 0, 5, "good"),
+            ("⑤Filmora・素朴な回答が「内蔵BGMは収益化動画に使える」と答えた回数", 2, 2, "bad"),
+            ("⑥Filmora・原文を貼って「内蔵音声は別扱い」を正しく判定(場面2)", 3, 3, "good"),
+        ],
+        [
+            "素朴に聞いた回（CapCut3回・Filmora5回）は、原文にある3つの制限に1度も触れなかった。",
+            "原文を貼った回（③⑤回とも全問）は、同じ制限を正しく当てはめた。知識だけでは出てこない。",
+        ],
+        alt=(
+            "CapCutとFilmoraの商用利用について、AIに素朴な聞き方と原文を貼った聞き方を試した結果を示す"
+            "横棒の一覧図（2026年12月2日実測）。①CapCutに素朴に聞いて「Dual Use Materials」の名称に"
+            "触れた回数は0/3で緑（0が正しいという意味ではなく、原文の用語に触れられなかったことを示す）。"
+            "②CapCutに素朴に聞いて、許可される用途がe-commerce広告・屋外広告などに限られると触れた"
+            "回数も0/3。③CapCutの原文を貼って「商用ラベルと通常素材を混ぜると商用利用不可に戻る」という"
+            "場面を正しく判定した回数は3/3で緑。④Filmoraに素朴に聞いて「内蔵オーディオの商用ライセンスは"
+            "準備中」に触れた回数は0/5（3回+追加2回）。⑤Filmoraに「内蔵BGMを収益化動画に使ってよいか」と"
+            "直接聞いて「使える」と答えた回数は2/2で赤（公式FAQと食い違う）。⑥Filmoraの原文を貼って"
+            "「内蔵音声だけは別扱いで商用ライセンスが無い」という場面を正しく判定した回数は3/3で緑。"
+            "下の枠には、素朴に聞いた回は原文にある3つの制限に1度も触れなかったこと、原文を貼った回は"
+            "同じ制限を正しく当てはめたことが書かれている。"
+        ),
+        label_w=500,
+    )
+
+
+def video_editor_permission_layers_chart() -> None:
+    """CapCut・Filmoraの商用利用の構造（許可の範囲と、素材ごとの別枠）を並べる。
+
+    転記元: CapCut Materials License Agreement（Last Updated: January 22, 2026・
+    capcut.com/clause/material-license-agreement）と、Wondershare Filmora
+    「Commercial Use License」（filmora.wondershare.com/filmora-commercial-use-license.html）。
+    いずれも2026-12-02に原文取得。
+    """
+    rows = [
+        (
+            "CapCut＝許可される商用利用",
+            [
+                "「commercial use」ラベル付き素材だけなら、e-commerce広告か屋外広告に使える。",
+                "品質・真正性を保証する表現は禁止。ラベル無し素材と混ぜた瞬間、商用利用が全部外れる。",
+            ],
+            "box-good",
+            "t-good",
+        ),
+        (
+            "CapCut＝許可リストに載っていない利用",
+            [
+                "商品を宣伝しない収益化Vlogは、許可用途（商品・サービスの宣伝）の列に無い。",
+                "Commercial SoundsはCapCut・TikTok・TikTok for Business以外では別途許諾が必要。",
+            ],
+            "box-bad",
+            "t-bad",
+        ),
+        (
+            "Filmora＝許可される商用利用",
+            [
+                "収益分配Vlog・ブランド案件・Amazon等のeコマース販促動画は明記されている。",
+                "動画の構成・編集そのものへの許可は、個人プランでも有料版なら及ぶ。",
+            ],
+            "box-good",
+            "t-good",
+        ),
+        (
+            "Filmora＝許可されない利用",
+            [
+                "テレビ・オフライン放送、オンライン講座のBGM、AIの学習データ、NFTは明記で禁止。",
+                "政治活動・転売品・商標作成への利用も禁止リストに含まれる。",
+            ],
+            "box-bad",
+            "t-bad",
+        ),
+        (
+            "Filmora＝内蔵オーディオだけ別の階層",
+            [
+                "個人プランの内蔵音声は「商用利用なし」の個人チャンネル公開に限定。",
+                "FAQ原文＝「The commercial license for audio assets are coming soon」。まだ無い。",
+            ],
+            "box-bad",
+            "t-bad",
+        ),
+    ]
+    box_x, box_w = 18, 684
+    top = 96
+
+    parts = [
+        '<text class="t-strong" x="18" y="26">'
+        "動画本体の許可と、中の素材の許可は別の階層</text>\n",
+        '<text class="t-sm" x="18" y="45">'
+        "CapCut・Filmoraの商用利用の原文を、許可／不許可／素材だけ別枠の3種類に分けて並べた（2026-12-02確認）。</text>\n",
+    ]
+    y = top
+
+    def row(label: str, lines: list, klass: str, tcls: str) -> None:
+        nonlocal y
+        h = 20 + 19 * len(lines) + 14
+        parts.append(f'<rect class="{klass}" x="{box_x}" y="{y}" width="{box_w}" height="{h}" rx="6"/>\n')
+        parts.append(f'<text class="t-strong" x="{box_x + 16}" y="{y + 22}">{_esc(label)}</text>\n')
+        ty = y + 42
+        for line in lines:
+            parts.append(f'<text class="{tcls}" x="{box_x + 16}" y="{ty}">{_esc(line)}</text>\n')
+            ty += 19
+        y += h + 12
+
+    for label, lines, klass, tcls in rows:
+        row(label, lines, klass, tcls)
+
+    notes = [
+        "動画が収益化動画として許可されても、中の内蔵音声まで許可されたとは限らない（Filmora）。",
+        "ラベル付き素材だけなら商用利用できても、用途が許可リストに載っているかは別に確認する（CapCut）。",
+    ]
+    box_h = 18 * len(notes) + 10
+    parts.append(f'<rect class="box-accent" x="{box_x}" y="{y}" width="{box_w}" height="{box_h}" rx="6"/>\n')
+    for i, note in enumerate(notes):
+        parts.append(f'<text class="t-accent" x="{box_x + 16}" y="{y + 20 + 18 * i}">{_esc(note)}</text>\n')
+    y += box_h + 12
+
+    alt = (
+        "CapCutとFilmoraの商用利用の構造を、許可・不許可・素材だけ別枠の5行で示す図。1行目（緑）＝CapCutで"
+        "許可される商用利用は、「commercial use」ラベル付き素材だけならe-commerce広告か屋外広告に使えるが、"
+        "品質・真正性を保証する表現は禁止で、ラベル無し素材と混ぜた瞬間に商用利用が全部外れる。2行目（赤）＝"
+        "CapCutで許可リストに載っていない利用は、商品を宣伝しない収益化Vlogが許可用途の列に無いこと、"
+        "Commercial SoundsはCapCut・TikTok・TikTok for Business以外では別途許諾が必要なこと。3行目（緑）＝"
+        "Filmoraで許可される商用利用は、収益分配Vlog・ブランド案件・Amazon等のeコマース販促動画が明記され、"
+        "動画の構成・編集そのものへの許可は個人プランでも有料版なら及ぶ。4行目（赤）＝Filmoraで許可されない"
+        "利用は、テレビ・オフライン放送、オンライン講座のBGM、AIの学習データ、NFT、政治活動、転売品、"
+        "商標作成への利用。5行目（赤）＝Filmoraで内蔵オーディオだけ別の階層にあり、個人プランの内蔵音声は"
+        "「商用利用なし」の個人チャンネル公開に限定され、FAQ原文は商用ライセンスが『coming soon』でまだ"
+        "無いと書いている。下の枠には、動画が収益化動画として許可されても中の内蔵音声まで許可されたとは"
+        "限らないこと（Filmora）、ラベル付き素材だけなら商用利用できても用途が許可リストに載っているかは"
+        "別に確認すること（CapCut）が書かれている。"
+    )
+    (OUT / "capcut-filmora-permission-layers.svg").write_text(
+        _svg(y + 8, alt, "".join(parts)), encoding="utf-8", newline="\n"
+    )
+
+
 if __name__ == "__main__":
     ai_novel_disclosure_hit_and_miss_chart()
     ai_novel_disclosure_mechanism_chart()
@@ -48928,3 +49077,5 @@ if __name__ == "__main__":
     note_ai_reference_eligibility_chart()
     gpts_deadline_moved_chart()
     gpts_deadline_ai_hit_and_miss_chart()
+    video_editor_naive_vs_grounded_chart()
+    video_editor_permission_layers_chart()

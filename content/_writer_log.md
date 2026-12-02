@@ -46,6 +46,28 @@
 
 ## 記録
 
+### 2026-12-02 21:00（副業枠の回）
+- `git fetch origin`→HEADはorigin/mainと同じコミットだった（取り直し不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」、`content/_lessons.md`の「生きている教訓」
+  見出し一覧（全文1MB超はRead1回では読めないため見出しで棚卸し）、見本2本
+  （`note-fee-before-you-sell`・`youtube-payout-thresholds`）、直近の同型2本
+  （`ai-novel-narou-vs-kakuyomu-disclosure`・`gpts-creation-deadline-moved-to-october`）を読んだ
+- 「### 副業」節に【変化】の未処理は無し（既存2件は両方`[x]`済み）。節の未処理を上から見て、
+  フリマ・ハンドメイド（1番目）→ASP（2番目）の順に着手前の到達確認をしたが、**どちらも
+  手数料・支払いの原文があるページ（`help.jp.mercari.com`等・A8.netのFAQ本文URL）に到達できず、
+  今夜は見送ってキューに⏸と理由を書いた**（★375として記録）
+- 3番目の「AI動画編集ツールの商用利用」に切り替え、`www.capcut.com/clause/material-license-agreement`・
+  `www.capcut.com/trust/legal`・`filmora.wondershare.com/filmora-commercial-use-license.html`（200で到達）
+  から原文を取得。既存記事の見出しをgrepし重複なしを確認
+- 公開: 1本（`video-editing-tools-commercial-use-check-the-source`）
+- 実測（7指示文・①②③④は各3回・⑤⑥⑦は各2回＝計16回）: `claude --print --safe-mode --tools ""`
+  CLI（このリポジトリの作業ディレクトリ内で実行。ツール遮断＝知識のみで答えさせた）
+- 効かなかった言い直し: 無し。⑤⑥（対象を1つに絞って／原文を貼らずに聞き直す）は、どちらも
+  想定どおり原文と食い違う方向に答えたため、そのまま「言い直し方」の実例として採用した
+- `python tools/check_readability.py`で60字以上が17%出たため、長文6つを箇条書き・2文分割に
+  直して8%まで下げた（ビルドの120字上限は直した後も最初から1件のみヒットで解消済み）
+- `_lessons.md`に★375（サブドメインの経路遮断）・★376（動画本体と内蔵音声の許可が別階層）を追記
+
 ### 2026-12-01 21:00（副業枠の回）
 - `git fetch origin`→HEADはorigin/mainと同じコミットだった（取り直し不要）
 - `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`content/_lessons.md`（★370〜★373を中心に）、

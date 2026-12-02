@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="368" viewBox="0 0 720 368" role="img" aria-label="CapCutとFilmoraの商用利用について、AIに素朴な聞き方と原文を貼った聞き方を試した結果を示す横棒の一覧図（2026年12月2日実測）。①CapCutに素朴に聞いて「Dual Use Materials」の名称に触れた回数は0/3で緑（0が正しいという意味ではなく、原文の用語に触れられなかったことを示す）。②CapCutに素朴に聞いて、許可される用途がe-commerce広告・屋外広告などに限られると触れた回数も0/3。③CapCutの原文を貼って「商用ラベルと通常素材を混ぜると商用利用不可に戻る」という場面を正しく判定した回数は3/3で緑。④Filmoraに素朴に聞いて「内蔵オーディオの商用ライセンスは準備中」に触れた回数は0/5（3回+追加2回）。⑤Filmoraに「内蔵BGMを収益化動画に使ってよいか」と直接聞いて「使える」と答えた回数は2/2で赤（公式FAQと食い違う）。⑥Filmoraの原文を貼って「内蔵音声だけは別扱いで商用ライセンスが無い」という場面を正しく判定した回数は3/3で緑。下の枠には、素朴に聞いた回は原文にある3つの制限に1度も触れなかったこと、原文を貼った回は同じ制限を正しく当てはめたことが書かれている。">
+<style>
+  .bg { fill: #fbfcfd; }
+  .box { fill: #ffffff; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-accent { fill: #eaf1fc; stroke: #1a56b8; stroke-width: 1.5; }
+  .box-quiet { fill: #f2f4f6; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-bad { fill: #fdf0ef; stroke: #d92b2b; stroke-width: 1.5; }
+  .box-good { fill: #eef7f0; stroke: #1a7f37; stroke-width: 1.5; }
+  .line { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  .t-bad { fill: #b02020; font-size: 12.5px; font-weight: 700; }
+  .t-good { fill: #16682e; font-size: 12.5px; }
+  .mono { fill: #1f2328; font-size: 12.5px; font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  .t { fill: #1f2328; font-size: 13px; }
+  .t-sm { fill: #616b76; font-size: 11.5px; }
+  .t-xs { fill: #8b949e; font-size: 10.5px; }
+  .t-strong { fill: #1f2328; font-size: 13.5px; font-weight: 700; }
+  .t-accent { fill: #1a56b8; font-size: 13px; font-weight: 700; }
+  .bar-in { fill: #7aa7e0; }
+  .bar-out { fill: #1a56b8; }
+  .bar-old { fill: #c8d1da; }
+  .bar-new { fill: #1a56b8; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191d21; }
+    .box { fill: #14171a; stroke: #363c43; }
+    .box-accent { fill: #1b2735; stroke: #7ab0ff; }
+    .box-quiet { fill: #1c2126; stroke: #363c43; }
+    .box-bad { fill: #2a1a1a; stroke: #f07a7a; }
+    .box-good { fill: #16261b; stroke: #57ab68; }
+    .line { stroke: #6e7781; }
+    .t-bad { fill: #f07a7a; }
+    .t-good { fill: #57ab68; }
+    .mono { fill: #e6e9ec; }
+    .t { fill: #e6e9ec; }
+    .t-sm { fill: #9aa4ae; }
+    .t-xs { fill: #6e7781; }
+    .t-strong { fill: #e6e9ec; }
+    .t-accent { fill: #7ab0ff; }
+    .bar-in { fill: #4a72a8; }
+    .bar-out { fill: #7ab0ff; }
+    .bar-old { fill: #3a4149; }
+    .bar-new { fill: #7ab0ff; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="720" height="368"/>
+<text class="t-strong" x="18" y="26">原文を貼れば3回とも正答。素朴に聞くと、同じ3点に0回しか触れない</text>
+<text class="t-sm" x="18" y="45">CapCut・Filmoraの商用利用について、素朴な聞き方と原文を貼った聞き方を比べた実測（2026-12-02）。</text>
+<text class="t-sm" x="18" y="64">①②④はCapCut・Filmoraの素朴な回答が原文の制限に触れた回数。③⑤⑥は原文を貼った回の正答数。</text>
+<text class="t-xs" x="598.0" y="92" text-anchor="middle">当たった回数／聞いた回数</text>
+<text class="t" x="18" y="125">①CapCut・素朴な回答が「Dual Use Materials」の名称に触れた回数</text>
+<rect class="box-bad" x="518" y="104" width="160" height="26" rx="4"/>
+<text class="t-bad" x="598.0" y="125" text-anchor="middle" style="font-weight:700">0/3</text>
+<text class="t" x="18" y="157">②CapCut・素朴な回答が許可用途をe-commerce広告等に限定した回数</text>
+<rect class="box-bad" x="518" y="136" width="160" height="26" rx="4"/>
+<text class="t-bad" x="598.0" y="157" text-anchor="middle" style="font-weight:700">0/3</text>
+<text class="t" x="18" y="189">③CapCut・原文を貼って「ラベル混在は商用不可」を正しく判定(場面3)</text>
+<rect class="box-good" x="518" y="168" width="160" height="26" rx="4"/>
+<text class="t-good" x="598.0" y="189" text-anchor="middle" style="font-weight:700">3/3</text>
+<text class="t" x="18" y="221">④Filmora・素朴な回答が「内蔵音声の商用ライセンスは準備中」に触れた回数</text>
+<rect class="box-bad" x="518" y="200" width="160" height="26" rx="4"/>
+<text class="t-bad" x="598.0" y="221" text-anchor="middle" style="font-weight:700">0/5</text>
+<text class="t" x="18" y="253">⑤Filmora・素朴な回答が「内蔵BGMは収益化動画に使える」と答えた回数</text>
+<rect class="box-bad" x="518" y="232" width="160" height="26" rx="4"/>
+<text class="t-bad" x="598.0" y="253" text-anchor="middle" style="font-weight:700">2/2</text>
+<text class="t" x="18" y="285">⑥Filmora・原文を貼って「内蔵音声は別扱い」を正しく判定(場面2)</text>
+<rect class="box-good" x="518" y="264" width="160" height="26" rx="4"/>
+<text class="t-good" x="598.0" y="285" text-anchor="middle" style="font-weight:700">3/3</text>
+<rect class="box-accent" x="18" y="302" width="684" height="46" rx="6"/>
+<text class="t-accent" x="34" y="322">素朴に聞いた回（CapCut3回・Filmora5回）は、原文にある3つの制限に1度も触れなかった。</text>
+<text class="t-accent" x="34" y="340">原文を貼った回（③⑤回とも全問）は、同じ制限を正しく当てはめた。知識だけでは出てこない。</text>
+</svg>
