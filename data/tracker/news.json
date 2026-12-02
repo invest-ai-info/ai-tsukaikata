@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-02T16:52:29.201317+00:00",
+      "importance": "minor",
+      "label": "Sakana AI Blog",
+      "published": "2026-12-02T15:00:00+00:00",
+      "source_id": "sakana-blog",
+      "summary": "",
+      "title": "スタートアップ向け「Sakana Startup Program」を開始、Antlerが初のエコシステムパートナーに",
+      "uid": "9f7c6bb7d2e11f78",
+      "url": "https://sakana.ai/startup-program/",
+      "vendor": "Sakana AI"
+    },
+    {
+      "first_seen": "2026-12-02T16:52:29.201317+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "summary_ja": "ChatGPT Plusでドッツ機能が全世界で利用可能になった\n日常の作業やアプリ連携、自宅や職場の補助を行うアシスタント機能",
+      "summary_source": "gemini",
+      "title": "Bringing dots to more people in ChatGPT",
+      "uid": "15b90e3ada2f50bd",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-02T16:52:29.201317+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-01T22:12:28+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claud…",
+      "title": "v2.1.334",
+      "uid": "5dd22654de480f13",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "vendor": "Anthropic"
+    },
+    {
       "first_seen": "2026-12-01T21:16:55.788709+00:00",
       "importance": "minor",
       "label": "DeepMind Blog",
@@ -51,6 +89,18 @@
       "uid": "edcaba3311882acf",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-02T16:52:29.201317+00:00",
+      "importance": "major",
+      "label": "Sakana AI Blog",
+      "published": "2026-12-01T15:00:00+00:00",
+      "source_id": "sakana-blog",
+      "summary": "",
+      "title": "Sakana AIアプリをリリースしました",
+      "uid": "c93d0a975f04d39d",
+      "url": "https://sakana.ai/sakana-ai-app/",
+      "vendor": "Sakana AI"
     },
     {
       "first_seen": "2026-12-01T02:20:08.231068+00:00",
@@ -6025,100 +6075,6 @@
       "uid": "9357908a181e518d",
       "url": "https://openrouter.ai/qwen/qwen3.8-max-0902:batch",
       "vendor": "Alibaba Qwen"
-    },
-    {
-      "first_seen": "2026-09-03T16:29:05.225191+00:00",
-      "importance": "major",
-      "label": "DeepMind Blog",
-      "published": "2026-09-03T15:02:08+00:00",
-      "source_id": "deepmind-blog",
-      "summary": "",
-      "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
-      "uid": "4b555795a5ea4e26",
-      "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
-      "vendor": "Google DeepMind"
-    },
-    {
-      "first_seen": "2026-09-03T22:37:08.568544+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-03T13:15:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI introduces Daybreak for Frontline Defenders. A $1 billion commitment expands access to frontier cyber AI, training, and support for essential services.",
-      "summary_ja": "OpenAIが重要サービス保護のプログラムを開始\n「Daybreak」でサイバーAIや訓練を提供\n10億ドルを投入し利用拡大を目指す",
-      "summary_source": "gemini",
-      "title": "Daybreak for Frontline Defenders: $1B to protect essential services",
-      "uid": "1758c474a6e44ae5",
-      "url": "https://openai.com/index/daybreak-for-frontline-defenders",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-03T22:37:08.568544+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-03T12:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Legora used GPT-6 Astra to review 41 documents in minutes, find all four planted errors, and improve performance by nearly 40% in this financial-review workflow.",
-      "summary_ja": "LegoraがAIで資料確認を効率化\nGPT-6 Astraで41件の文書を数分でレビュー\n4つの誤りを発見し、作業効率を約40%向上",
-      "summary_source": "gemini",
-      "title": "Legora reviewed 41 documents in minutes with GPT-6 Astra",
-      "uid": "704b4ad52cd3f59f",
-      "url": "https://openai.com/index/legora-financial-statement-review-with-astra",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-03T22:37:08.568544+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-03T12:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Using GPT-6 Astra, Playco built three themed game prototypes from one grey box foundation and reported 50% fewer manual fixes than with the previous model.",
-      "summary_ja": "PlaycoがAIでゲーム試作の修正作業を削減\nGPT-6 Astraで3つの試作ゲームを開発\n手作業での修正を以前のモデルより50%削減",
-      "summary_source": "gemini",
-      "title": "Playco cut manual fixes 50% prototyping games with GPT-6 Astra",
-      "uid": "30435936f633d29a",
-      "url": "https://openai.com/index/playco-game-prototyping-with-astra",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-05T05:48:01.490384+00:00",
-      "importance": "major",
-      "label": "OpenAI News",
-      "published": "2026-09-03T11:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Introducing GPT-6 Astra, our most intelligent and aligned model yet, with state-of-the-art capabilities across computer use, coding, cybersecurity, and science.",
-      "summary_ja": "GPT-6 Astraという新しいAIモデルを発表\nこれまでで最も賢く調整されたモデルとして登場\nコンピューター操作、プログラミング等で最先端の能力を持つ",
-      "summary_source": "gemini",
-      "title": "GPT-6 Astra: A new generation of intelligence",
-      "uid": "6fd4757d80edd8c2",
-      "url": "https://openai.com/index/gpt-6-astra",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-03T22:37:08.568544+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-03T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "GPT-6 Astra is our most capable broadly deployed model and our first to reach the Critical level of cybersecurity capability under our Preparedness Framework.",
-      "summary_ja": "新しいAIモデルGPT-6 Astraが発表\n最も高性能で広く展開されるモデル\nサイバーセキュリティ能力が社内基準で最高レベル",
-      "summary_source": "gemini",
-      "title": "Safety overview: GPT-6 Astra",
-      "uid": "fe61d71fd4545004",
-      "url": "https://openai.com/index/safety-overview-gpt-6-astra",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-02T22:40:55.964913+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-02T22:33:51+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added managedMcpServers managed setting: organizations can provide HTTP/SSE MCP servers to every user (same entry shape as .mcp.json ); entries that name a command to run are skipped A…",
-      "title": "v2.1.259",
-      "uid": "a5147c606d8302e4",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.259",
-      "vendor": "Anthropic"
     }
   ]
 }
