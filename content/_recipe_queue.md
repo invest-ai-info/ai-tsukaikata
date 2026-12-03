@@ -2102,7 +2102,16 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
 
 #### 補充（2026-11-01・ネタ探し担当。副業の着手可能が2件〈床3件を下回る〉のため源①②で補充）
 
-- [ ] フリマ・ハンドメイドの手数料と入金を、原文で確かめる
+- [x] フリマ・ハンドメイドの手数料と入金を、原文で確かめる
+  - →保管: 公開: `handmade-fee-minne-vs-creema`（2026-12-03）。⚠️ **メルカリは外した**＝
+    `jp.mercari.com`自体は200で到達できたが、実際の手数料ページ（`help.jp.mercari.com`・
+    `static.jp.mercari.com`）はどちらも許可リストの外（`CONNECT tunnel failed, response 403`）。
+    `jp.mercari.com/sell`はSPAの空シェルでJS無しでは手数料の数字が出ない。
+    着手時の「`jp.mercari.com`が200なら足りる」という前提が外れた＝次に同じ題材を扱う人は、
+    apex domainの200だけでなく**手数料ページそのものの到達**を確認すること。
+    代わりにminne（`minne.com/trading`）・Creema（`www.creema.jp/page/legal/trading`）の
+    特定商取引法に基づく表記2件で原文を確認できた（どちらも200・本文に料率と振込手数料の
+    具体的な数字あり）
   - ▶️ **着手できる**（2026-11-26 クラウドで到達を確認）＝`curl -sS -o /dev/null -w "%{http_code}"`
     で再測定したところ`jp.mercari.com`=200・`www.creema.jp`=200・`minne.com`=200（許可リストが
     広がった）。⚠️ `www.mercari.com/jp/help_center/article/833/`のみ403（`cf-mitigated`無しだが

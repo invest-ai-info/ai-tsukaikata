@@ -46,6 +46,35 @@
 
 ## 記録
 
+### 2026-12-03 21:00（副業枠の回）
+- `git fetch origin`→HEADはorigin/mainと同じコミット（f670135f）だった（取り直し不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」、`content/_lessons.md`は全文10,549行を
+  読む代わりに★233・★237・★238・★273・★369・★370・★371を中心に読み、見本2本
+  （`note-fee-before-you-sell`・`ai-novel-narou-vs-kakuyomu-disclosure`）を読んだ
+- 「### 副業」節に【変化】項目は無し。未処理の先頭「フリマ・ハンドメイドの手数料と入金を、
+  原文で確かめる」を選んだ
+- `curl`で`jp.mercari.com`・`www.creema.jp`・`minne.com`はいずれも200だったが、着手してみると
+  **メルカリの実際の手数料ページ（`help.jp.mercari.com`・`static.jp.mercari.com`）はどちらも
+  許可リスト外**（`CONNECT tunnel failed, response 403`）で、`jp.mercari.com/sell`はJS無しでは
+  空のSPAシェルだった。apex domainの200だけでは足りないと分かり、**メルカリを外してminne・
+  Creemaの2社に絞った**。両社とも「特定商取引法に基づく表記」ページ（`minne.com/trading`・
+  `www.creema.jp/page/legal/trading`）が200で、手数料率と振込手数料の具体的な数字が原文にあった
+- 公開: 1本（`handmade-fee-minne-vs-creema`）
+- 実測（7指示文×各2回＝14回）: Agentツール`general-purpose`を1回答につき1新規セッションで
+  起動（コンテキスト非共有・ツール不使用のロールプレイ指示・`tool_uses: 0`を確認）。
+  ①minne単体②Creema単体③両方比較④出典URLは原文を貼らない素朴な版、⑤minne⑥Creema⑦3万円の
+  境目は原文を貼って計算させる版
+- 結果: ①〜④は8回とも、率は近似値（10.56%・11%）に留まり、振込手数料の具体額（220円・
+  200円/275円）は0回しか出ず、1回は実在しない手数料（216円）を作った。③の「どちらが多いか」も
+  2回とも実際（Creemaが20円多い）と違う答えだった。⑤〜⑦は原文を貼ると6回とも原文どおりの
+  数字（2,907円・2,927円・275円/400円）に一致した
+- `python tools/check_readability.py`で初回60字以上26%・120字以上1文（136字）が出たため、
+  money-noteブロックをプラットフォームごとの短い行に分け、長文を2文に割って1%まで下げた
+- `python -m src.build`・`python -m pytest -q`（813 passed）・`python tools/check_numbers.py`
+  （出典2/2件取得・照合5個一致。未照合3個はAIの誤答として記事が報告している近似値で出典に無くて
+  当然）はいずれも通過
+- キュー・`_money_watch.md`を更新してコミット・push
+
 ### 2026-12-01 21:00（副業枠の回）
 - `git fetch origin`→HEADはorigin/mainと同じコミットだった（取り直し不要）
 - `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`content/_lessons.md`（★370〜★373を中心に）、

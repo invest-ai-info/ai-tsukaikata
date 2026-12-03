@@ -48921,6 +48921,135 @@ def gpts_deadline_ai_hit_and_miss_chart() -> None:
     )
 
 
+def handmade_fee_payout_compare_chart() -> None:
+    """作品代金3,000円+送料500円が1点売れたときの手取りを、minneとCreemaで並べる。
+
+    実測ではなく原文の式の転記（2026-12-03確認）。手数料額はどちらも373円でほぼ同じ
+    （10.659% と 10.67% の差は、この価格帯では1円未満）。差を作るのは振込手数料
+    （minneは220円固定／Creemaは申請額30,000円未満なら200円・以上なら275円）。
+    """
+    groups = [
+        ("minne", [
+            ("売上（作品代金3,000円＋送料500円）", 3500, ""),
+            ("販売手数料 10.659%（税込）を引く", 3127, "－373円"),
+            ("振込手数料 220円（固定）を引く", 2907, "－220円"),
+        ]),
+        ("Creema", [
+            ("売上（作品代金3,000円＋送料500円）", 3500, ""),
+            ("成約・決済手数料 10.67%（税込）を引く", 3127, "－373円"),
+            ("振込手数料 200円（申請額3万円未満）を引く", 2927, "－200円"),
+        ]),
+    ]
+    label_x = 18
+    bar_x = 300
+    max_bar_w = 260
+    top = 112
+    row_h = 40
+    group_gap = 16
+
+    parts = [
+        '<text class="t-strong" x="18" y="26">'
+        "手数料額はほぼ同じ373円。差は振込手数料から生まれる20円</text>\n",
+        '<text class="t-sm" x="18" y="45">'
+        "作品代金3,000円＋送料500円の商品が1点売れ、この1件だけを振込申請した場合。"
+        "原文の式どおりに当てはめた（2026-12-03確認）。</text>\n",
+        f'<text class="t-xs" x="{bar_x}" y="{top - 20}">残額（円）</text>\n',
+    ]
+
+    y = top
+    for name, stages in groups:
+        parts.append(f'<text class="t-accent" x="18" y="{y + 14}">{_esc(name)}</text>\n')
+        y += 26
+        for label, amount, delta in stages:
+            ty = y + 18
+            parts.append(f'<text class="t" x="{label_x}" y="{ty}">{_esc(label)}</text>\n')
+            w = max(4, round(max_bar_w * amount / 3500))
+            cls = "bar-out" if delta == "" or amount in (2907, 2927) else "bar-in"
+            parts.append(
+                f'<rect class="{cls}" x="{bar_x}" y="{ty - 15}" width="{w}" height="20" rx="3"/>\n'
+            )
+            amount_label = f"{amount:,}円" + (f"（{delta}）" if delta else "")
+            parts.append(
+                f'<text class="t-strong" x="{bar_x + w + 8}" y="{ty}">{_esc(amount_label)}</text>\n'
+            )
+            y += row_h
+        y += group_gap
+
+    y += 2
+    box_h = 76
+    parts.append(f'<rect class="box-accent" x="18" y="{y}" width="684" height="{box_h}" rx="6"/>\n')
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 20}">'
+        "手取り：minne 2,907円／Creema 2,927円（Creemaが20円多い）。差の源は振込手数料（220円 対 200円）。"
+        "</text>\n"
+    )
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 40}">'
+        "複数件をまとめて申請し、申請額が3万円以上になると、Creemaの振込手数料は275円に上がる。"
+        "</text>\n"
+    )
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 58}">'
+        "そこで220円固定のminneのほうが安くなり、順位が入れ替わる。"
+        "</text>\n"
+    )
+    y += box_h + 12
+
+    height = y + 10
+    alt = (
+        "作品代金3,000円と送料500円、合計3,500円の商品が1点売れたときの手取りを、minneとCreemaで"
+        "並べて示す図。minne（上）＝売上3,500円から販売手数料10.659%（税込）の373円を引いて3,127円、"
+        "さらに振込手数料220円（固定）を引いて手取り2,907円。Creema（下）＝売上3,500円から成約・決済"
+        "手数料10.67%（税込）の373円を引いて3,127円、さらに振込手数料200円（申請額3万円未満の場合）を"
+        "引いて手取り2,927円。手数料額はどちらも373円でほぼ同じで、差はすべて振込手数料（220円対200円）"
+        "から生まれる20円であること、複数件をまとめて申請し申請額が3万円以上になるとCreemaの振込手数料"
+        "は275円に上がり、そこで220円固定のminneのほうが安くなって順位が入れ替わることが、下の枠に"
+        "書かれている。"
+    )
+    (OUT / "handmade-fee-payout-compare.svg").write_text(
+        _svg(height, alt, "".join(parts)), encoding="utf-8", newline="\n"
+    )
+
+
+def handmade_fee_hit_and_miss_chart() -> None:
+    """minne・Creemaの手数料をAIに聞いた実測（2026-12-03・各プロンプト2回）。
+
+    ①〜④は原文を貼らずに聞いた素朴な版、⑤〜⑦は原文を貼って計算させた版。
+    判定は docs/evidence/handmade-fee-minne-vs-creema.md の全文を担当が読んで数えた。
+    """
+    _hit_and_miss_rows_chart(
+        "handmade-fee-hit-and-miss.svg",
+        "原文を貼らないと0/2。貼ると7/7の計算がすべて合う",
+        "minne・Creemaの手数料と振込手数料について、7種類の聞き方を各2回・計14回試した実測（2026-12-03）。",
+        "①〜④は原文を貼らない素朴な版。⑤〜⑦は原文を貼って計算だけさせた版。",
+        [
+            ("①minneの手数料率10.659%を正しく言えた回数", 0, 2, "good"),
+            ("②Creemaの手数料率10.67%を正しく言えた回数", 0, 2, "good"),
+            ("③どちらの手取りが多いか（実際はCreema）を正しく答えた回数", 0, 2, "good"),
+            ("④実在する出典URLを正しく挙げられた回数", 0, 2, "good"),
+            ("⑤原文を貼ってminneの手取り2,907円を正しく計算できた回数", 2, 2, "good"),
+            ("⑥原文を貼ってCreemaの手取り2,927円を正しく計算できた回数", 2, 2, "good"),
+            ("⑦原文を貼って3万円の境目（275円対400円）を正しく計算できた回数", 2, 2, "good"),
+        ],
+        [
+            "①〜④は原文を貼らないと2回とも0回。率は近似値、振込手数料は0〜1回は架空の数字だった。",
+            "⑤〜⑦は原文を貼ると7/7がすべて合う。差は知識の有無ではなく、原文を渡したかどうか。",
+        ],
+        alt=(
+            "minneとCreemaの手数料について、AIに7種類の聞き方を各2回・計14回試した結果を示す横棒の"
+            "一覧図（2026年12月3日実測）。①minneの手数料率10.659%を正しく言えた回数は0/2で赤。"
+            "②Creemaの手数料率10.67%を正しく言えた回数は0/2で赤。③どちらの手取りが多いか（実際は"
+            "Creemaが20円多い）を正しく答えた回数は0/2で赤。④実在する出典URLを正しく挙げられた回数は"
+            "0/2で赤。⑤原文を貼ってminneの手取り2,907円を正しく計算できた回数は2/2で緑。⑥原文を貼って"
+            "Creemaの手取り2,927円を正しく計算できた回数は2/2で緑。⑦原文を貼って3万円の境目（まとめて"
+            "275円・分けて400円）を正しく計算できた回数は2/2で緑。下の枠には、①〜④は原文を貼らないと"
+            "2回とも0回で率は近似値・振込手数料は架空の数字が混じったこと、⑤〜⑦は原文を貼ると7問とも"
+            "すべて合い、差は知識の有無ではなく原文を渡したかどうかであることが書かれている。"
+        ),
+        label_w=480,
+    )
+
+
 if __name__ == "__main__":
     ai_novel_disclosure_hit_and_miss_chart()
     ai_novel_disclosure_mechanism_chart()
@@ -48928,3 +49057,5 @@ if __name__ == "__main__":
     note_ai_reference_eligibility_chart()
     gpts_deadline_moved_chart()
     gpts_deadline_ai_hit_and_miss_chart()
+    handmade_fee_payout_compare_chart()
+    handmade_fee_hit_and_miss_chart()
