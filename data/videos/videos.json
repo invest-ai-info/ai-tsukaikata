@@ -2117,19 +2117,6 @@
    "attempts": 0
   },
   {
-   "video_id": "TaSKAc27b-I",
-   "title": "【ヤバすぎる】GPT-6.2 Astraでゲームを作ったら、30分で遊べた【ChatGPT新モデル】",
-   "url": "https://www.youtube.com/watch?v=TaSKAc27b-I",
-   "published": "2026-11-18T10:00:02+00:00",
-   "channel_key": "hiroki",
-   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
-   "default_category": "earn",
-   "description": "🔥 Black Friday Sale, get up to 65% off Higgsfield plans 👉 https://higgsfield.ai/s/first-impression-on-astra-6-2-hiroki-ai-KTxMle\n※この動画はHiggsfieldの提供です（プロモーションを含みます）。 Sponsored by Higgsfield.\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n\nChatGPT の新しいモデル GPT-6.2 Astra（ChatGPT Astra 6.2）の第一印象です。Higgsfield が先に試して作った作例20本（ゲーム・Blender のアニメーション・コードで作ったアニメーション・不動産の内覧・ウェブサイト）を1本ずつ見て、すごいところも気になったところも本音で話しました。後半は Higgsfield MCP（Higgsfield plugin in ChatGPT）を ChatGPT につなぐ手順を実際の画面で見せたうえで、僕自身も GPT-6.2 Astra に頼んで（ひと声足して2回）、ブラウザで遊べるゲーム「ヒロキロボットのAI副業クエスト」を作ってみました（約30分・Higgsfield は 4.5 クレジット）。Astra 6.2 first impressions / new ChatGPT model / Higgsfield AI\n\n目次\n00:00 GPT-6.2 Astra、何がヤバい？\n00:22 今日見る作例20本\n00:39 GPT-6.2 Astra って何？\n01:13 ゲームはどこまで作れる？\n02:00 Blender のアニメーションは？\n02:48 コードで作ったアニメーションは？\n03:41 不動産の内覧動画は使える？\n04:14 ウェブサイトはどこまで動く？\n04:54 全部見た正直な結論は？\n05:21 誰が試すべき？\n05:42 ChatGPT に Higgsfield をつなぐには？\n06:13 実際に Astra でゲームを作ったら？\n08:44 作ったゲームは遊べる？\n09:41 作ってみて分かったことは？\n11:21 お知らせ\n\n【知っておいてほしいこと】\n・今回の作例は Higgsfield が作ったものです。自分で作った時に毎回同じ出来になるとは限りません。\n・GPT-6.2 Astra は、ChatGPT の「Work」に切り替えるとモデルの一覧に出てきます（撮影時点）。\n・パソコンのブラウザで使うのがおすすめです。\n・料金とセールの内容は撮影時点の表示です。申し込む前に公式の画面で確認してください。\n👇 Get up to 65% off Higgsfield plans（Higgsfieldのプランが最大65％オフ）\nhttps://higgsfield.ai/s/first-impression-on-astra-6-2-hiroki-ai-KTxMle",
-   "first_seen": "2026-11-29T13:11:12.369146+00:00",
-   "status": "pending",
-   "attempts": 0
-  },
-  {
    "video_id": "8BdFllVhhEw",
    "title": "【自動化で量産】LINEスタンプ副業は来年どうなりそうなのか？【在宅ワーク】",
    "url": "https://www.youtube.com/watch?v=8BdFllVhhEw",
@@ -2302,71 +2289,163 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-02T03:27:55.374423+00:00"
+  },
+  {
+   "video_id": "u3U65SIEWfg",
+   "title": "This Simple App Makes $15K/Month",
+   "url": "https://www.youtube.com/watch?v=u3U65SIEWfg",
+   "published": "2026-12-02T18:00:17+00:00",
+   "channel_key": "starter-story",
+   "channel_name": "Starter Story",
+   "default_category": "earn",
+   "first_seen": "2026-12-03T08:10:08.326646+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "プログラミング未経験の創業者が、Claude CodeなどのAIツールを活用して不安解消アプリ「Stateshift」を自力で再構築した経緯を紹介している。",
+    "アプリの月間売上が約1.5万ドルに成長したことや、TikTokクリエイターとの提携によって認知とユーザーを獲得した集客方法を説明している。",
+    "AIに分からないことを率直に質問しながら素早く形にし、ユーザーからのフィードバックを得て改善を繰り返すことが重要だとアドバイスしている。"
+   ],
+   "for_whom": "プログラミング未経験からAIを活用してアプリを開発・収益化したい人",
+   "caution": "月1.5万ドルの売上は出演者の主張によるものであり、動画内および概要欄では7日間でアプリをリリースするための無料ブートキャンプへ誘導している点に留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-03T08:10:08.326646+00:00"
+  },
+  {
+   "video_id": "rBQFVbYZVBo",
+   "title": "【必ず見て❗️】2027年最新❗️AIでお金を稼ぐ為に\"たった1つ\"今スグやるべきこと❗️超初心者向け【チャットGPT】【AI副業】",
+   "url": "https://www.youtube.com/watch?v=rBQFVbYZVBo",
+   "published": "2026-12-02T11:00:10+00:00",
+   "channel_key": "abemutsuki",
+   "channel_name": "あべむつき【ラッキーマイン】",
+   "default_category": "earn",
+   "first_seen": "2026-12-03T08:10:08.326646+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "投稿者は、今後のAI副業で稼ぐための基礎として「AIライティング」に取り組むべきだと主張している。",
+    "AIが文章を作成し、人間はターゲットに刺さるかどうかの判断や修正を行う役割を担うと説明している。",
+    "AIライティングのノウハウを解説する無料Webセミナーの開催を告知し、専用LINEへの友達追加を促している。"
+   ],
+   "for_whom": "AIを活用したライティング副業で収入を得たい初心者",
+   "caution": "動画内で月100万円以上稼ぐライターの事例が紹介されていますが客観的な証拠は示されておらず、参加のために公式LINEへの登録へ誘導されている点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-03T08:10:08.326646+00:00"
+  },
+  {
+   "video_id": "NUpy_9PpPzA",
+   "title": "【56歳初心者】老後の資金を貯めるためにAIを活用してYouTubeで収益化を達成【在宅ワーク・副業】",
+   "url": "https://www.youtube.com/watch?v=NUpy_9PpPzA",
+   "published": "2026-12-02T10:06:11+00:00",
+   "channel_key": "ai-youtube-michi",
+   "channel_name": "AIを使ってYouTubeで稼ぐ道",
+   "default_category": "earn",
+   "first_seen": "2026-12-03T08:10:08.326646+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "56歳の未経験者がAIを活用したYouTube運営を始め、初投稿から約3か月20日で収益化を達成した事例を紹介している。",
+    "2ちゃん系シニア向けジャンルに参入し、1本の動画が4万回以上再生されたことを契機にチャンネルが伸びたと語られている。",
+    "収益化には作業時間の確保や視聴者を飽きさせない台本構成の意識、継続した動画投稿が重要であると説明している。"
+   ],
+   "for_whom": "未経験からAIを活用したYouTube運営で副業収益化を目指したい人",
+   "caution": "動画内で具体的な収益明細画面は示されておらず、概要欄や動画内で公式LINE登録や無料個別相談への誘導が行われている点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-03T08:10:08.326646+00:00"
+  },
+  {
+   "video_id": "-oHGYJq9Hz0",
+   "title": "He Stopped Using AI & Had His Best Month Ever",
+   "url": "https://www.youtube.com/watch?v=-oHGYJq9Hz0",
+   "published": "2026-12-02T09:05:25+00:00",
+   "channel_key": "liam-ottley",
+   "channel_name": "Liam Ottley",
+   "default_category": "earn",
+   "first_seen": "2026-12-03T08:10:08.326646+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "AIでの自動化に没頭しすぎた創業者が、一度AI断ちをして手作業に戻ることで本当に自動化すべき重要課題を整理できたと説明している。",
+    "Claudeを活用して商談の自動予約や事前ブリーフ作成、商談後のフィードバックを行う分析ツールを構築したと紹介している。",
+    "膨大な動画素材からAIで顧客体験談を抽出しWebサイトを作成した結果、過去最高の実績を記録したと述べている。"
+   ],
+   "for_whom": "AIを活用して業務効率化やセールス自動化を図りたい起業家やビジネスオーナー向け。",
+   "caution": "概要欄で自身のAI導入支援サービスやニュースレター、各種アフィリエイトリンクへの誘導が行われている点に留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-03T08:10:08.326646+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-02T03:27:55.374423+00:00",
+   "last_ok": "2026-12-03T08:10:08.326646+00:00",
    "fail_streak": 0
   }
  }
