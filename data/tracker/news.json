@@ -1,6 +1,100 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "major",
+      "label": "Anthropic SDK (Python)",
+      "published": "2026-12-03T18:31:03+00:00",
+      "source_id": "anthropic-sdk",
+      "summary": "Features api: add the beta analytics list of projects in the new projects experience api: add the organization_url_fetch_disabled error code Bug Fixes client: do not retry a dropped response body whe…",
+      "title": "v2.17.0",
+      "uid": "5d207d9255d8eb36",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "major",
+      "label": "Google AI Blog",
+      "published": "2026-12-03T18:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Mid-conversation instruction and tool changes preview",
+      "summary_ja": "Gemini APIで会話途中の指示変更が可能になった\n会話の途中で指示や外部ツールの切り替えができる",
+      "summary_source": "gemini",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "uid": "beeaa6df8d39b31a",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "vendor": "Google"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "summary_ja": "IntuitとOpenAIがNightFalconを共同開発した\n業務データとAIのセキュリティ技術を組み合わせ調査を自動化する",
+      "summary_source": "gemini",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "uid": "2ded94f93c1db991",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "summary_ja": "AIの安全性と意図通りの動作を測る手法を公表した\n事前評価や訓練・運用中の監視、攻撃的な監査で測定する",
+      "summary_source": "gemini",
+      "title": "How we measure alignment",
+      "uid": "676d4784751b5e54",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-03T00:17:36+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and …",
+      "title": "v2.1.335",
+      "uid": "5f4c15b7697c9853",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-02T20:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "summary_ja": "OpenAI経済研究所が高度な推論モデルの企業利用を調査した\nビジネスでの需要拡大や役割ごとの利用状況の違いを調べている",
+      "summary_source": "gemini",
+      "title": "The demand for frontier intelligence",
+      "uid": "2d6b70d846e95578",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-02T20:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "summary_ja": "リバネスのCIOがdotを活用した事例を紹介した\nセミナー前の古い資料の発見やSlackでのIT対応に役立てている",
+      "summary_source": "gemini",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "uid": "e159502252662b57",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-02T16:52:29.201317+00:00",
       "importance": "minor",
       "label": "Sakana AI Blog",
@@ -11,6 +105,34 @@
       "uid": "9f7c6bb7d2e11f78",
       "url": "https://sakana.ai/startup-program/",
       "vendor": "Sakana AI"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-02T08:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summary_ja": "主要IT企業がポスト量子暗号への移行に関する共同声明を発表した\n米国の要請を受けNISTの新暗号基準の迅速な導入を支持している",
+      "summary_source": "gemini",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "uid": "ce3bf86a1a0519f8",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-02T01:05:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "summary_ja": "OpenAIとSalesforceが提携を拡大した\n営業やマーケティングなどの業務をChatGPTやdotで扱えるようにする",
+      "summary_source": "gemini",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "uid": "c3795c5578562f7a",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "vendor": "OpenAI"
     },
     {
       "first_seen": "2026-12-02T16:52:29.201317+00:00",
@@ -24,6 +146,34 @@
       "title": "Bringing dots to more people in ChatGPT",
       "uid": "15b90e3ada2f50bd",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "summary_ja": "GoDaddyがOpenAI Daybreakをセキュリティ業務に導入した\nコード確認や脆弱性対応の迅速化、製品開発でのセキュリティテストに活用する",
+      "summary_source": "gemini",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "uid": "6b316641c2561629",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-02T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "summary_ja": "モーメンティックが仕様変更に対応するテストツールを開発した\nGPT-6.2 SolやGPT-6 Lunaを使用する\nアプリの不具合探しやエラー原因の診断を自動で行う",
+      "summary_source": "gemini",
+      "title": "Momentic builds software tests that adapt as products change",
+      "uid": "9378328d7786c127",
+      "url": "https://openai.com/business/customer-stories/momentic",
       "vendor": "OpenAI"
     },
     {
@@ -694,6 +844,18 @@
       "title": "Introducing Gemini 4 Neon",
       "uid": "93138b17714f9827",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "vendor": "Google DeepMind"
+    },
+    {
+      "first_seen": "2026-12-03T18:51:42.817708+00:00",
+      "importance": "major",
+      "label": "DeepMind Blog",
+      "published": "2026-11-18T21:35:43+00:00",
+      "source_id": "deepmind-blog",
+      "summary": "",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "uid": "d34d39e23d2fdaa6",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "vendor": "Google DeepMind"
     },
     {
@@ -6039,42 +6201,6 @@
       "uid": "d611f158558fb7c6",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.261",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-04T01:01:16.873601+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-03T23:48:12+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added a diff panel that opens beside the conversation in fullscreen mode and shows your uncommitted changes as Claude edits; toggle it with /diff Added a likely cause for prompt-cache …",
-      "title": "v2.1.260",
-      "uid": "4f178aa183d1bd32",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.260",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-05T05:48:01.490384+00:00",
-      "importance": "major",
-      "label": "Qwen 新モデル",
-      "published": "2026-09-03T21:08:24+00:00",
-      "source_id": "openrouter-qwen",
-      "summary": "Qwen3.8 Max 0902 is an updated snapshot of Qwen3.8 Max from Alibaba's Qwen team. It is a 2.4-trillion-parameter mixture-of-experts model that accepts text, image, and video input and returns text,...",
-      "title": "qwen/qwen3.8-max-0902",
-      "uid": "75a4c63b0b9b4c4d",
-      "url": "https://openrouter.ai/qwen/qwen3.8-max-0902",
-      "vendor": "Alibaba Qwen"
-    },
-    {
-      "first_seen": "2026-11-09T18:51:21.471890+00:00",
-      "importance": "minor",
-      "label": "Qwen 新モデル",
-      "published": "2026-09-03T21:08:24+00:00",
-      "source_id": "openrouter-qwen",
-      "summary": "Qwen3.8 Max 0902 is an updated snapshot of Qwen3.8 Max from Alibaba's Qwen team. It is a 2.4-trillion-parameter mixture-of-experts model that accepts text, image, and video input and returns text,...",
-      "title": "qwen/qwen3.8-max-0902:batch",
-      "uid": "9357908a181e518d",
-      "url": "https://openrouter.ai/qwen/qwen3.8-max-0902:batch",
-      "vendor": "Alibaba Qwen"
     }
   ]
 }
