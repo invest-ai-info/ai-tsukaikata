@@ -2102,7 +2102,13 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
 
 #### 補充（2026-11-01・ネタ探し担当。副業の着手可能が2件〈床3件を下回る〉のため源①②で補充）
 
-- [ ] フリマ・ハンドメイドの手数料と入金を、原文で確かめる
+- [x] フリマ・ハンドメイドの手数料と入金を、原文で確かめる
+  - →保管: 公開: `creema-minne-fee-rate-ai-gets-wrong`（2026-12-04）。⚠️ **対象をメルカリ→Creema・
+    minneに変更した**＝着手時にmercariの出典を再探索したところ、`jp.mercari.com`自体は200だが、
+    手数料・振込の条文がある`help.jp.mercari.com`は`CONNECT tunnel failed, response 403`（経路遮断）
+    で届かず、`jp.mercari.com`配下のページ（`/sell`等）には手数料の記載が無かった。Creema
+    （`www.creema.jp/page/legal/trading`）・minne（`minne.com/trading`）はどちらも200かつ
+    手数料・振込手数料の条文が直接載っていたため、この2社で実測した
   - ▶️ **着手できる**（2026-11-26 クラウドで到達を確認）＝`curl -sS -o /dev/null -w "%{http_code}"`
     で再測定したところ`jp.mercari.com`=200・`www.creema.jp`=200・`minne.com`=200（許可リストが
     広がった）。⚠️ `www.mercari.com/jp/help_center/article/833/`のみ403（`cf-mitigated`無しだが

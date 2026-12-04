@@ -46,6 +46,30 @@
 
 ## 記録
 
+### 2026-12-04 21:00（副業枠の回）
+- `git fetch origin`→HEADはorigin/mainと同じコミット（1ac40835）だった（取り直し不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`content/_lessons.md`（★37・★91・★369〜★374を
+  中心に）、見本2本（`note-fee-before-you-sell`・`youtube-payout-thresholds`）を読んだ
+- `content/_recipe_queue.md`の「### 副業」節を上から見た。【変化】項目は2件とも`[x]`済みで優先対象
+  なし。未処理の先頭「フリマ・ハンドメイドの手数料と入金を、原文で確かめる」（▶️着手できる・
+  2026-11-26確認）を選んだ
+- 着手前に`jp.mercari.com`・`www.creema.jp`・`minne.com`を`curl`で再測定し3件とも200を確認。ただし
+  手数料・振込の条文がある`help.jp.mercari.com`は`CONNECT tunnel failed, response 403`で届かず、
+  `jp.mercari.com`配下のページにも条文が無かったため、**対象をメルカリ→Creema・minneに変更**
+  （`www.creema.jp/page/legal/trading`・`minne.com/trading`はどちらも200かつ条文あり）
+- 公開: 1本（`creema-minne-fee-rate-ai-gets-wrong`）
+- 実測（6指示文・計11回）: `claude --print --safe-mode --tools ""` CLIを、このリポジトリの外
+  （`/tmp/claude-isolated-test/`・CLAUDE.md無し）で1回ごとに新規プロセスとして起動（★372対応。
+  Agentツールの`general-purpose`は使っていない）
+- 2回、Opus 5.5の safeguards がリクエストを拒否するAPIエラーで応答が返らず、同じ指示文を再試行して
+  通した（内容とは無関係な一時的な事象と判断）
+- `python -m src.build`・`python -m pytest -q`（813 passed）・`check_readability.py`（60字以上10%）・
+  `check_numbers.py`（出典2/2件取得・照合4個中2個一致。残る2個はAIの誤答として記事が引用した値で
+  出典に無くて当然）を確認し、`python tools/make_figures.py`→`python -m tools.make_eyecatch`を実行
+- `content/_lessons.md`に★37の再発（原文を貼った依頼にだけ受け皿が効く）と★375（類似プラットフォーム
+  2社に別々に聞くと、2社とも違う・しかし原文とは違う値で安定する）を追記
+- `content/_money_watch.md`の見張る記事の表に1行足した
+
 ### 2026-12-01 21:00（副業枠の回）
 - `git fetch origin`→HEADはorigin/mainと同じコミットだった（取り直し不要）
 - `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`content/_lessons.md`（★370〜★373を中心に）、

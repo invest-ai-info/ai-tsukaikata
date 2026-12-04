@@ -48,6 +48,7 @@
 
 | slug | 種類 | 最後に照合した日 | 結果 |
 |---|---|---|---|
+| `creema-minne-fee-rate-ai-gets-wrong` | recipes | 2026-12-04 | 変化なし（公開直後。出典2/2件取得・`check_numbers.py`で照合できる数字4個中2個一致〈10.67%・10.659%〉。残る2個〈11%・10.56%〉はAIの誤答として記事が引用した値で出典に無くて当然） |
 | `ai-novel-narou-vs-kakuyomu-disclosure` | recipes | 2026-12-02 | 変化なし（出典2/2件取得・照合1個一致。なろう「AI直接使用・AI間接利用・AI補助的利用・AI不使用」4区分の定義文・「作者による加筆・修正が一切ない…投稿は禁止」の条文、カクヨムのタグ推奨文言・`dateModified: 2025-11-20`（更新なし）を生HTMLで取得し原文と全文照合し一致） |
 | `ai-stock-images-adobe-vs-pixta` | recipes | 2026-12-01 | 開けず＝経路遮断（pixta.jp・helpx.adobe.comとも`CONNECT tunnel failed, response 403`で未到達。前回と同じ状態） |
 | `ai-writing-rate-below-the-rule-of-thumb` | recipes | 2026-12-01 | 変化なし（出典6/6件取得・照合3個すべて一致。crowdworks.jp/pages/guides/employee/feeのシステム利用料率20%／10%／5%・計算例〈契約額10,000円（税抜）→受取8,580円〉・振込手数料〈楽天銀行100円・他行500円〉を目で原文と全文照合し一致） |
