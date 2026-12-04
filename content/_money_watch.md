@@ -56,11 +56,11 @@
 | `instagram-two-gates-500-and-10000` | recipes | 2026-12-02 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得。前回〈2026-11-27〉と同じ状態） |
 | `kindle-ai-disclosure-check` | recipes | 2026-12-02 | 変化なし（出典1/1件取得・照合1個一致。「AI生成コンテンツ…お知らせいただく必要があります。AIアシストコンテンツについては開示不要です」と「大幅な編集を行ったとしても…AI生成とみなされます」の2文をWebFetchで再取得し原文と全文照合し一致〈改定日の記載なし〉。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
 | `kindle-royalty-formula` | recipes | 2026-12-03 | 変化なし（出典2/2件取得・照合3個すべて一致。WebFetchで原文を再取得し、70%価格帯250円〜1,650円〈税込〉・消費税10%・配信コスト1円/MB・最低1円・10MB以上は差し引かれない例外・「KDPセレクトに登録していない場合または70%の希望小売価格の要件を満たしていない場合は35%のロイヤリティが適用される」の条文を目で原文と全文照合し一致） |
-| `note-ai-reference-compensation-unknown-to-ai` | recipes | 2026-11-29 | 変化なし（出典1/1件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。対象コンテンツ・対象期間・対象外・申込不要・分配の考え方・受取方法・支払い時期・学習拒否設定との関係・ヘルプページ案内の有無を目で原文と全文照合し一致） |
+| `note-ai-reference-compensation-unknown-to-ai` | recipes | 2026-12-04 | 変化なし（出典1/1件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。WebFetchで原文を再取得し、公開日2026-11-18・対象者「2026年4月〜7月のあいだに…AIの回答に参照された実績のあるクリエイター」・対象コンテンツ（無料記事のテキスト部分）・対象外（有料部分・メンバーシップ特典・画像音声動画）・申込不要（個別メール連絡）・分配の考え方（AI事業者からの対価からnote手数料を差し引いて参照実績等に応じ分配）・受取方法（銀行振込かAmazonギフトカード）・支払い時期（2026年12月中旬予定）・学習拒否設定との関係（拒否設定オンでも参照対象外にはならない）を目で原文と照合し一致。改定日の記載なし（前回と同じ）） |
 | `note-fee-before-you-sell` | recipes | 2026-12-03 | 開けず＝経路遮断（出典1/1件とも`help-note.com`。`curl`で再確認すると`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。前回〈2026-11-28〉と同じ状態） |
 | `note-membership-monthly-formula` | recipes | 2026-12-03 | 開けず＝経路遮断（出典4件のうち`help-note.com`3件が未到達〈前回と同じ〉。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字33個中32個一致、「37%」は記事の計算値で出典に無くて当然） |
-| `udemy-97-or-37-who-brings-the-student` | recipes | 2026-11-29 | 開けず＝経路遮断（出典3件のうち`support.udemy.com`2件が`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・10.8%〉は記事の計算値で出典に無くて当然） |
-| `x-pay-before-you-earn` | recipes | 2026-11-29 | 開けず＝bot判定（出典5件のうち`help.x.com`4件とも`cf-mitigated: challenge`付き403。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
+| `udemy-97-or-37-who-brings-the-student` | recipes | 2026-12-04 | 開けず＝経路遮断（`check_numbers.py`で出典3件のうち`support.udemy.com`2件が`URLError`。`curl`で再確認すると`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」＝許可リスト外のまま。前回〈2026-11-29〉と同じ状態。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・10.8%〉は記事の計算値で出典に無くて当然） |
+| `x-pay-before-you-earn` | recipes | 2026-12-04 | 開けず＝bot判定（`check_numbers.py`で出典5件のうち`help.x.com`4件が`HTTPError`。`curl`で確認すると`cf-mitigated: challenge`付き403＝前回〈2026-11-29〉と同じ状態。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
 | `youtube-payout-thresholds` | recipes | 2026-11-30 | 変化なし（出典4/4件取得・照合3個すべて一致。お支払い基準額の表〈税務情報なし・認証$10相当・お支払い方法1,000円・お支払い8,000円・キャンセル1,000円・米ドル口座100ドル〉と、収益分配率55%／45%／70%、参加条件〈登録者1,000人＋総再生時間4,000時間またはShorts視聴1,000万回〉を目で原文と照合し一致。⚠️ 参考＝ページに「2027-02-01からYPPの規約を更新」の予告があるが、しきい値等の具体的な変更内容は書かれていないため記事に反映する数字は無い。次回以降、2027-02-01が近づいたら要再照合） |
 | `coconala-ai-automation-634-listings` | tools | 2026-11-30 | 開けず＝bot判定（手数料ページ`help.coconala.com`が`cf-mitigated: challenge`付き403で未到達。コンプラ節の⏸項目〈2026-11-26確認〉と同じ結果。一覧ページ`coconala.com/categories/1002/775`とJILPT PDFは取得できた。手数料率20%×1.1=22%の再照合は今回もできず） |
 | `mercor-ai-evaluation-job-anatomy` | tools | 2026-11-30 | 開けず＝経路遮断（`work.mercor.com`・`talent.docs.mercor.com`とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。mercor.comがこの環境の許可リストに無い。国民生活センターの注意喚起ページとJILPT PDFは取得できた） |
@@ -71,4 +71,4 @@
 
 | サービス | ページ | 最後に開いた日 | 結果 |
 |---|---|---|---|
-| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-03 | 変化なし（新着15件を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み〉より新しい告知は無し。新たに増えた1件〈ダ・ヴィンチWeb「BOOK OF THE YEAR」コンテスト開催・3時間前〉を含む他14件は、コンテスト開催・審査結果発表・お題企画・PayPayキャンペーン・年間ランキング等で手数料・規約・収益化に無関係） |
+| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-04 | 変化なし（新着15件を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み〉より新しい告知は無し。新たに増えた1件〈Google Gemini×note「#AIで広がった2026」投稿コンテスト開催・4時間前〉を含む他14件は、コンテスト開催・審査結果発表・お題企画・PayPayキャンペーン・年間ランキング等で手数料・規約・収益化に無関係） |
