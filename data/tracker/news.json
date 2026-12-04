@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-04T19:10:47.864420+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-04T16:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "summary_ja": "カリフォルニア州の公共機関が生成AIを利用可能に\n対象の州や地方の機関でチャットGPTが導入できる\n利用時の月額基本料が無料で利用料が半額になる",
+      "summary_source": "gemini",
+      "title": "Expanding AI access for California’s public servants",
+      "uid": "3a6b0890aefba566",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-04T19:10:47.864420+00:00",
+      "importance": "major",
+      "label": "Qwen 新モデル",
+      "published": "2026-12-04T02:21:08+00:00",
+      "source_id": "openrouter-qwen",
+      "summary": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, a…",
+      "title": "qwen/qwen4-35b-a3b",
+      "uid": "f3a904e1a000e70c",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "vendor": "Alibaba Qwen"
+    },
+    {
       "first_seen": "2026-12-04T09:56:55.377151+00:00",
       "importance": "minor",
       "label": "Claude Code",

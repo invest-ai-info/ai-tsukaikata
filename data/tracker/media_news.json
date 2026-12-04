@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-04T19:10:47.864420+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-04T14:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "Windowsの初期設定では普段使わない標準機能やOneDrive・Copilotの整理に時間がかかるうえ、別のPCをセットアップするたびに同じ作業を繰り返すことになります。そこで、こうした余計な機能を無料で選んで削除しアップデート後の再インストールも防げるほか、設定を保存して別PCにも簡単に繰り返し適用できるユーティリティが「Winhance」です。 続きを読む...",
+      "title": "Windowsの余計な機能やOneDrive・Copilotなどを選んで削除できる「Winhance」、別PCにも簡単に繰り返し適用可能で初期設定の手間を減らせる",
+      "uid": "cf2f9d4530cee04e",
+      "url": "https://gigazine.net/news/20261204-winhance/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-04T19:10:47.864420+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-04T13:30:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "これまでの記事ではGPUを搭載したWindows PCに「Ollama」と「Open WebUI」をインストールし、外部のPCからもローカルAIを利用できるように設定したほか、複数人でローカルAIを利用できるようにユーザーアカウントを追加しました。今回は複数人で利用する際のセキュリティを高めるために多要素認証やユーザーごとの権限管理を設定するほか、Open WebUI上でローカルAIにウェブ検索…",
+      "title": "複数人で使うローカルAIの「Open WebUI」で多要素認証やユーザーごとの権限管理を設定＆ウェブ検索機能を有効化してみた",
+      "uid": "5a5851d6fb49db2d",
+      "url": "https://gigazine.net/news/20261204-open-webui-security-authentication/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-04T19:10:47.864420+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-04T12:32:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "サイバーセキュリティ企業のNebuSecが、自律的にハッキングを行うAIエージェントを逆にハッキングするハニーポット「ArtexPot」を2026年11月28日に公開しました。NebuSecが実施した初期実験では、約92％のケースでAIエージェントの実行環境を乗っ取ることに成功しています。 続きを読む...",
+      "title": "ハッキングAIエージェントをハッキングし返すハニーポット「ArtexPot」",
+      "uid": "e8451f1d2a5252da",
+      "url": "https://gigazine.net/news/20261204-artexpot-honeypots/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-04T19:10:47.864420+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-04T10:30:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "OpenAIがAIの利用に関する報告書を公開しました。報告によれば、GPT-5.5がリリースされた2026年4月からGPT-6リリース後の2026年11月までの7カ月間で、企業ユーザーによるリクエスト送信が大きく増えており、特に大規模推論モデルへの週間リクエスト数は3.5倍になったとのことです。なお、「大規模推論モデル」とは「GPT-5.5-Thinking」「Astraシリーズ」「Solシリー…",
+      "title": "OpenAIの調査で企業ユーザーのAI利用が増加傾向にあることが判明、特に大規模推論モデルが人気",
+      "uid": "c7ecc16f667e54c0",
+      "url": "https://gigazine.net/news/20261204-openai-research-about-demand-for-frontier-intelligence/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-04T19:10:47.864420+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-04T10:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "各社がこぞって独自のAIモデルを出す中で、一部は学習済みモデルの「重み」と呼ばれるパラメーターを公開する「オープンウェイト」という方式でモデルを提供しています。特に中国企業を中心に流行しているオープンウェイトモデルですが、オープンではない「プロプライエタリ」なモデルに比べてどれほど性能差があるのか、LLMリサーチエンジニアのセバスチャン・ラシュカ氏が検証しました。 続きを読む...",
+      "title": "オープンウェイトのAIモデルは最先端の非公開モデルからどれぐらい遅れているのか？",
+      "uid": "489a27e9f47901ce",
+      "url": "https://gigazine.net/news/20261204-open-weight-model-score/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-04T19:10:47.864420+00:00",
+      "importance": "major",
+      "label": "CNET Japan",
+      "published": "2026-12-04T09:55:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "物質・材料研究機構（NIMS）は12月3日、ハードディスクドライブ（HDD）の記録密度向上につながる磁性材料の製造条件を、実験データの自動解析とAIを組み合わせて見つけたと発表した。実験結果を次の条件の提案に生かす探索を2回繰り返し、データを記録する材料の結晶粒を小さくしながら、記録の保持に必要な磁気特性を確保した。",
+      "title": "HDDの記録密度、約2倍にできる可能性　AIで磁性材料の製造条件を特定　NIMS発表",
+      "uid": "d658e1748852901e",
+      "url": "https://japan.cnet.com/article/35255859/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-04T09:56:55.377151+00:00",
       "importance": "minor",
       "label": "Impress AI Watch",
@@ -2327,78 +2399,6 @@
       "uid": "a76a4a4ba29c5c96",
       "url": "https://japan.cnet.com/article/35255633/",
       "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-01T01:28:46+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "WIT COLLECTIVEは、Shibuya Sakura Stage（渋谷サクラステージ）SHIBUYA SIDE 2Fにて、生成AIフォトブース「egg creAItive photo booth」を12月1日から2027年1月31日まで設置する。利用料金は600円。",
-      "title": "生成AIで平成ギャルに変身、AIフォトブースが渋谷サクラステージに登場",
-      "uid": "3a5f86713b0b5f66",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2160683.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-11-30T23:31:38+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "Appleは、対話型AIアシスタント「Siri AI」の回答にニュースコンテンツを活用するため、世界各国の報道機関と商業契約を締結したと発表した。AP通信やCNN、BBC、朝鮮日報などが初期の提携先となり、回答には参照元へのリンクが表示される。日本の報道機関は現時点で含まれないが、今後提携を拡大する方針だ。",
-      "title": "Apple、「Siri AI」のニュース回答強化で報道機関と商業契約　BBCやAP通信など",
-      "uid": "af266ed287524d1a",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003582/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-11-30T23:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "デジタル庁は、擬人化された政府職員向けのAI基盤「源内」が政府内の課題を解決する様子を描いた漫画を公式XやInstagramで公開した。",
-      "title": "デジ庁のAI「源内」がまさかの擬人化　「メロい」「漫画出している場合じゃない」など賛否　「ネギま！」作者の政務官が描き下ろし",
-      "uid": "a9c1ca876038e5af",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003576/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-11-30T22:52:34+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "Googleは、Google検索やマップ、ショッピングなどの利用履歴について、履歴の保存を維持したまま生成AIモデルのトレーニングへの利用だけを拒否できる新設定を追加すると発表した。今後数カ月かけて世界で段階的に提供する",
-      "title": "Google、検索履歴のAI学習利用を拒否可能に　履歴保存は維持",
-      "uid": "70ac6e258a327fb0",
-      "url": "https://www.itmedia.co.jp/news/article/2612/01/2000003580/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-11-30T22:50:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米Anthropicは、安全対策を強化するため、次期AIモデルの事前学習の開始を少なくとも6週間延期した。当初は2026年11月を予定していたが、早くても2027年1月になる。ダリオ・アモデイCEOが11月の寄稿で明らかにした。",
-      "title": "ClaudeのAnthropic、次期AIモデルの学習開始は早くても2027年1月に　安全対策を優先",
-      "uid": "d78b0452093a895c",
-      "url": "https://japan.cnet.com/article/35255617/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-11-30T22:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "キオクシアでSSD開発に携わる技師長が「夢というか野望がある」と語った。SSDが活躍する領域を広げたい同社は、AI時代にどのような勝ち筋を描いているのか。",
-      "title": "キオクシア技師長「夢というか野望がある」　AI時代に描く、SSDの勝ち筋",
-      "uid": "6d514f11e1fd8de6",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/01/news019.html",
-      "vendor": "ITmedia AI+"
     }
   ]
 }
