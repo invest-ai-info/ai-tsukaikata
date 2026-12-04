@@ -89,63 +89,7 @@
     "openrouter-xai": "2026-09-21T16:19:01+00:00",
     "sakana-blog": "2026-12-02T15:00:00+00:00"
   },
-  "pending_minor": [
-    {
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-12-03T20:16:11+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the consol…",
-      "title": "v2.1.336",
-      "uid": "986f5e0204a288eb",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "vendor": "Anthropic"
-    },
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-03T08:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "uid": "d8f123e2a8924ace",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-12-03T17:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "title": "The latest AI news we announced in November 2026",
-      "uid": "05664da9a275b6cc",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "vendor": "Google"
-    },
-    {
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-12-03T14:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from a…",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "uid": "ae2b121ed712f651",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "vendor": "Google"
-    },
-    {
-      "importance": "minor",
-      "label": "Grok 新モデル",
-      "published": "2026-04-30T23:30:21+00:00",
-      "source_id": "openrouter-xai",
-      "summary": "Grok 4.3 is a reasoning model from SpaceXSI. It accepts text and image inputs with text output, and is suited for agentic workflows, instruction-following tasks, and applications requiring high factu…",
-      "title": "x-ai/grok-4.3:batch",
-      "uid": "fad3c4494aa6e20d",
-      "url": "https://openrouter.ai/x-ai/grok-4.3:batch",
-      "vendor": "xAI"
-    }
-  ],
+  "pending_minor": [],
   "uids": {
     "000097b83b5ee3bf": "2026-11-13T09:36:48.865953+00:00",
     "002f4005dd8860f3": "2026-09-29T08:36:30.590774+00:00",
