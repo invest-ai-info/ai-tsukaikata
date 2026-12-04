@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-04T09:56:55.377151+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-03T20:16:11+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the consol…",
+      "title": "v2.1.336",
+      "uid": "986f5e0204a288eb",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "vendor": "Anthropic"
+    },
+    {
       "first_seen": "2026-12-03T18:51:42.817708+00:00",
       "importance": "major",
       "label": "Anthropic SDK (Python)",
@@ -27,6 +39,20 @@
       "vendor": "Google"
     },
     {
+      "first_seen": "2026-12-04T09:56:55.377151+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-03T17:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+      "summary_ja": "2026年11月に最新のAIニュースが発表された。",
+      "summary_source": "gemini",
+      "title": "The latest AI news we announced in November 2026",
+      "uid": "05664da9a275b6cc",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "vendor": "Google"
+    },
+    {
       "first_seen": "2026-12-03T18:51:42.817708+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -41,6 +67,20 @@
       "vendor": "OpenAI"
     },
     {
+      "first_seen": "2026-12-04T09:56:55.377151+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from a…",
+      "summary_ja": "Geminiの休日の3大トレンドと試せるプロンプトが公開された。",
+      "summary_source": "gemini",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "uid": "ae2b121ed712f651",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "vendor": "Google"
+    },
+    {
       "first_seen": "2026-12-03T18:51:42.817708+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -52,6 +92,20 @@
       "title": "How we measure alignment",
       "uid": "676d4784751b5e54",
       "url": "https://openai.com/index/how-we-measure-alignment",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-04T09:56:55.377151+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-03T08:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "summary_ja": "ピルズベリー法律事務所がAIを活用した過去の法務情報の共有を見直している。\n最高AI責任者のOz BenamramがAIの活用法を説明した。",
+      "summary_source": "gemini",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "uid": "d8f123e2a8924ace",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
       "vendor": "OpenAI"
     },
     {
@@ -6176,30 +6230,6 @@
       "title": "v2.1.263",
       "uid": "6f33e61be7356e91",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.263",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-04T22:22:55.965817+00:00",
-      "importance": "major",
-      "label": "Anthropic SDK (Python)",
-      "published": "2026-09-04T22:20:20+00:00",
-      "source_id": "anthropic-sdk",
-      "summary": "1.4.0 (2026-09-04) Full Changelog: v1.3.0...v1.4.0 Features api: add Claude Tag category and user breakdowns to usage reports ( 9fce1e4 ) api: add named types for organization compliance settings sta…",
-      "title": "v1.4.0",
-      "uid": "1b391eea0897f3c3",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.4.0",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-04T22:22:55.965817+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-04T19:58:10+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added an \"Organization policy\" line to /status and claude doctor that says why your organization's policy could not be loaded, such as a proxy not passing the endpoint through Added ba…",
-      "title": "v2.1.261",
-      "uid": "d611f158558fb7c6",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.261",
       "vendor": "Anthropic"
     }
   ]
