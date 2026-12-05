@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-05T19:19:45.392763+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-05T09:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "summary_ja": "OpenAIとAnthropicが暗号技術の弱点を共同で発表した。\nネットで使われる一部の暗号技術に弱点があると報告した。\n影響を受けない米国の新暗号規格への迅速な移行を支持した。",
+      "summary_source": "gemini",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "uid": "bdc5f7ff8eedd765",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-05T01:52:08.549782+00:00",
       "importance": "minor",
       "label": "Claude Code",
