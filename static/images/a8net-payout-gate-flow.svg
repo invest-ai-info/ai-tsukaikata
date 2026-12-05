@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="528" viewBox="0 0 720 528" role="img" aria-label="A8.netの成果報酬が広告主からあなたの口座に届くまでの6段階を、原文どおりに上から並べた図。①会員登録＝A8.netによる入会時の審査はない(緑)。②広告主ごとの提携＝プログラムごとに即時提携か審査ありで、審査は広告主が行う。③成果の発生から承認＝広告主が確認して確定し、数週間から数か月かかることもある。④月末に繰越金額合計を判定＝初期設定は5,000円支払方式で、他に1,000円支払方式とキャリーオーバー方式がある(強調表示)。⑤翌月15日に振込＝金融機関が休日の場合は翌営業日。⑥振込手数料を会員が負担＝実費(ゆうちょ66円・他行495円から660円など)を報酬から差し引く。下の枠には、①の審査なしと②のプログラムごとの審査という2段構造はAIも6回とも正しく区別したこと、④の「5,000円が初期設定」であることは原文を貼らない限りAIの答えに1回も出てこなかったことが書かれている。">
+<style>
+  .bg { fill: #fbfcfd; }
+  .box { fill: #ffffff; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-accent { fill: #eaf1fc; stroke: #1a56b8; stroke-width: 1.5; }
+  .box-quiet { fill: #f2f4f6; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-bad { fill: #fdf0ef; stroke: #d92b2b; stroke-width: 1.5; }
+  .box-good { fill: #eef7f0; stroke: #1a7f37; stroke-width: 1.5; }
+  .line { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  .t-bad { fill: #b02020; font-size: 12.5px; font-weight: 700; }
+  .t-good { fill: #16682e; font-size: 12.5px; }
+  .mono { fill: #1f2328; font-size: 12.5px; font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  .t { fill: #1f2328; font-size: 13px; }
+  .t-sm { fill: #616b76; font-size: 11.5px; }
+  .t-xs { fill: #8b949e; font-size: 10.5px; }
+  .t-strong { fill: #1f2328; font-size: 13.5px; font-weight: 700; }
+  .t-accent { fill: #1a56b8; font-size: 13px; font-weight: 700; }
+  .bar-in { fill: #7aa7e0; }
+  .bar-out { fill: #1a56b8; }
+  .bar-old { fill: #c8d1da; }
+  .bar-new { fill: #1a56b8; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191d21; }
+    .box { fill: #14171a; stroke: #363c43; }
+    .box-accent { fill: #1b2735; stroke: #7ab0ff; }
+    .box-quiet { fill: #1c2126; stroke: #363c43; }
+    .box-bad { fill: #2a1a1a; stroke: #f07a7a; }
+    .box-good { fill: #16261b; stroke: #57ab68; }
+    .line { stroke: #6e7781; }
+    .t-bad { fill: #f07a7a; }
+    .t-good { fill: #57ab68; }
+    .mono { fill: #e6e9ec; }
+    .t { fill: #e6e9ec; }
+    .t-sm { fill: #9aa4ae; }
+    .t-xs { fill: #6e7781; }
+    .t-strong { fill: #e6e9ec; }
+    .t-accent { fill: #7ab0ff; }
+    .bar-in { fill: #4a72a8; }
+    .bar-out { fill: #7ab0ff; }
+    .bar-old { fill: #3a4149; }
+    .bar-new { fill: #7ab0ff; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="720" height="528"/>
+<text class="t-strong" x="18" y="26">A8.netの報酬は6段階を経て届く。AIが6回とも触れなかったのは④</text>
+<text class="t-sm" x="18" y="45">A8.netヘルプ「成果報酬の支払方法について」「報酬とは何ですか？」ほかの記載を、原文どおり順に並べた(2026-12-05確認)。</text>
+<text class="t-sm" x="18" y="64">④の初期設定(5,000円)は、最低支払額を聞いた6回のうち6回とも出てこなかった(本文の実測)。</text>
+<rect class="box-good" x="18" y="96" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="116">① 会員登録</text>
+<text class="t-good" x="34" y="136">A8.netによる入会時の審査はない</text>
+<rect class="box-quiet" x="18" y="156" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="176">② 広告主ごとの提携</text>
+<text class="t" x="34" y="196">プログラムごとに即時提携 or 審査あり(審査は広告主が行う)</text>
+<rect class="box-quiet" x="18" y="216" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="236">③ 成果の発生→承認</text>
+<text class="t" x="34" y="256">広告主が確認し「確定」する(数週間〜数か月かかることもある)</text>
+<rect class="box-accent" x="18" y="276" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="296">④ 月末、繰越金額合計を判定</text>
+<text class="t-accent" x="34" y="316">初期設定は5,000円支払方式。他に1,000円支払方式・キャリーオーバー方式がある</text>
+<rect class="box-quiet" x="18" y="336" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="356">⑤ 翌月15日に振込</text>
+<text class="t" x="34" y="376">金融機関が休日の場合は翌営業日</text>
+<rect class="box-quiet" x="18" y="396" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="416">⑥ 振込手数料を会員が負担</text>
+<text class="t" x="34" y="436">実費(ゆうちょ66円/他行495〜660円など)を報酬から差し引く</text>
+<rect class="box-accent" x="18" y="462" width="684" height="46" rx="6"/>
+<text class="t-accent" x="34" y="482">①は審査なし。②だけがプログラムごとに別の審査＝「2段審査」。この2つはAIも6回とも正しく区別した。</text>
+<text class="t-accent" x="34" y="500">一方④の「5,000円が初期設定」は、原文を貼らない限りAIの答えに1回も出てこなかった。</text>
+</svg>

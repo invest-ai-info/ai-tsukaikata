@@ -65,6 +65,7 @@
 | `youtube-payout-thresholds` | recipes | 2026-12-05 | 変化なし（出典4/4件取得・照合3個すべて一致。お支払い基準額の表〈税務情報なし・確認$0/$10相当・お支払い方法¥1,000・お支払い¥8,000・キャンセル¥1,000〉、収益分配率〈ウォッチページ広告55%・Shorts45%・メンバーシップ等70%〉、参加条件〈登録者1,000人＋総再生時間4,000時間またはShorts視聴1,000万回〉をWebFetchで原文と再照合し一致。⚠️ 参考＝`youtube/answer/72851`に「2027年2月1日よりYPPの更新を導入・2027年1月31日までに最新の利用規約に同意」の予告が前回同様に残るが、しきい値等の具体的な変更内容は今回も書かれていない。2027-02-01が近づいたら要再照合） |
 | `coconala-ai-automation-634-listings` | tools | 2026-12-05 | 開けず＝bot判定（手数料ページ`help.coconala.com`が`cf-mitigated: challenge`付き403で未到達。前回〈2026-11-30〉と同じ状態。コンプラ節の⏸項目〈2026-11-26確認・bot判定で以後測り直さない〉とも整合。一覧ページとJILPT PDFは取得できた。手数料率20%×1.1=22%の再照合は今回もできず） |
 | `mercor-ai-evaluation-job-anatomy` | tools | 2026-12-05 | 開けず＝経路遮断（`work.mercor.com`・`talent.docs.mercor.com`とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。前回〈2026-11-30〉と同じ状態。mercor.comがこの環境の許可リストに無い。国民生活センターの注意喚起ページとJILPT PDFは取得できた） |
+| `a8net-minimum-payout-is-5000-not-1000` | recipes | 2026-12-05 | 未（公開直後。出典6ページ全てsupport.a8.netから2026-12-05に取得済み。最低支払額の初期設定「5,000円支払方式」・振込日「翌々月15日」・振込手数料表（ゆうちょ66円・他行495/660円）・入会審査なしの条文を本文に引用） |
 
 ## 見張るお知らせページ
 

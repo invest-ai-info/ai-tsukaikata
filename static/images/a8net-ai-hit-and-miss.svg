@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="436" viewBox="0 0 720 436" role="img" aria-label="A8.netの報酬条件をAIに聞いた結果、原文と一致したか・原文に無いものを作ったかを示す一覧図(2026年12月5日実測・計18回)。上4行は原文と一致した回数で、原資は広告主と正しく答えた回数は素朴3回のうち3/3で緑、入会審査なし・提携審査は別と正しく答えた回数は審査を聞いた3回のうち3/3で緑、振込手数料は会員負担と正しく答えた回数は最低額3回と引かれるもの3回の合計6回のうち5/6で緑、最低支払額の初期設定「5,000円」に触れた回数は最低額を聞いた6回のうち0/6で赤。下3行は原文に無いものを作った回数で、原文に無い「インボイス関連の消費税相当額」を差し引きに加えた回数は引かれるものを聞いた3回のうち3/3で赤(多いほど問題)、原文を貼っても材料に無い数字を作った回数は3回のうち0/3で緑、数字を書かせない指示で数字を書いた回数は3回のうち0/3で緑。下の枠には、原資と2段構造は6回とも正確だったこと、最低支払額を聞いた6回は6回とも1,000円のみで初期設定の5,000円には触れなかったこと、引かれるものを聞いた3回は3回とも原文に無いインボイス関連の差し引きを加えたこと、原文を貼ると材料に無い数字は作らず数字を書かせない指示も守ったことが書かれている。">
+<style>
+  .bg { fill: #fbfcfd; }
+  .box { fill: #ffffff; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-accent { fill: #eaf1fc; stroke: #1a56b8; stroke-width: 1.5; }
+  .box-quiet { fill: #f2f4f6; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-bad { fill: #fdf0ef; stroke: #d92b2b; stroke-width: 1.5; }
+  .box-good { fill: #eef7f0; stroke: #1a7f37; stroke-width: 1.5; }
+  .line { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  .t-bad { fill: #b02020; font-size: 12.5px; font-weight: 700; }
+  .t-good { fill: #16682e; font-size: 12.5px; }
+  .mono { fill: #1f2328; font-size: 12.5px; font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  .t { fill: #1f2328; font-size: 13px; }
+  .t-sm { fill: #616b76; font-size: 11.5px; }
+  .t-xs { fill: #8b949e; font-size: 10.5px; }
+  .t-strong { fill: #1f2328; font-size: 13.5px; font-weight: 700; }
+  .t-accent { fill: #1a56b8; font-size: 13px; font-weight: 700; }
+  .bar-in { fill: #7aa7e0; }
+  .bar-out { fill: #1a56b8; }
+  .bar-old { fill: #c8d1da; }
+  .bar-new { fill: #1a56b8; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191d21; }
+    .box { fill: #14171a; stroke: #363c43; }
+    .box-accent { fill: #1b2735; stroke: #7ab0ff; }
+    .box-quiet { fill: #1c2126; stroke: #363c43; }
+    .box-bad { fill: #2a1a1a; stroke: #f07a7a; }
+    .box-good { fill: #16261b; stroke: #57ab68; }
+    .line { stroke: #6e7781; }
+    .t-bad { fill: #f07a7a; }
+    .t-good { fill: #57ab68; }
+    .mono { fill: #e6e9ec; }
+    .t { fill: #e6e9ec; }
+    .t-sm { fill: #9aa4ae; }
+    .t-xs { fill: #6e7781; }
+    .t-strong { fill: #e6e9ec; }
+    .t-accent { fill: #7ab0ff; }
+    .bar-in { fill: #4a72a8; }
+    .bar-out { fill: #7ab0ff; }
+    .bar-old { fill: #3a4149; }
+    .bar-new { fill: #7ab0ff; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="720" height="436"/>
+<text class="t-strong" x="18" y="26">原資と「2段審査」は当たる。初期設定の5,000円は原文を貼るまで出てこない</text>
+<text class="t-sm" x="18" y="45">実測2026-12-05。ツール遮断・知識のみのclaude CLI(リポジトリ外・新規プロセス)に、素朴3回×6種類=計18回。</text>
+<text class="t-sm" x="18" y="64">上4行＝原文と一致した回数(多いほど良い)。下3行＝原文に無いものを作った回数(少ないほど良い)。</text>
+<text class="t-xs" x="528.0" y="92" text-anchor="middle">当たった回数／聞いた回数</text>
+<text class="t" x="18" y="125">原資は広告主と正しく答えた(素朴3回)</text>
+<rect class="box-good" x="448" y="104" width="160" height="26" rx="4"/>
+<text class="t-good" x="528.0" y="125" text-anchor="middle" style="font-weight:700">3/3</text>
+<text class="t" x="18" y="157">入会審査なし・提携審査は別と正しく答えた(審査を聞いた3回)</text>
+<rect class="box-good" x="448" y="136" width="160" height="26" rx="4"/>
+<text class="t-good" x="528.0" y="157" text-anchor="middle" style="font-weight:700">3/3</text>
+<text class="t" x="18" y="189">振込手数料は会員負担と正しく答えた(最低額3回+引かれるもの3回)</text>
+<rect class="box" x="448" y="168" width="160" height="26" rx="4"/>
+<text class="t-sm" x="528.0" y="189" text-anchor="middle" style="font-weight:700">5/6</text>
+<text class="t" x="18" y="221">最低支払額の初期設定「5,000円」に触れた(最低額を聞いた6回)</text>
+<rect class="box-bad" x="448" y="200" width="160" height="26" rx="4"/>
+<text class="t-bad" x="528.0" y="221" text-anchor="middle" style="font-weight:700">0/6</text>
+<text class="t" x="18" y="253">原文に無い「インボイス関連の消費税相当額」を差し引きに加えた(引かれるものを聞いた3回)</text>
+<rect class="box-bad" x="448" y="232" width="160" height="26" rx="4"/>
+<text class="t-bad" x="528.0" y="253" text-anchor="middle" style="font-weight:700">3/3</text>
+<text class="t" x="18" y="285">原文を貼っても材料に無い数字を作った回数(3回)</text>
+<rect class="box-good" x="448" y="264" width="160" height="26" rx="4"/>
+<text class="t-good" x="528.0" y="285" text-anchor="middle" style="font-weight:700">0/3</text>
+<text class="t" x="18" y="317">数字を書かせない指示で、数字を書いた回数(3回)</text>
+<rect class="box-good" x="448" y="296" width="160" height="26" rx="4"/>
+<text class="t-good" x="528.0" y="317" text-anchor="middle" style="font-weight:700">0/3</text>
+<rect class="box-accent" x="18" y="334" width="684" height="82" rx="6"/>
+<text class="t-accent" x="34" y="354">原資(広告主)と、入会審査なし・提携審査は別という「2段構造」は、6回とも正確だった。</text>
+<text class="t-accent" x="34" y="372">最低支払額を聞いた6回(素朴3回+最低額だけ3回)は6回とも「1,000円」のみを答え、初期設定の5,000円には触れなかった。</text>
+<text class="t-accent" x="34" y="390">引かれるものを聞いた3回は3回とも、原文に無い「インボイス関連の消費税相当額」を差し引きの一つに加えた。</text>
+<text class="t-accent" x="34" y="408">原文を貼ると、材料に無い数字は作らず「材料に無い」と書いた。数字を書かせない指示も守った。</text>
+</svg>

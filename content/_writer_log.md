@@ -46,6 +46,35 @@
 
 ## 記録
 
+### 2026-12-05 21:00（副業枠の回）
+- `git fetch origin`→HEADはorigin/mainと同じコミット（3f1fef9f）だった（取り直し不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・見本2本（`note-fee-before-you-sell`・
+  `youtube-payout-thresholds`）を読んだ。【変化】項目は2件とも`[x]`済みで優先対象なし
+- 「### 副業」節の未処理を上から見た。先頭の「アフィリエイト（ASP）の原資・門・入金は、
+  『お金の流れ』6つの質問にどう答えるか」（▶️着手できる・2026-11-26確認）を選んだ
+- 着手前に`www.a8.net`・`support.a8.net`・`www.afi-b.com`を`curl`で再測定し3件とも200を確認。
+  ただし`www.a8.net`配下の個別FAQページ（例: `/a8/as/faq/2013/09/post_168.html`）は404で、
+  同じパスを`support.a8.net`で開くと200だったため、**出典は`support.a8.net`に変更**
+  （キュー記載の`www.a8.net`/`www.afi-b.com`とは別ドメインだが同じA8.net公式ヘルプ）
+- 重複チェック: `grep -h '^## ' content/recipes/*.md | sort -u` で既存節見出しを確認。
+  「アフィリエイト」「A8.net」「ASP」を扱う記事は0件（丸かぶりなし）
+- 公開: 1本（`a8net-minimum-payout-is-5000-not-1000`）
+- 実測（6種類の指示文・計18回＋言い直しの確認1回）: `claude --safe-mode --tools "" -p "<指示文>"`
+  をこのリポジトリ外の空ディレクトリで、1回ずつ新規プロセスとして起動（調査ツール・CLAUDE.md・
+  履歴は無効化）。素朴に聞く×3・審査の有無×3・最低支払額と振込日×3・引かれるもの×3・
+  原文を貼って計算×3・数字を書かせず確認先だけ×3の18回に、言い直しの二択確認1回を追加。
+  判定は原文（support.a8.net・6ページ）との文字列照合。証拠は
+  `docs/evidence/a8net-minimum-payout-is-5000-not-1000.md`
+- 発見: 最低支払額を聞いた6回は6回とも「1,000円」のみで、新規登録時の初期設定「5,000円支払方式」
+  には1回も触れなかった。原文を貼った3回は3回とも初期設定を正しく反映。入会審査なし・提携審査は
+  別という2段構造は6回とも正確。引かれるものを聞いた3回は3回とも、原文に無い「インボイス関連の
+  消費税相当額」を自分から付け足した。振込手数料の負担者は6回中1回「A8.net負担」と誤答（教訓
+  ★376・★377として`_lessons.md`へ追記）
+- 図2枚（`a8net-payout-gate-flow.svg`・`a8net-ai-hit-and-miss.svg`）を`tools/make_figures.py`に
+  関数を足して生成。`python tools/check_readability.py`で60字以上の文を24%→15%まで削った。
+  `python -m src.build`・`python -m pytest -q`（813 passed）とも通過
+- `content/_money_watch.md`に1行追加（見張る記事）。`content/_recipe_queue.md`の該当行を`[x]`に
+
 ### 2026-12-04 21:00（副業枠の回）
 - `git fetch origin`→HEADはorigin/mainと同じコミット（1ac40835）だった（取り直し不要）
 - `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`content/_lessons.md`（★37・★91・★369〜★374を
