@@ -4786,3 +4786,44 @@ note公式ブログの行を新設した。詰まったところ＝`help.instagr
   `youtube-payout-thresholds`は全数字一致だが2027-02-01のYPP規約更新予告を発見（具体的な
   変更内容は未公開のため今回はキューに足さず、次回要再照合として記録）。⏸1件（bot判定）は
   規則どおり維持
+
+## 2026-12-05 回転
+
+### 2026-12-01 — 見張り: 3本照合・変化0件（gpts-retirement-check-the-sourceの既存キュー項目を再確認）
+
+**手順0（⏸の測り直し）＝差分なし。**副業節で`⏸`が付いた項目は`help.coconala.com`（ココナラ出金）
+1件のみ。2026-11-26に「bot判定（`cf-mitigated`の403）」へ切り分け済みで、規則
+（「bot判定は以後その項目は測り直さない」）に従い今日も再測定しなかった。
+
+**手順1〜4（見張る記事3本の照合。表の「最後に照合した日」が最も古い3件〈いずれも2026-11-26で
+並んでいた〉を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `ai-stock-images-adobe-vs-pixta` | 開けず＝経路遮断（`curl`で`pixta.jp`・`helpx.adobe.com`とも
+  `CONNECT tunnel failed, response 403`。前回〈2026-11-26〉と同じ状態で変化なし） |
+| `ai-writing-rate-below-the-rule-of-thumb` | 変化なし（`check_numbers.py`＝出典6/6件取得・
+  照合3個すべて一致。`crowdworks.jp/pages/guides/employee/fee`を実際に取得し、システム利用料率
+  〈10万円以下**20%**・10万円超20万円以下**10%**・20万円超**5%**〉と公式の計算例〈契約額10,000円
+  （税抜）→受取**8,580円**〉、振込手数料〈楽天銀行100円・他行500円〉を目で原文と全文照合し一致） |
+| `gpts-retirement-check-the-source` | 変化あり（**既にキュー登録済み**・2026-11-26に見つけた
+  ものと同一）。今日は再確認のみ＝`help.openai.com`の2ページ（Custom GPT retirement and
+  migration FAQ・Creating and editing GPTs）を再取得し、「Oct 26, 2026: New GPT creation
+  ended」を再確認。記事が引く「Sep 25, 2026 (planned)」の文言は両ページから引き続き見つからない
+  ＝変化はまだ解消していない（書き手がまだ改稿していない） |
+
+`_money_watch.md`の表3行＋見張るお知らせページ1行を更新済み。公式の新しい変化は見つからず、
+キューへの追加は無し（`gpts-retirement`は既存項目のまま・新規項目は足していない）。
+
+**見張るお知らせページ（note公式ブログ）も確認。**新着15件のうち、既にキュー登録済みの
+「AIに記事が参照された対価を還元」より新しい告知は無し。他14件（radikoとの投稿コンテスト審査結果・
+お題企画「#私の偏愛映画」・今月のおすすめnote10選・タイミーとの投稿コンテスト・11月発売書籍まとめ・
+PayPayポイントキャンペーン・年間ランキング2026中間発表等）は手数料・規約・収益化に無関係。
+
+詰まったところ＝特になし。`ai-stock-images-adobe-vs-pixta`の出典2件（pixta.jp・helpx.adobe.com）は
+経路遮断のまま、許可リストにこの2ホストが足されない限り直らない（オーナー操作が要る）。
+
+- →保管: 2026-12-01 見張り3本照合・変化0件（`gpts-retirement`は既存キュー項目を再確認したのみ・
+  新規追加なし）。`ai-stock-images-adobe-vs-pixta`は経路遮断のまま、`ai-writing-rate-below-the-
+  rule-of-thumb`は料率・計算例とも原文一致。お知らせページ（note）も確認・変化なし。⏸1件
+  （bot判定）は規則どおり維持

@@ -11162,3 +11162,39 @@ scene:earnの155本から「試していません／確かめていません／�
     使えない。「出典が立たない金額は書かない」の原則どおり）
   - 🚨 着手前に`help-note.com`への到達を再測定すること（経路が開けば様式6・7が埋まり、通常の
     research pack相当に格上げできる）
+
+## 2026-12-05 回転
+
+- [x] フリマ・ハンドメイドの手数料と入金を、原文で確かめる
+  - →保管: 公開: `creema-minne-fee-rate-ai-gets-wrong`（2026-12-04）。⚠️ **対象をメルカリ→Creema・
+    minneに変更した**＝着手時にmercariの出典を再探索したところ、`jp.mercari.com`自体は200だが、
+    手数料・振込の条文がある`help.jp.mercari.com`は`CONNECT tunnel failed, response 403`（経路遮断）
+    で届かず、`jp.mercari.com`配下のページ（`/sell`等）には手数料の記載が無かった。Creema
+    （`www.creema.jp/page/legal/trading`）・minne（`minne.com/trading`）はどちらも200かつ
+    手数料・振込手数料の条文が直接載っていたため、この2社で実測した
+  - ▶️ **着手できる**（2026-11-26 クラウドで到達を確認）＝`curl -sS -o /dev/null -w "%{http_code}"`
+    で再測定したところ`jp.mercari.com`=200・`www.creema.jp`=200・`minne.com`=200（許可リストが
+    広がった）。⚠️ `www.mercari.com/jp/help_center/article/833/`のみ403（`cf-mitigated`無しだが
+    `__cf_bm`クッキー付きのcloudflare応答＝先方のbot判定の疑い）。**出典には`jp.mercari.com`・
+    `www.creema.jp`・`minne.com`のいずれかを使うこと**（着手時に改めてURLごとの到達を確認）
+  - 根拠: 源①＝`content/tools/money-map-three-routes.md`（「お金の流れ」シリーズの地図・③型
+    〈買い手から直接〉の実例がnote・Kindleのみ）と`content/recipes/listing-only-what-you-checked.md`
+    （メルカリ系の需要はdemand研究で確認済み＝`docs/superpowers/notes/2026-08-10-demand-research.md:231`
+    「メルカリ 94語」だが、同記事は出品文の事実漏れしか扱わず手数料・入金額には触れていない）を
+    担当が実物で確認。「お金の流れ」「売る場所の原文から」「本気で稼ぐ式」の3シリーズとも、
+    物販（メルカリ・minne・Creema等）の手数料・入金額だけが抜けていることをgrep実測
+    （`手数料`・`入金`で物販系ヒット0件）で確認
+  - 実測の芯: 「メルカリ（またはminne）で◯円の商品が売れたら手取りはいくらですか」とAIに
+    素朴に聞いた回と、原文の販売手数料率・最低出金額・配送料の扱いを貼って計算だけさせた回を
+    比較する。①出金の下限額に触れるか②「販売手数料は誰が払うか」を取り違えないか③出典URLを
+    求めたときに実在ドメインと一致するかを機械判定する
+  - 🔒 切り分け: `listing-only-what-you-checked`（商品説明文の事実漏れ）とは隣接するが、
+    あちらは文章の話でお金の計算をしていない。`note-fee-before-you-sell`・`kindle-royalty-formula`・
+    `money-map-three-routes`とは「原文で確かめる」型を共有するが対象プラットフォーム（物販）が
+    未着手
+  - 節の縛り: フリマ・ハンドメイド販売副業。「必ず稼げる」は書かない。手数料は引く前か後かを
+    必ず明記する（節の共通縛り）
+  - 需要: 担当がWebSearchで確認（2026-11-01）。メルカリの販売手数料10%・振込手数料200円から
+    入金額を逆算する解説記事は複数実在する（dime.jp・mynavi.jp等）。「メルカリ」自体の需要は
+    既存のdemand研究でも裏付けあり。ただし「AIに頼んで手取りを出す」という使い方自体を
+    扱った記事は見当たらず、計算式そのものの定説性は確認できた
