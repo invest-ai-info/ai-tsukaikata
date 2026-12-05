@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-05T10:49:38.101848+00:00",
+      "importance": "major",
+      "label": "GIGAZINE",
+      "published": "2026-12-05T09:33:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "フランスに拠点を置くAI企業のMistralが車両衝突シミュレーション用の基盤モデル「Mistral Crash Dynamics(別名：Crashtral)」を発表しました。 続きを読む...",
+      "title": "Mistralが車両衝突シミュレーションAI「Crashtral」を発表",
+      "uid": "1cb7745f1bc3c7ff",
+      "url": "https://gigazine.net/news/20261205-crashtral-mistral-crash-dynamics/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-05T01:52:08.549782+00:00",
       "importance": "minor",
       "label": "ITmedia AI+",
@@ -2387,18 +2399,6 @@
       "uid": "ece87937f77ecd04",
       "url": "https://gigazine.net/news/20261201-openai-ai-control/",
       "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-01T02:24:24+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "SpaceXSI（旧SpaceXAI）は、AIコーディングツール「Cursor」を「Grok Build」に改称したと発表した。",
-      "title": "Cursorが「Grok Build」にリニューアル　「イチから書き直した」ことで高速化",
-      "uid": "8003102abe7f02be",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
-      "vendor": "ITmedia AI+"
     }
   ]
 }
