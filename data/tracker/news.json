@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-05T01:52:08.549782+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-04T19:25:32+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address…",
+      "title": "v2.1.337",
+      "uid": "291f1f27eeec11cd",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "vendor": "Anthropic"
+    },
+    {
       "first_seen": "2026-12-04T19:10:47.864420+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -25,6 +37,20 @@
       "uid": "f3a904e1a000e70c",
       "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
       "vendor": "Alibaba Qwen"
+    },
+    {
+      "first_seen": "2026-12-05T01:52:08.549782+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "summary_ja": "シエラがコード生成AIを活用し通常3か月の作業を2日で完了した\n社員が社内情報検索や会議準備をしやすくなるAI基盤を構築した",
+      "summary_source": "gemini",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "uid": "13176f45012c107e",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "vendor": "OpenAI"
     },
     {
       "first_seen": "2026-12-04T09:56:55.377151+00:00",

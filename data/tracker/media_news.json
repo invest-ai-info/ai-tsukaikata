@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-05T01:52:08.549782+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-04T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "ローソンはロボットを使用して調理したラーメンを販売する。",
+      "title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+      "uid": "49411ae03f4b8732",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-05T01:52:08.549782+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-04T22:40:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "メッセージを送るとき、ネットで買い物をするとき、ファイルを共有するとき。私たちは、暗号化によってデータが守られていることを当然のように考えている。暗号化は、情報をそのままでは読み取れない形に変え、ネット上の機密情報をサイバー犯罪から守る。ところが米政府は、AIモデルの性能向上によって、現在使われている暗号の一部にリスクが生じているとみている。",
+      "title": "AIによる暗号解読の懸念、私たちはどこまで心配すべきか",
+      "uid": "6a9624b63fee8955",
+      "url": "https://japan.cnet.com/article/35255873/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-05T01:52:08.549782+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-04T22:20:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "ビジネス向けSNS「LinkedIn」のフィードを眺めていて、ボットが書いたような投稿がやけに多いと感じたことはないだろうか。AI生成の文章を見分けるソフトを手がけるGPTZeroは、調査対象となったLinkedInの投稿の42％をAI生成と判定した。同様の検出サービスを手がけるPangramの調査でも、LinkedInの長文投稿の4割超が、すべてAIによって書かれたものと判定された。",
+      "title": "LinkedInにあふれるAI生成投稿、運営側はどう見ているのか",
+      "uid": "dad2d5f6eec0b96a",
+      "url": "https://japan.cnet.com/article/35255875/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-05T01:52:08.549782+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-04T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "AnthropicのAI「Claude」が「Apple Watch」での音声対話に対応した。無料プランを含む全てのプランで利用できる。",
+      "title": "ClaudeがApple Watchでの音声対話に対応　全プランで利用可",
+      "uid": "07d2fb7542cb62bb",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003747/",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2026-12-04T19:10:47.864420+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2351,54 +2399,6 @@
       "uid": "8003102abe7f02be",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/01/2000003588/",
       "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-01T02:22:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "SpaceXが手がけるコーディングAI「Cursor」が、「Grok Build」という名前にリブランドされました。同時に主要な機能が再実装されてメモリ使用量削減や処理速度向上を達成しています。 続きを読む...",
-      "title": "Cursorが「Grok Build」にリブランドされる",
-      "uid": "0d81980a85f37f90",
-      "url": "https://gigazine.net/news/20261201-grok-build/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-01T01:58:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "Amazon Web Services(AWS)がビジネス向けAIワークスペース「AWS Quick」の新機能として、文書作成アプリ「Quick Docs」、表計算アプリ「Quick Sheets」、プレゼンテーション作成アプリ「Quick Slides」を2026年11月30日に発表しました。いずれも人間とAIエージェントが共同で作業することを前提に設計されており、Microsoft 365や…",
-      "title": "AmazonがMicrosoftやGoogleに対抗すべくAIエージェントと共同編集できるオフィスアプリを「AWS Quick」に追加",
-      "uid": "fe44b6f325e0b3fe",
-      "url": "https://gigazine.net/news/20261201-amazon-aws-quick-office-suite/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-01T01:57:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米Anthropicは12月1日（日本時間）、未公開のAI「Claude」で得た格子暗号の研究成果をまとめた論文4本と、主要な結果の証明を公開したと発表した。4本のうち1本は、量子コンピューターによる攻撃に備えた暗号方式の土台となる数学問題に新しい解法を示した。現行規格への実用上の影響はないという。",
-      "title": "「RSA暗号が解読された」騒動、Anthropicも火消し--「現在のセキュリティに影響なし」",
-      "uid": "1f703316cd1b174c",
-      "url": "https://japan.cnet.com/article/35255636/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-01T02:20:08.231068+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-01T01:35:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "グーグルは、検索やマップなどの利用履歴を保存しながら、今後の利用データが生成AIの学習に使われることを拒否できる設定を導入する。数カ月をかけて世界で順次展開する。",
-      "title": "グーグル、検索履歴を残したままAI学習を拒否できる新設定を追加",
-      "uid": "a76a4a4ba29c5c96",
-      "url": "https://japan.cnet.com/article/35255633/",
-      "vendor": "CNET Japan"
     }
   ]
 }
