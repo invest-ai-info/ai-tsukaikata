@@ -645,19 +645,6 @@
    "summarized_at": "2026-10-19T22:36:58.496337+00:00"
   },
   {
-   "video_id": "RSlhgyAXsBI",
-   "title": "How I Built It: $30K/Month Micro-SaaS",
-   "url": "https://www.youtube.com/watch?v=RSlhgyAXsBI",
-   "published": "2026-10-21T17:00:03+00:00",
-   "channel_key": "starter-story",
-   "channel_name": "Starter Story",
-   "default_category": "earn",
-   "first_seen": "2026-10-21T17:36:57.895040+00:00",
-   "status": "failed",
-   "attempts": 3,
-   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.8-flash/generateContent: HTTPError 402 / gemini-3.7-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateCon"
-  },
-  {
    "video_id": "nRl-7Yhmbog",
    "title": "The 9 Stages of AI Agent Adoption, Explained",
    "url": "https://www.youtube.com/watch?v=nRl-7Yhmbog",
@@ -1760,19 +1747,6 @@
    "summarized_at": "2026-11-29T13:11:12.369146+00:00"
   },
   {
-   "video_id": "LRCei6g0XF4",
-   "title": "【2027年版】これからAI副業で稼ぎ続けたいなら、正直これ一択やで！",
-   "url": "https://www.youtube.com/watch?v=LRCei6g0XF4",
-   "published": "2026-11-21T11:00:07+00:00",
-   "channel_key": "yura",
-   "channel_name": "ゆら【在宅ワーク・AI副業でマイホームを目指す2児ママ】",
-   "default_category": "earn",
-   "description": "#AI副業 #在宅ワーク #在宅副業\n ▽概要欄はこちらです▽\n\n動画を見ていただきありがとうございます！✨\n一歩踏み出すきっかけになれば嬉しいです🥹\n\n動画でお伝えした\nゆら公式LINEはこちらです👇\nhttps://utage-system.com/line/open/DiKlWtTBWHQ1?mtid=N0x1dkOvpgT0\n\nどうしてもコメントでの特典配布が間に合わないので、\n公式LINEでの特典配布とさせていただいております😌\n\n何かご質問や相談がありましたらお気軽にご連絡ください！\n（返信は遅くなることがあります）\n\nまた、ご希望の方にはYouTubeでは話し切れないAI副業＆在宅ワークの特別企画をご案内します！\n「興味あり」をタップしてくださいね！\n\n※「興味なし」をタップされた方には基本的には配信を行いませんのでご安心ください。\n\n#AI #AI副業 #在宅ワーク #在宅副業 #主婦 #ママ #副業",
-   "first_seen": "2026-11-29T13:11:12.369146+00:00",
-   "status": "pending",
-   "attempts": 0
-  },
-  {
    "video_id": "PL0YuDLKea8",
    "title": "【スマホ×PIXTA】アルバムの趣味写真を売って月24万！？最初の40枚は売上0円だった42歳が直した\"たった1つの名前\"とは？初心者向けに完全解説【おすすめ 副業】【AI副業】【ChatGPT】",
    "url": "https://www.youtube.com/watch?v=PL0YuDLKea8",
@@ -1863,19 +1837,6 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-04T21:09:28.441431+00:00"
-  },
-  {
-   "video_id": "EukwNrHc5zM",
-   "title": "【AI絵本副業】絵本市場は368億円！簡単な絵本の作り方を紹介｜Kindle出版・YouTubeで世界へ届ける方法",
-   "url": "https://www.youtube.com/watch?v=EukwNrHc5zM",
-   "published": "2026-11-21T11:40:29+00:00",
-   "channel_key": "maria",
-   "channel_name": "AI副業チャンネル AIクリエーターMARIA",
-   "default_category": "earn",
-   "description": "📺 AI絵本の作り方と著作権が学べる無料セミナー \nhttps://youtu.be/mnRHuwfyw5U\n\n🎁 絵本づくり用の無料プロンプトは公式LINEでプレゼント \n公式LINEはこちらから→https://lin.ee/xiLPvR3\n\n\nこの動画では、AIの質問に番号で答えながら、物語やキャラクターを決め、表紙と本文を形にする方法を実演します。作った絵本をKindleや紙の本として出版したい方、YouTubeの読み聞かせ動画でも届けたい方に向けた動画です。\n\n\n私がAmazonで出版した絵本1冊の累計推定ロイヤリティは125,698円でした。動画では、紙の本と電子書籍のロイヤリティの内訳や、海外で購入された実績も、KDPの販売レポートをお見せしながら紹介します。金額は私の作品1冊の実績です。\n\n・この動画でわかること\n\n- 2024年の絵本の推定販売額は368億円。絵本が世代を超えて愛され、贈り物にも選ばれる理由\n- 1冊の絵本を読み聞かせ動画にして、YouTubeやSNSで紹介するアイデア\n- ChatGPTの質問に番号で答えて、絵本のテーマ・主人公・物語を決める流れ\n- AIで作った絵や文章を出版する前に確認したい著作権とAmazon KDPのルール\n\n・よくある質問\n\nQ. 絵本のアイデアがなくても始められますか？\nはい。無料プロンプトをChatGPTに貼り付けると、対象年齢・テーマ・主人公などを一問ずつ聞いてくれます。番号で選びながら、自分が作りたいお話を見つけていけます。\n\nQ. 自分で作った絵本をYouTubeにも活用できますか？ \nはい。絵本を読み聞かせ動画にしたり、お気に入りの場面をショート動画で紹介したりできます。動画で作品を知った方が本を探せるように、読み聞かせ動画の概要欄に購入リンクを載せる方法も紹介しています。\n\nQ. AI絵本の出版前に、何を確認すればいいですか？  \n絵や文章に他の作品の権利を侵害する内容が含まれていないか、Amazon KDPでAI生成コンテンツをどう申告するかを確認しましょう。無料セミナーでは、絵本づくりの実演とあわせて、出版前に確認したいポイントを解説しています。\n\n⭐️タイムスタンプ\n00:00 AI絵本1冊の出版実績｜累計推定ロイヤリティ125,698円\n01:09 絵本市場は368億円｜絵本が長く愛される理由\n03:24 贈り物に選ばれる紙の絵本と海外での販売実績\n04:33 絵本を読み聞かせ動画にしてYouTubeで届ける\n05:46 大人も楽しめる読み聞かせ｜「ねむり屋」の事例\n06:55 ChatGPTで絵本を作る実演｜質問に番号で答えるだけ\n08:07 AI絵本の著作権とAmazon KDPの申告ルール\n09:25 無料セミナーと公式LINEの無料プロンプトのご案内\n\n#AI絵本 #絵本の作り方 #ChatGPT #Kindle出版 #読み聞かせ動画",
-   "first_seen": "2026-11-29T13:11:12.369146+00:00",
-   "status": "pending",
-   "attempts": 0
   },
   {
    "video_id": "vTPA4vxznq0",
@@ -2083,19 +2044,6 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-04T21:09:28.441431+00:00"
-  },
-  {
-   "video_id": "-QMAa6UmMNk",
-   "title": "【新機能】Seedance 2.5が4Kに！AI映画の画質、ここまで来た",
-   "url": "https://www.youtube.com/watch?v=-QMAa6UmMNk",
-   "published": "2026-11-21T10:00:01+00:00",
-   "channel_key": "hiroki",
-   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
-   "default_category": "earn",
-   "description": "🔥 Black Friday Sale, get up to 65% off Higgsfield plans 👉 https://higgsfield.ai/s/higgsfield-seedance-2-5-4k-yt-hiroki-ai-EAiIiZ\n※この動画はHiggsfieldの提供です（プロモーションを含みます）。 Sponsored by Higgsfield.\n\n🎁 無料特典はLINEで受け取れます\n▶ https://line.me/R/ti/p/@506vfbsk\n友だち追加のあと、メニューの「無料特典をえらぶ」を押すだけ\n今回の特典（怪物映画の型と、5本分の指示文を全部）の受け取り方は動画内で案内しています。\n\nHiggsfield の Seedance 2.5 が 4K で作れるようになりました。海外で1,318万回見られた怪物映画の「構成の型」だけを借りて、オリジナルの75秒の怪物映画を、サイトの画面で最初から最後まで作りました。Seedance 2.5 4K で映画を作る方法（how to make a cinematic AI film with Seedance 2.5 4K）を、下書き→4Kの順で全部見せています。\n\n目次\n00:00 完成した怪物映画はどんな作品？\n00:47 海外で1,318万回の型って何？\n02:45 中身は全部、自分で作れる？\n03:17 Seedance 2.5 の4Kで何が変わった？\n03:51 怪物はどうやって形を決める？\n04:56 本物の素材はどう当てる？\n05:56 下書きで選んで、4Kは1回だけって？\n08:24 完成した作品はどうなった？\n10:29 特典はどう受け取る？\n10:45 どのプランを選べばいい？\n11:03 セールとコンテストのお知らせ\n\n【今回の実測】\n・下書き（15秒）：45クレジット\n・4K（15秒）：420クレジット。75秒の映画は、15秒を5本つないでいます\n・まず下書きで選び、4Kにするのは選んだ1本だけ\n・この映画の合計（下書き・直し・画像を含む）：2,705クレジット。最初から全部4Kなら約4,200クレジットでした\n\n【コミュニティコンテスト】\nHiggsfield のコミュニティコンテストが開催中です（応募は11月26日まで）。Seedance 2.5 の4Kで作った作品でも応募できます。\n\n【知っておいてほしいこと】\n・Seedance 2.5 の4Kは、アメリカでは使えません（撮影時点）。\n・パソコンのブラウザで使うのがおすすめです（公式のスマホアプリはありません）。\n・料金とセールの内容は撮影時点の表示です。申し込む前に公式の画面で確認してください。\n・映画の人物・怪物・舞台は全部オリジナルです。参考にしたのは構成の型だけで、元の動画や作品の映像は使っていません。再生数や収入を保証する内容ではありません。\n👇 Get up to 65% off Higgsfield plans（Higgsfieldのプランが最大65％オフ）\nhttps://higgsfield.ai/s/higgsfield-seedance-2-5-4k-yt-hiroki-ai-EAiIiZ",
-   "first_seen": "2026-11-29T13:11:12.369146+00:00",
-   "status": "pending",
-   "attempts": 0
   },
   {
    "video_id": "8BdFllVhhEw",
@@ -2520,11 +2468,21 @@
    "channel_key": "abemutsuki",
    "channel_name": "あべむつき【ラッキーマイン】",
    "default_category": "earn",
-   "description": "*🎁絶対受け取ってください❗️無料特典（賃貸借契約書テンプレート＋荒井さんのプロンプト4つ）はコチラ🎁*\nhttps://utage-system.com/line/open/PC8dzTB3dJcz?mtid=KOFqUwI2znFk\n👆タップして、荒井さんのLINEに友だち追加すると受け取れます❗️\n\n（プロンプト4つ＝地域調査／募集文／保証会社を調べる／登記簿謄本を入れた後に使うもの）\n※「自分でやるのは面倒くさい」という人は、同じLINEから荒井さんに相談できます\n\n*▼動画の中で話した動画*\nボロリッチのYouTubeチャンネル\nhttps://www.youtube.com/@bororich.official\n荒井さんの1回目の動画（AI×不動産投資）\nhttps://youtu.be/sdTv-47l3S0\n\n*📖10万部突破の本、『はじめに』〜序章の無料試し読み版はコチラ‼️*\nhttps://ibosalon.com/abe99\n（こちらは僕のLINEです。この動画の特典は、一番上の荒井さんのLINEで受け取れます）\n本のご注文はコチラ👉 https://amzn.to/421Bp4p\n\n*▼目次*\n0:00 オープニング\n3:00 ジモティーって何？\n4:13 賃貸募集もできるジモティー\n9:55 AIはどこで使う？\n11:09 空き家を持っている人は何から始める？\n14:05 ボロ物件の家賃はどう決める？\n15:04 入居者が決まったら？保証会社と審査の話\n19:36 ジモティーに払う費用は？\n20:27 賃貸契約書もAI任せ\n23:06 空き家放置で起こること\n25:42 これから買う人へ：AIで物件の価値を評価する\n35:13 🎁今回の無料特典（受け取りは一番上のLINEから）\n37:33 雑談タイム\n\n🎁特典の受け取りはコチラ（一番上と同じLINEです）\nhttps://utage-system.com/line/open/PC8dzTB3dJcz?mtid=KOFqUwI2znFk\n\n※この動画は情報提供を目的としたもので、収益や入居を保証するものではありません。物件の購入・賃貸借契約は、ご自身の判断と責任でお願いします。\n\n#お金を稼ぐ方法 #AI副業 #ラッキーマイン #ジモティー #空き家",
    "first_seen": "2026-12-05T08:22:17.329713+00:00",
-   "status": "pending",
+   "status": "done",
    "attempts": 1,
-   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 403 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 403 / gemini-3.7-flash/interact"
+   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 403 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 403 / gemini-3.7-flash/interact",
+   "category": "earn",
+   "summary": [
+    "ジモティーを活用して初期費用を抑えた賃貸募集を行い、空き家や築古戸建て物件に入居者を獲得する方法を紹介している。",
+    "AIを活用して物件エリアの住民属性や需要を調べ、効果的な募集文のキーワードや適正家賃相場を割り出す手順を説明している。",
+    "物件購入時の収支判断や契約書作成、滞納リスクに備えた保証会社の活用など、AIを補助として自力で進める流れを解説している。"
+   ],
+   "for_whom": "空き家の活用や築古不動産投資をAIで効率化して始めたい人",
+   "caution": "概要欄から特典配布や相談用のLINE登録へ誘導されています。また、不動産の購入や賃貸運営には修繕費や滞納、空室などの投資リスクが伴う点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-05T20:51:01.578427+00:00"
   },
   {
    "video_id": "0FOaALAj94k",
@@ -2548,71 +2506,94 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-05T08:22:17.329713+00:00"
+  },
+  {
+   "video_id": "ehorh6OBfCo",
+   "title": "2児ワンオペ限界ママでも月50万円を稼げた私が”ガチ”でおすすめする寝る前30分でできる在宅副業3選【AI副業】【在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=ehorh6OBfCo",
+   "published": "2026-12-05T11:00:18+00:00",
+   "channel_key": "yura",
+   "channel_name": "ゆら【在宅ワーク・AI副業でマイホームを目指す2児ママ】",
+   "default_category": "earn",
+   "first_seen": "2026-12-05T20:51:01.578427+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "ChatGPTを返信文作成に活かすオンライン秘書や、AIで効率化するショート動画編集など、短時間で取り組める副業を紹介している。",
+    "受注型の作業は時間に上限があるため、投稿が資産となりレバレッジが効くInstagramなどのSNS情報発信を推奨している。",
+    "AIにネタ出しや台本作成を任せ、自身の体験談を組み合わせることで寝る前の30分でも動画投稿を継続できると解説している。"
+   ],
+   "for_whom": "育児や仕事で忙しく、隙間時間やAIを活用した在宅副業の始め方を知りたい人",
+   "caution": "投稿者が主張する「月50万円」などの収益の裏付け明細は示されておらず、公式LINEへの誘導や有料講座の案内を伴う個別相談会が告知されている点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-05T20:51:01.578427+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-05T08:22:17.329713+00:00",
+   "last_ok": "2026-12-05T20:51:01.578427+00:00",
    "fail_streak": 0
   }
  }
