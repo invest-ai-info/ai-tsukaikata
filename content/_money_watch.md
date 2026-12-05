@@ -62,9 +62,9 @@
 | `note-membership-monthly-formula` | recipes | 2026-12-03 | 開けず＝経路遮断（出典4件のうち`help-note.com`3件が未到達〈前回と同じ〉。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字33個中32個一致、「37%」は記事の計算値で出典に無くて当然） |
 | `udemy-97-or-37-who-brings-the-student` | recipes | 2026-12-04 | 開けず＝経路遮断（`check_numbers.py`で出典3件のうち`support.udemy.com`2件が`URLError`。`curl`で再確認すると`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」＝許可リスト外のまま。前回〈2026-11-29〉と同じ状態。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・10.8%〉は記事の計算値で出典に無くて当然） |
 | `x-pay-before-you-earn` | recipes | 2026-12-04 | 開けず＝bot判定（`check_numbers.py`で出典5件のうち`help.x.com`4件が`HTTPError`。`curl`で確認すると`cf-mitigated: challenge`付き403＝前回〈2026-11-29〉と同じ状態。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
-| `youtube-payout-thresholds` | recipes | 2026-11-30 | 変化なし（出典4/4件取得・照合3個すべて一致。お支払い基準額の表〈税務情報なし・認証$10相当・お支払い方法1,000円・お支払い8,000円・キャンセル1,000円・米ドル口座100ドル〉と、収益分配率55%／45%／70%、参加条件〈登録者1,000人＋総再生時間4,000時間またはShorts視聴1,000万回〉を目で原文と照合し一致。⚠️ 参考＝ページに「2027-02-01からYPPの規約を更新」の予告があるが、しきい値等の具体的な変更内容は書かれていないため記事に反映する数字は無い。次回以降、2027-02-01が近づいたら要再照合） |
-| `coconala-ai-automation-634-listings` | tools | 2026-11-30 | 開けず＝bot判定（手数料ページ`help.coconala.com`が`cf-mitigated: challenge`付き403で未到達。コンプラ節の⏸項目〈2026-11-26確認〉と同じ結果。一覧ページ`coconala.com/categories/1002/775`とJILPT PDFは取得できた。手数料率20%×1.1=22%の再照合は今回もできず） |
-| `mercor-ai-evaluation-job-anatomy` | tools | 2026-11-30 | 開けず＝経路遮断（`work.mercor.com`・`talent.docs.mercor.com`とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。mercor.comがこの環境の許可リストに無い。国民生活センターの注意喚起ページとJILPT PDFは取得できた） |
+| `youtube-payout-thresholds` | recipes | 2026-12-05 | 変化なし（出典4/4件取得・照合3個すべて一致。お支払い基準額の表〈税務情報なし・確認$0/$10相当・お支払い方法¥1,000・お支払い¥8,000・キャンセル¥1,000〉、収益分配率〈ウォッチページ広告55%・Shorts45%・メンバーシップ等70%〉、参加条件〈登録者1,000人＋総再生時間4,000時間またはShorts視聴1,000万回〉をWebFetchで原文と再照合し一致。⚠️ 参考＝`youtube/answer/72851`に「2027年2月1日よりYPPの更新を導入・2027年1月31日までに最新の利用規約に同意」の予告が前回同様に残るが、しきい値等の具体的な変更内容は今回も書かれていない。2027-02-01が近づいたら要再照合） |
+| `coconala-ai-automation-634-listings` | tools | 2026-12-05 | 開けず＝bot判定（手数料ページ`help.coconala.com`が`cf-mitigated: challenge`付き403で未到達。前回〈2026-11-30〉と同じ状態。コンプラ節の⏸項目〈2026-11-26確認・bot判定で以後測り直さない〉とも整合。一覧ページとJILPT PDFは取得できた。手数料率20%×1.1=22%の再照合は今回もできず） |
+| `mercor-ai-evaluation-job-anatomy` | tools | 2026-12-05 | 開けず＝経路遮断（`work.mercor.com`・`talent.docs.mercor.com`とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。前回〈2026-11-30〉と同じ状態。mercor.comがこの環境の許可リストに無い。国民生活センターの注意喚起ページとJILPT PDFは取得できた） |
 
 ## 見張るお知らせページ
 
@@ -72,4 +72,4 @@
 
 | サービス | ページ | 最後に開いた日 | 結果 |
 |---|---|---|---|
-| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-04 | 変化なし（新着15件を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み〉より新しい告知は無し。新たに増えた1件〈Google Gemini×note「#AIで広がった2026」投稿コンテスト開催・4時間前〉を含む他14件は、コンテスト開催・審査結果発表・お題企画・PayPayキャンペーン・年間ランキング等で手数料・規約・収益化に無関係） |
+| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-05 | 変化なし（新着15件を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み〉より新しい告知は無し。新たに増えた1件〈ダ・ヴィンチWeb「BOOK OF THE YEAR」コンテスト開催・2日前〉を含む他14件は、コンテスト開催・審査結果発表・お題企画・PayPayキャンペーン・年間ランキング等で手数料・規約・収益化に無関係） |
