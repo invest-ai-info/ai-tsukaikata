@@ -2450,11 +2450,21 @@
    "channel_key": "shizuma",
    "channel_name": "ガチ検証｜シズマ",
    "default_category": "earn",
-   "description": "１２月は毎週金曜日21:00~22:00雑談配信となっております。\nアーカイブ全て残す予定です\n\nマシュマロ作りました\n※配信や動画内で使用させていただく場合がございます。\nhttps://marshmallow-qa.com/ez343gds1mz8715?t=iewzLF&utm_medium=url_text&utm_source=promotion",
    "first_seen": "2026-12-04T21:09:28.441431+00:00",
-   "status": "pending",
+   "status": "done",
    "attempts": 1,
-   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact"
+   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact",
+   "category": "earn",
+   "summary": [
+    "配信者が即興のトーク力を鍛える試みを行いながら、視聴者からのコメントや相談に答える雑談を進めている。",
+    "AIを用いたHP制作の営業メールで反応がないという相談に対し、初期は実績作りを優先してサポートの安心感を打ち出す手法を提案している。",
+    "自身の動画で使用するアニメーションをClaudeで生成していることや、YouTube動画の台本作成の裏側について語っている。"
+   ],
+   "for_whom": "AIツールを活用した副業やYouTube発信の考え方に興味がある人",
+   "caution": "動画内の営業手法や副業に関するアドバイスは配信者の個人的な見解や推測に基づくものであり、確実な成果を保証するものではありません。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-05T08:22:17.329713+00:00"
   },
   {
    "video_id": "ixZCBAL8KUU",
@@ -2478,71 +2488,131 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-04T21:09:28.441431+00:00"
+  },
+  {
+   "video_id": "_gVQ2I3YfjM",
+   "title": "【1日30分】記事を書かずに月5万｜おうちで働きたい主婦の\"穴場\"note副業【在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=_gVQ2I3YfjM",
+   "published": "2026-12-05T08:00:28+00:00",
+   "channel_key": "uto",
+   "channel_name": "うと-在宅スキルアップの講座",
+   "default_category": "earn",
+   "first_seen": "2026-12-05T08:22:17.329713+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "スキマ時間に高単価アフィリエイト案件を選び、月5万円の収益を目指す手順を解説している。",
+    "AIやXを活用してバズっている投稿をリサーチし、自分の言葉にリライトしてThreadsへ投稿する方法を紹介している。",
+    "無料noteで自身の体験談をまとめた記事を作成し、Threadsのリプライ欄から誘導して成約率を高める戦略を提案している。"
+   ],
+   "for_whom": "スキマ時間を活用して在宅で副業収入を得たい主婦や初心者",
+   "caution": "動画内では初月30万円などの実績が語られていますが十分な証拠は提示されておらず、概要欄から公式LINEへの登録誘導が行われています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-05T08:22:17.329713+00:00"
+  },
+  {
+   "video_id": "ygkfe_Il480",
+   "title": "【知らないとガチ損‼️】ジモティーの“1番おいしい使い方”はコレ‼️年商2億の元お笑い芸人がAI×ジモティーでお金を稼ぐ方法を全部暴露❗️超初心者向け徹底解説🔰【チャットGPT AI副業】",
+   "url": "https://www.youtube.com/watch?v=ygkfe_Il480",
+   "published": "2026-12-04T14:25:19+00:00",
+   "channel_key": "abemutsuki",
+   "channel_name": "あべむつき【ラッキーマイン】",
+   "default_category": "earn",
+   "description": "*🎁絶対受け取ってください❗️無料特典（賃貸借契約書テンプレート＋荒井さんのプロンプト4つ）はコチラ🎁*\nhttps://utage-system.com/line/open/PC8dzTB3dJcz?mtid=KOFqUwI2znFk\n👆タップして、荒井さんのLINEに友だち追加すると受け取れます❗️\n\n（プロンプト4つ＝地域調査／募集文／保証会社を調べる／登記簿謄本を入れた後に使うもの）\n※「自分でやるのは面倒くさい」という人は、同じLINEから荒井さんに相談できます\n\n*▼動画の中で話した動画*\nボロリッチのYouTubeチャンネル\nhttps://www.youtube.com/@bororich.official\n荒井さんの1回目の動画（AI×不動産投資）\nhttps://youtu.be/sdTv-47l3S0\n\n*📖10万部突破の本、『はじめに』〜序章の無料試し読み版はコチラ‼️*\nhttps://ibosalon.com/abe99\n（こちらは僕のLINEです。この動画の特典は、一番上の荒井さんのLINEで受け取れます）\n本のご注文はコチラ👉 https://amzn.to/421Bp4p\n\n*▼目次*\n0:00 オープニング\n3:00 ジモティーって何？\n4:13 賃貸募集もできるジモティー\n9:55 AIはどこで使う？\n11:09 空き家を持っている人は何から始める？\n14:05 ボロ物件の家賃はどう決める？\n15:04 入居者が決まったら？保証会社と審査の話\n19:36 ジモティーに払う費用は？\n20:27 賃貸契約書もAI任せ\n23:06 空き家放置で起こること\n25:42 これから買う人へ：AIで物件の価値を評価する\n35:13 🎁今回の無料特典（受け取りは一番上のLINEから）\n37:33 雑談タイム\n\n🎁特典の受け取りはコチラ（一番上と同じLINEです）\nhttps://utage-system.com/line/open/PC8dzTB3dJcz?mtid=KOFqUwI2znFk\n\n※この動画は情報提供を目的としたもので、収益や入居を保証するものではありません。物件の購入・賃貸借契約は、ご自身の判断と責任でお願いします。\n\n#お金を稼ぐ方法 #AI副業 #ラッキーマイン #ジモティー #空き家",
+   "first_seen": "2026-12-05T08:22:17.329713+00:00",
+   "status": "pending",
+   "attempts": 1,
+   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 403 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 403 / gemini-3.7-flash/interact"
+  },
+  {
+   "video_id": "0FOaALAj94k",
+   "title": "【180分見て感じた】Museで稼げるは本当に実現可能？Muse効率化の動画を見て分かったことなど【在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=0FOaALAj94k",
+   "published": "2026-12-04T23:27:51+00:00",
+   "channel_key": "mira",
+   "channel_name": "AI副業の真実 (データ分析) - みら",
+   "default_category": "earn",
+   "first_seen": "2026-12-05T08:22:17.329713+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "Museの効率化動画を分析し、日常的な用事には便利だが深い作り込みで稼ぐにはパソコン上の別AIとの使い分けが現実的だと説明している。",
+    "投稿者のAI活用法として、チャンネルの詳細分析や20の視点によるビジネスアイデア評価、コードを用いた1万回シミュレーションを紹介している。",
+    "AIによる作業スピード向上だけでなく稼げるアイデアの打率が重要であり、最終的な収益の差は使う本人の地力で決まると考察している。"
+   ],
+   "for_whom": "AIツールを活用して副業や収益化を検討している人",
+   "caution": "動画内で示されている月5万〜10万円といった金額は計算上のシミュレーション例であり、実際の収益を保証するものではない点に留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-05T08:22:17.329713+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-04T21:09:28.441431+00:00",
+   "last_ok": "2026-12-05T08:22:17.329713+00:00",
    "fail_streak": 0
   }
  }
