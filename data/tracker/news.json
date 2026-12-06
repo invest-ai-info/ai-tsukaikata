@@ -6243,20 +6243,6 @@
       "uid": "3e3da7cb9e6a4975",
       "url": "https://openai.com/index/1password",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-07T10:24:07.119095+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-07T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI, AIRPPU and WAN-IFRA launch an AI program to help Ukrainian news organizations strengthen innovation, resilience, and independent journalism.",
-      "summary_ja": "OpenAIなどがウクライナの報道機関向けAIプログラムを開始\nAIRPPU、WAN-IFRAと協力し、独立した報道を支援\n現地のイノベーションと回復力を高めるのが目的",
-      "summary_source": "gemini",
-      "title": "Supporting independent journalism in Ukraine",
-      "uid": "936056e27b6e5bc7",
-      "url": "https://openai.com/index/supporting-independent-journalism-in-ukraine",
-      "vendor": "OpenAI"
     }
   ]
 }

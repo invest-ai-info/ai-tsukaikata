@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-06T01:44:19.379159+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-06T01:10:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "HTC NIPPONは12月3日、話しかけると音声で答え、なでたり逆さにしたりすると画面の表情が変わる小型AI端末「VIVEE（バイビー）」を発売したと発表した。手のひらサイズで、国内価格は1万9900円（税込み）。",
+      "title": "HTC、小型AI端末「VIVEE」を日本などで発売　1万9900円",
+      "uid": "75829ccc061fd545",
+      "url": "https://japan.cnet.com/article/35255893/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-06T01:44:19.379159+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-06T00:50:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "YouTubeは12月4日、曲全体をAIで生成した楽曲を、音楽の定額サービスの収益分配から外し始めたと発表した。利用者が支払う料金のうち、音楽を制作するアーティストに届く分を増やす狙いだ。",
+      "title": "YouTube、AI生成曲をサブスクの収益分配から除外",
+      "uid": "6a7af4cad927454f",
+      "url": "https://japan.cnet.com/article/35255896/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-06T01:44:19.379159+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-06T00:44:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "OpenAIとAnthropicは12月5日、将来の量子コンピューターでも解読が難しいとされる「耐量子暗号」への自社システムの移行を、数年先の予定から2027年上期に前倒しすると発表した。重要なシステムはさらに早く移行を終えるとしている。",
+      "title": "OpenAIとAnthropic、耐量子暗号への移行を2027年上期に前倒し　未公開AIの試験で暗号に弱点",
+      "uid": "d0cc87dd7d3ee499",
+      "url": "https://japan.cnet.com/article/35255897/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-06T01:44:19.379159+00:00",
+      "importance": "major",
+      "label": "GIGAZINE",
+      "published": "2026-12-06T00:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました。 続きを読む...",
+      "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+      "uid": "f5a9d544e9a54c21",
+      "url": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-06T01:44:19.379159+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-05T22:42:25+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "title": "AnthropicとOpenAIが共同声明　AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "uid": "1b996a2a08a2aa49",
+      "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-06T01:44:19.379159+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-05T20:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強化しています。 続きを読む...",
+      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+      "uid": "316404befcf67547",
+      "url": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-05T10:49:38.101848+00:00",
       "importance": "major",
       "label": "GIGAZINE",
@@ -2327,78 +2399,6 @@
       "uid": "ac85f5c558a3fe8e",
       "url": "https://ai.watch.impress.co.jp/docs/news/2160790.html",
       "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-01T03:23:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIモデルの検閲解除ツール「Heretic」の開発者であるフィリップ・エマニュエル・ワイドマン氏が自宅で亡くなっているのが発見されました。 続きを読む...",
-      "title": "AIモデル検閲解除ツール「Heretic」の開発者が自宅で死亡しているのが発見される",
-      "uid": "dd6b4afc470ba5c6",
-      "url": "https://gigazine.net/news/20261201-heretic-developer-found-inside-locked-room/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "major",
-      "label": "GIGAZINE",
-      "published": "2026-12-01T03:19:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "Anthropicは2026年11月30日、将来の量子コンピューターによる攻撃にも耐えられると期待されている「格子暗号」に関する複数の理論的な研究成果を公開しました。著名な暗号学者らによって結成された独立検証組織「Cryptography Incident Review Group(CIRG)」も声明を発表し、現時点では実用化されている耐量子計算機暗号の安全性を脅かすものではないとの見解を示して…",
-      "title": "Anthropicが未公開のClaudeで次世代暗号技術の安全性に疑問を投げかける数学的な研究成果を発表",
-      "uid": "2b6e3bba2e80bcb9",
-      "url": "https://gigazine.net/news/20261201-anthropic-claude-lattice-problem/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-01T03:10:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "NVIDIAが2026年11月30日にイスラエルでの大規模なAIインフラ拡充計画を発表しました。NVIDIAはイスラエル国内外のパートナー企業4社と協力してAIインフラを拡充する計画で、4社は2030年までに合計20万基以上のNVIDIA製GPUを導入する予定です。 続きを読む...",
-      "title": "NVIDIAがイスラエルのAIインフラを大幅に拡充へ、2030年までに20万基以上の最先端GPUを導入",
-      "uid": "b15588eeabfd3656",
-      "url": "https://gigazine.net/news/20261201-nvidia-israel-ai-infrastructure/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-01T02:50:32+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "サードウェーブは、AI関連の事業拡大を目指し、インド・チェンナイにおける人材獲得を強化している。11月29日には2026年度の採用内定者に対し、内定通知書を手渡す授与式が現地で開催されたほか、2027年度の採用に向けた試験が実施された。",
-      "title": "サードウェーブがインド名門校から20名を採用、AI事業を加速",
-      "uid": "43a4356f89d2058e",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2160756.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-01T02:33:06+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "イソニウムは11月30日、AIマンガ広告制作サービス「爆速AIマンガ広告メーカー」の提供を開始した。",
-      "title": "URLだけでAIがマンガ広告を生成、「爆速AIマンガ広告メーカー」登場",
-      "uid": "b26dee78f41c0261",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2160730.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "major",
-      "label": "GIGAZINE",
-      "published": "2026-12-01T02:25:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "OpenAIのサム・アルトマンCEOとグレッグ・ブロックマン社長が連名で「People must remain in control of the future(人類は未来をコントロールし続けるべきだ)」と題した声明を発表しました。 続きを読む...",
-      "title": "OpenAIのサム・アルトマンCEOが「人類は高性能AIがどれだけ賢くなれるか決める必要がある」「AI開発に共通の制限基準を設ける必要がある」とする声明を発表",
-      "uid": "ece87937f77ecd04",
-      "url": "https://gigazine.net/news/20261201-openai-ai-control/",
-      "vendor": "GIGAZINE"
     }
   ]
 }
