@@ -669,32 +669,6 @@
    "summarized_at": "2026-10-25T16:47:04.439213+00:00"
   },
   {
-   "video_id": "6Qw0Go0A8vM",
-   "title": "【2027年最新】Claude Codeを使って月30万を狙える穴場のAI副業TOP3【AI副業を実演】",
-   "url": "https://www.youtube.com/watch?v=6Qw0Go0A8vM",
-   "published": "2026-10-22T09:00:30+00:00",
-   "channel_key": "muttyo",
-   "channel_name": "むっちょの副業月5万攻略",
-   "default_category": "earn",
-   "first_seen": "2026-10-22T12:20:29.310740+00:00",
-   "status": "failed",
-   "attempts": 3,
-   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.8-flash/generateContent: HTTPError 402 / gemini-3.7-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateCon"
-  },
-  {
-   "video_id": "OtC91XmqTX4",
-   "title": "【麻雀 AI 副業】売れないから向いてない、と決める前に見てほしい。副業ド素人があっという間に月23.6万を達成した、秘密の究極案件を全部見せちゃう【おすすめ 在宅ワーク ChatGPT】",
-   "url": "https://www.youtube.com/watch?v=OtC91XmqTX4",
-   "published": "2026-10-22T09:00:16+00:00",
-   "channel_key": "haruto",
-   "channel_name": "Haruto｜AI自動化副業ラボ",
-   "default_category": "earn",
-   "first_seen": "2026-10-22T12:20:29.310740+00:00",
-   "status": "failed",
-   "attempts": 3,
-   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.8-flash/generateContent: HTTPError 402 / gemini-3.7-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateCon"
-  },
-  {
    "video_id": "EblE2_2dKCg",
    "title": "SNS嫌いの会社員がスレッズ×noteで3ヶ月30万｜やったことを全部聞きました【note副業】",
    "url": "https://www.youtube.com/watch?v=EblE2_2dKCg",
@@ -2529,71 +2503,118 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-05T20:51:01.578427+00:00"
+  },
+  {
+   "video_id": "XZyCCIQ5Tj0",
+   "title": "【入金は来月って遅すぎ！】100種類やった主婦が選ぶ、すぐお金になる副業TOP5",
+   "url": "https://www.youtube.com/watch?v=XZyCCIQ5Tj0",
+   "published": "2026-12-06T11:00:20+00:00",
+   "channel_key": "yuimama",
+   "channel_name": "飽き性主婦ゆいママの人気副業チャレンジ日記",
+   "default_category": "earn",
+   "first_seen": "2026-12-06T20:53:27.085068+00:00",
+   "status": "skipped",
+   "attempts": 0
+  },
+  {
+   "video_id": "_QlLLz8TbzQ",
+   "title": "How I Built It: $20K/Month Mobile App",
+   "url": "https://www.youtube.com/watch?v=_QlLLz8TbzQ",
+   "published": "2026-12-06T18:00:30+00:00",
+   "channel_key": "starter-story",
+   "channel_name": "Starter Story",
+   "default_category": "earn",
+   "first_seen": "2026-12-06T20:53:27.085068+00:00",
+   "status": "skipped",
+   "attempts": 0
+  },
+  {
+   "video_id": "sAN2WMaiXAI",
+   "title": "【スマホ副業】AIで作る誕生花12枚の無在庫販売で月19万！？絵の才能ゼロでも始められる海外向けイラスト素材販売を初心者向けに完全解説【おすすめ 副業】【Etsy】【ChatGPT】",
+   "url": "https://www.youtube.com/watch?v=sAN2WMaiXAI",
+   "published": "2026-12-06T10:00:25+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "first_seen": "2026-12-06T20:53:27.085068+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "投稿者は、ChatGPTで描いた誕生花イラストをEtsyでデジタル素材として販売する副業を紹介している。",
+    "無料ツールでの高画質化や、英語の説明文・一覧表を準備して出品する具体的な手順を解説している。",
+    "誕生花から誕生石や星座へ展開し、半年で月約19万円の利益を得たとする実践者の事例を挙げている。"
+   ],
+   "for_whom": "ChatGPTの画像生成を活用し、海外向けデジタル素材販売で副収入を得たい人",
+   "caution": "月約19万円の収益は個人の主張であり再現性が保証されていない点や、特典配布を名目に公式LINEへの登録誘導が行われている点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-06T20:53:27.085068+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-06T08:05:54.510729+00:00",
+   "last_ok": "2026-12-06T20:53:27.085068+00:00",
    "fail_streak": 0
   }
  }
