@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-06T19:20:05.336206+00:00",
+      "importance": "minor",
+      "label": "Publickey",
+      "published": "2026-12-06T15:58:21+00:00",
+      "source_id": "media-publickey",
+      "summary": "Vercelは同社が開発するWebアプリケーションフレームワークの最新版となる「Next.js 16.5」をリリースしました。 Next.jsは、ReactをベースとしたオープンソースのWebアプリケーションフレームワークです。ルーティング...",
+      "title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "uid": "b6c936ef1906ef44",
+      "url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "vendor": "Publickey"
+    },
+    {
       "first_seen": "2026-12-06T10:28:59.919622+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2387,18 +2399,6 @@
       "uid": "881c7c9d394ef765",
       "url": "https://gigazine.net/news/20261201-anthropic-dario-amodei-principles/",
       "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-01T21:16:55.788709+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-01T04:17:49+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "日本電気（NEC）は12月1日、人が気づきにくい心身の変化を捉え、一人ひとりに寄り添った対話を実現するAI技術を開発したことを発表した。",
-      "title": "NEC、顔色や声から心身の状態を見立てる対話AIを開発　災害時の被災者支援に活用へ",
-      "uid": "1352fa11f748b96e",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2160818.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }
