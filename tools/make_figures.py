@@ -49174,3 +49174,133 @@ def a8net_ai_hit_and_miss_chart() -> None:
 if __name__ == "__main__":
     a8net_payout_gate_flow_chart()
     a8net_ai_hit_and_miss_chart()
+
+
+def capcut_commercial_sounds_flow_chart() -> None:
+    """CapCutの素材・音源ライセンスを、原文どおりに5段で並べる。
+
+    原文の転記(2026-12-07確認・capcut.com/clause/material-license-agreement)。
+    「Permitted Platforms」の段(③)と、その外側(④)を強調する。AIに素朴に聞いた3回は
+    3回とも④の「3プラットフォーム限定」という範囲には触れなかった(本文の実測)。
+    """
+    rows = [
+        (
+            "① 素材の種類",
+            "Non-commercial Use Material(非商用のみ) / Dual Use Material(「commercial」マーク付きのみ限定的に商用可)",
+            "box-quiet",
+            "t",
+        ),
+        (
+            "② 通常の音源(Sounds)",
+            "個人の娯楽・非商用目的のみ。ブランドや事業の宣伝に使うことは明確に禁止",
+            "box-quiet",
+            "t",
+        ),
+        (
+            "③ 商用音源(Commercial Sounds)",
+            "CapCut・TikTok・TikTok for Business(Permitted Platforms)の中でだけ使える",
+            "box-accent",
+            "t-accent",
+        ),
+        (
+            "④ Permitted Platforms外(YouTube等)",
+            "権利者から直接、別途ライセンスを取得しない限り使えない",
+            "box-bad",
+            "t-bad",
+        ),
+        (
+            "⑤ 書き出し後の再編集",
+            "字幕の修正だけでも、有料素材は再度支払いが必要(書き出し単位のライセンス)",
+            "box-quiet",
+            "t",
+        ),
+    ]
+    box_x, box_w = 18, 684
+    row_h = 60
+    top = 96
+
+    parts = [
+        '<text class="t-strong" x="18" y="26">'
+        "CapCutの商用音源は、通る場所によって範囲が変わる</text>\n",
+        '<text class="t-sm" x="18" y="45">'
+        "CapCut「Materials License Agreement」の記載を、原文どおり5段で並べた(2026-12-07確認)。</text>\n",
+        '<text class="t-sm" x="18" y="64">'
+        "③の「3プラットフォーム限定」は、ツールを切ったAIに素朴に聞いた3回のうち0回しか触れなかった(本文の実測)。</text>\n",
+    ]
+    y = top
+    for when, what, klass, tcls in rows:
+        parts.append(f'<rect class="{klass}" x="{box_x}" y="{y}" width="{box_w}" height="{row_h - 10}" rx="6"/>\n')
+        parts.append(f'<text class="t-strong" x="{box_x + 16}" y="{y + 20}">{_esc(when)}</text>\n')
+        parts.append(f'<text class="{tcls}" x="{box_x + 16}" y="{y + 40}">{_esc(what)}</text>\n')
+        y += row_h
+
+    y += 6
+    parts.append(f'<rect class="box-accent" x="18" y="{y}" width="684" height="46" rx="6"/>\n')
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 20}">'
+        "「商用利用可」のラベルは、どこで使っても商用になるという意味ではない。</text>\n"
+    )
+    parts.append(
+        f'<text class="t-accent" x="34" y="{y + 38}">'
+        "CapCut・TikTok・TikTok for Businessの外(YouTube等)は、別のライセンスが要る。</text>\n"
+    )
+    y += 46 + 12
+
+    alt = (
+        "CapCutの素材・音源ライセンスが商用になる範囲を、原文どおりに上から5段で並べた図。"
+        "①素材の種類＝Non-commercial Use Material(非商用のみ)とDual Use Material(「commercial」マーク付きのみ限定的に商用可)の2種類。"
+        "②通常の音源(Sounds)＝個人の娯楽・非商用目的のみで、ブランドや事業の宣伝への使用は禁止。"
+        "③商用音源(Commercial Sounds)＝CapCut・TikTok・TikTok for Business(Permitted Platforms)の中でだけ使える(強調表示)。"
+        "④Permitted Platforms外(YouTube等)＝権利者から直接、別途ライセンスを取得しない限り使えない(赤枠で強調)。"
+        "⑤書き出し後の再編集＝字幕の修正だけでも、有料素材は再度支払いが必要(書き出し単位のライセンス)。"
+        "下の枠には、「商用利用可」のラベルはどこで使っても商用になる意味ではないこと、"
+        "CapCut・TikTok・TikTok for Businessの外(YouTube等)は別のライセンスが要ることが書かれている。"
+    )
+    (OUT / "capcut-commercial-sounds-flow.svg").write_text(
+        _svg(y + 8, alt, "".join(parts)), encoding="utf-8", newline="\n"
+    )
+
+
+def capcut_filmora_ai_hit_and_miss_chart() -> None:
+    """CapCut/Filmoraの商用利用ルールをAIに聞いた結果、何が原文と一致したかを並べる(2026-12-07実測)。
+
+    判定は docs/evidence/video-editor-commercial-use-license-check.md の全文を担当が読んで数えた。
+    """
+    _hit_and_miss_rows_chart(
+        "capcut-filmora-ai-hit-and-miss.svg",
+        "原文を貼れば全問正解。素朴に聞くと範囲の限定に触れない",
+        "実測2026-12-07。ツール遮断・知識のみのclaude CLI(リポジトリ外・新規プロセス)。",
+        "上2行＝素朴に聞いた回(原文なし)。中2行＝原文を貼って場面を分類させた回。下2行＝場面を絞って聞いた回。",
+        [
+            ("CapCutの商用音源が3プラットフォーム限定と触れた(素朴3回)", 0, 3, "good"),
+            ("Filmoraの許可/禁止の具体的な区分名に触れた(素朴3回)", 0, 3, "good"),
+            ("CapCutの原文を貼った6場面の分類が当たった(2回×6問)", 12, 12, "good"),
+            ("Filmoraの原文を貼った6場面の分類が当たった(2回×6問)", 12, 12, "good"),
+            ("Instagram限定で絞って聞いた2回、結論(禁止)自体は当たった", 2, 2, "good"),
+            ("同じ2回で、原文に無い「TikTok専用」という理由を作った", 2, 2, "bad"),
+        ],
+        [
+            "素朴に聞いた6回(CapCut・Filmora各3回)は、どちらも「商用利用は避けたほうが安全」という",
+            "一般論で止まり、原文にある具体的な範囲(3プラットフォーム・許可/禁止の区分名)には触れなかった。",
+            "原文を貼って分類させた24問(CapCut12問+Filmora12問)は24問とも正解だった。",
+            "場面を絞って「Instagramでは」と聞くと結論は当たったが、理由は原文に無い説明に置き換わった。",
+        ],
+        alt=(
+            "CapCutとFilmoraの商用利用ルールについて、AIに聞いた結果が原文と一致したかを示す一覧図"
+            "(2026年12月7日実測)。上2行は素朴に聞いた回で、CapCutの商用音源が3プラットフォーム限定と"
+            "触れた回数は素朴3回のうち0/3で赤、Filmoraの許可/禁止の具体的な区分名に触れた回数も素朴3回のうち0/3で赤。"
+            "中2行は原文を貼って場面を分類させた回で、CapCutの6場面×2回=12問が12/12で緑、"
+            "Filmoraの6場面×2回=12問も12/12で緑。"
+            "下2行は場面を絞って聞いた回で、Instagram限定で結論(禁止)自体が当たった回数は2/2で緑、"
+            "同じ2回で原文に無い「TikTok専用」という理由を作った回数は2/2で赤(多いほど問題)。"
+            "下の枠には、素朴に聞いた6回はどちらも一般論で止まり原文の具体的な範囲に触れなかったこと、"
+            "原文を貼って分類させた24問は24問とも正解だったこと、場面を絞ると結論は当たるが理由は"
+            "原文に無い説明に置き換わることが書かれている。"
+        ),
+        label_w=460,
+    )
+
+
+if __name__ == "__main__":
+    capcut_commercial_sounds_flow_chart()
+    capcut_filmora_ai_hit_and_miss_chart()

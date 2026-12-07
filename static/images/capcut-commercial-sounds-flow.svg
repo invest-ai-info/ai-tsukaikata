@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="468" viewBox="0 0 720 468" role="img" aria-label="CapCutの素材・音源ライセンスが商用になる範囲を、原文どおりに上から5段で並べた図。①素材の種類＝Non-commercial Use Material(非商用のみ)とDual Use Material(「commercial」マーク付きのみ限定的に商用可)の2種類。②通常の音源(Sounds)＝個人の娯楽・非商用目的のみで、ブランドや事業の宣伝への使用は禁止。③商用音源(Commercial Sounds)＝CapCut・TikTok・TikTok for Business(Permitted Platforms)の中でだけ使える(強調表示)。④Permitted Platforms外(YouTube等)＝権利者から直接、別途ライセンスを取得しない限り使えない(赤枠で強調)。⑤書き出し後の再編集＝字幕の修正だけでも、有料素材は再度支払いが必要(書き出し単位のライセンス)。下の枠には、「商用利用可」のラベルはどこで使っても商用になる意味ではないこと、CapCut・TikTok・TikTok for Businessの外(YouTube等)は別のライセンスが要ることが書かれている。">
+<style>
+  .bg { fill: #fbfcfd; }
+  .box { fill: #ffffff; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-accent { fill: #eaf1fc; stroke: #1a56b8; stroke-width: 1.5; }
+  .box-quiet { fill: #f2f4f6; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-bad { fill: #fdf0ef; stroke: #d92b2b; stroke-width: 1.5; }
+  .box-good { fill: #eef7f0; stroke: #1a7f37; stroke-width: 1.5; }
+  .line { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  .t-bad { fill: #b02020; font-size: 12.5px; font-weight: 700; }
+  .t-good { fill: #16682e; font-size: 12.5px; }
+  .mono { fill: #1f2328; font-size: 12.5px; font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  .t { fill: #1f2328; font-size: 13px; }
+  .t-sm { fill: #616b76; font-size: 11.5px; }
+  .t-xs { fill: #8b949e; font-size: 10.5px; }
+  .t-strong { fill: #1f2328; font-size: 13.5px; font-weight: 700; }
+  .t-accent { fill: #1a56b8; font-size: 13px; font-weight: 700; }
+  .bar-in { fill: #7aa7e0; }
+  .bar-out { fill: #1a56b8; }
+  .bar-old { fill: #c8d1da; }
+  .bar-new { fill: #1a56b8; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191d21; }
+    .box { fill: #14171a; stroke: #363c43; }
+    .box-accent { fill: #1b2735; stroke: #7ab0ff; }
+    .box-quiet { fill: #1c2126; stroke: #363c43; }
+    .box-bad { fill: #2a1a1a; stroke: #f07a7a; }
+    .box-good { fill: #16261b; stroke: #57ab68; }
+    .line { stroke: #6e7781; }
+    .t-bad { fill: #f07a7a; }
+    .t-good { fill: #57ab68; }
+    .mono { fill: #e6e9ec; }
+    .t { fill: #e6e9ec; }
+    .t-sm { fill: #9aa4ae; }
+    .t-xs { fill: #6e7781; }
+    .t-strong { fill: #e6e9ec; }
+    .t-accent { fill: #7ab0ff; }
+    .bar-in { fill: #4a72a8; }
+    .bar-out { fill: #7ab0ff; }
+    .bar-old { fill: #3a4149; }
+    .bar-new { fill: #7ab0ff; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="720" height="468"/>
+<text class="t-strong" x="18" y="26">CapCutの商用音源は、通る場所によって範囲が変わる</text>
+<text class="t-sm" x="18" y="45">CapCut「Materials License Agreement」の記載を、原文どおり5段で並べた(2026-12-07確認)。</text>
+<text class="t-sm" x="18" y="64">③の「3プラットフォーム限定」は、ツールを切ったAIに素朴に聞いた3回のうち0回しか触れなかった(本文の実測)。</text>
+<rect class="box-quiet" x="18" y="96" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="116">① 素材の種類</text>
+<text class="t" x="34" y="136">Non-commercial Use Material(非商用のみ) / Dual Use Material(「commercial」マーク付きのみ限定的に商用可)</text>
+<rect class="box-quiet" x="18" y="156" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="176">② 通常の音源(Sounds)</text>
+<text class="t" x="34" y="196">個人の娯楽・非商用目的のみ。ブランドや事業の宣伝に使うことは明確に禁止</text>
+<rect class="box-accent" x="18" y="216" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="236">③ 商用音源(Commercial Sounds)</text>
+<text class="t-accent" x="34" y="256">CapCut・TikTok・TikTok for Business(Permitted Platforms)の中でだけ使える</text>
+<rect class="box-bad" x="18" y="276" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="296">④ Permitted Platforms外(YouTube等)</text>
+<text class="t-bad" x="34" y="316">権利者から直接、別途ライセンスを取得しない限り使えない</text>
+<rect class="box-quiet" x="18" y="336" width="684" height="50" rx="6"/>
+<text class="t-strong" x="34" y="356">⑤ 書き出し後の再編集</text>
+<text class="t" x="34" y="376">字幕の修正だけでも、有料素材は再度支払いが必要(書き出し単位のライセンス)</text>
+<rect class="box-accent" x="18" y="402" width="684" height="46" rx="6"/>
+<text class="t-accent" x="34" y="422">「商用利用可」のラベルは、どこで使っても商用になるという意味ではない。</text>
+<text class="t-accent" x="34" y="440">CapCut・TikTok・TikTok for Businessの外(YouTube等)は、別のライセンスが要る。</text>
+</svg>

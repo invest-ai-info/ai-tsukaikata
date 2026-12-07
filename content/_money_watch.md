@@ -66,6 +66,7 @@
 | `coconala-ai-automation-634-listings` | tools | 2026-12-05 | 開けず＝bot判定（手数料ページ`help.coconala.com`が`cf-mitigated: challenge`付き403で未到達。前回〈2026-11-30〉と同じ状態。コンプラ節の⏸項目〈2026-11-26確認・bot判定で以後測り直さない〉とも整合。一覧ページとJILPT PDFは取得できた。手数料率20%×1.1=22%の再照合は今回もできず） |
 | `mercor-ai-evaluation-job-anatomy` | tools | 2026-12-05 | 開けず＝経路遮断（`work.mercor.com`・`talent.docs.mercor.com`とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。前回〈2026-11-30〉と同じ状態。mercor.comがこの環境の許可リストに無い。国民生活センターの注意喚起ページとJILPT PDFは取得できた） |
 | `a8net-minimum-payout-is-5000-not-1000` | recipes | 2026-12-06 | 変化なし（出典6/6件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。WebFetchで支払方法・振込手数料・審査有無の3ページを再取得し、支払方式3種類〈新規会員登録時の初期設定は5,000円支払方式・他に1,000円支払方式・キャリーオーバー方式〉、振込日「翌々月15日（金融機関休日は翌営業日）」、振込手数料〈ゆうちょ銀行一律66円・他行3万円未満495円/3万円以上660円〉、入会審査は無く提携審査は別、を目で原文と全文照合し一致） |
+| `capcut-commercial-sounds-tiktok-only` | recipes | 未 | ― |
 
 ## 見張るお知らせページ
 

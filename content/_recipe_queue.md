@@ -2164,7 +2164,9 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
 - [x] AI利用可のライティング案件、単価は実際いくつあるか
   - →保管: 公開: `recipes/ai-writing-rate-below-the-rule-of-thumb`
 
-- [ ] AI動画編集ツールの「商用利用」範囲を、規約原文で確かめる
+- [x] AI動画編集ツールの「商用利用」範囲を、規約原文で確かめる
+  - →保管: ✅ **2026-12-07 公開**＝`capcut-commercial-sounds-tiktok-only`（CapCut・Filmoraの2本。
+    「商用利用可」の音源でもCapCut・TikTok・TikTok for Business限定という範囲を原文で確認）
   - ▶️ **着手できる**（2026-11-26 クラウドで到達を確認）＝`curl`で再測定したところ
     `www.capcut.com`=200・`www.wondershare.jp`=200・`filmora.wondershare.com`=200（許可リストが
     広がった。トップは通るがURL直下の`ja-jp/terms-of-service`等の個別パスは404＝ページが

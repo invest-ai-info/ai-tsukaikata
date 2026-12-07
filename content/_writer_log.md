@@ -46,6 +46,34 @@
 
 ## 記録
 
+### 2026-12-07 21:00（副業枠の回）
+- `git fetch origin`→HEADはorigin/mainと同じコミットだった（取り直し不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・見本2本（`note-fee-before-you-sell`・
+  `youtube-payout-thresholds`）を読んだ。【変化】項目は無く、「### 副業」節の未処理を上から見た
+- 未処理4件のうち3件が▶️着手できる（CapCut/Filmora動画編集ツール・Suno・SKIMA）、
+  1件がbot判定で⏸（ココナラ）。先頭の「AI動画編集ツールの『商用利用』範囲を、規約原文で
+  確かめる」を選んだ
+- 着手前に`www.capcut.com`・`filmora.wondershare.com`を`curl`で再測定し200を確認。
+  実際のToS URLはキュー記載のトップページではなく`capcut.com/clause/material-license-agreement`・
+  `filmora.wondershare.com/filmora-commercial-use-license.html`（200）だった。
+  `support.wondershare.com`・`famisafe.wondershare.com`は`CONNECT tunnel failed, response 403`
+  （経路遮断）で未到達のため出典から外した
+- 重複チェック: `grep -h '^## ' content/recipes/*.md | sort -u`で既存節見出しを確認。
+  「商用利用」の記事は0件（丸かぶりなし）
+- 指示文7個（素朴3回×2ツール・原文貼り分類2回×2ツール・場面を絞って聞く2回×2種・
+  結論数字封じ3回）を`claude --safe-mode --tools ""`CLI（リポジトリ外・新規プロセス）で
+  実際に試した。CapCut/Filmoraとも素朴3回は原文の具体的範囲(3プラットフォーム限定・
+  区分名)に1回も触れず、原文を貼った分類24問は24問とも正解
+- 図2枚を`tools/make_figures.py`に追加（`capcut_commercial_sounds_flow_chart`・
+  `capcut_filmora_ai_hit_and_miss_chart`）。座標は既存の`_hit_and_miss_rows_chart`ヘルパーと
+  ボックス並べの形式を再利用し、座標は計算で出した
+- `python -m src.build`で最初マーカー超過（16個・赤6個）で停止→3個を地の文に戻して13個・
+  赤5個に収め再ビルドで解消。`python -m pytest -q`は813 passed
+
+- 公開: 1本（capcut-commercial-sounds-tiktok-only）
+- 実測: `claude --safe-mode --tools "" -p "<指示文>"`（リポジトリ外・新規プロセス。
+  素朴6回・原文貼り分類24問・場面を絞って聞く2回・結論封じ3回の合計32回）
+
 ### 2026-12-05 21:00（副業枠の回）
 - `git fetch origin`→HEADはorigin/mainと同じコミット（3f1fef9f）だった（取り直し不要）
 - `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・見本2本（`note-fee-before-you-sell`・
