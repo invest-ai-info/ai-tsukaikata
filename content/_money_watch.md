@@ -49,11 +49,11 @@
 | slug | 種類 | 最後に照合した日 | 結果 |
 |---|---|---|---|
 | `creema-minne-fee-rate-ai-gets-wrong` | recipes | 2026-12-04 | 変化なし（公開直後。出典2/2件取得・`check_numbers.py`で照合できる数字4個中2個一致〈10.67%・10.659%〉。残る2個〈11%・10.56%〉はAIの誤答として記事が引用した値で出典に無くて当然） |
-| `ai-novel-narou-vs-kakuyomu-disclosure` | recipes | 2026-12-02 | 変化なし（出典2/2件取得・照合1個一致。なろう「AI直接使用・AI間接利用・AI補助的利用・AI不使用」4区分の定義文・「作者による加筆・修正が一切ない…投稿は禁止」の条文、カクヨムのタグ推奨文言・`dateModified: 2025-11-20`（更新なし）を生HTMLで取得し原文と全文照合し一致） |
+| `ai-novel-narou-vs-kakuyomu-disclosure` | recipes | 2026-12-07 | 変化なし（出典2/2件取得・照合1個一致。なろう「AI直接使用・AI間接利用・AI補助的利用・AI不使用」4区分の定義文・「作者による加筆・修正が一切ない…投稿は禁止」の条文、カクヨムのタグ推奨文言・`dateModified: 2025-11-20`（更新なし）をWebFetchで再取得し原文と全文照合し一致） |
 | `ai-stock-images-adobe-vs-pixta` | recipes | 2026-12-06 | 開けず＝経路遮断（`curl`で再測定してもpixta.jp・helpx.adobe.comとも`CONNECT tunnel failed, response 403`で未到達。前回〈2026-12-01〉と同じ状態。GitHubのエビデンスミラー1件のみ取得・照合できる数字13個は一致、未照合2個〈$119・$356〉は記事の計算値で出典に無くて当然） |
 | `ai-writing-rate-below-the-rule-of-thumb` | recipes | 2026-12-06 | 変化なし（出典6/6件取得・照合3個すべて一致。crowdworks.jp/pages/guides/employee/feeのシステム利用料率20%／10%／5%／タスク形式20%をWebFetchで再取得し原文と照合し一致） |
-| `gpts-creation-deadline-moved-to-october` | recipes | 2026-12-01 | 変化なし（公開直後。出典2/2件取得・照合できる数字0個〈AIの実測記事のため〉。「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」の3日付を目で原文と全文照合し一致） |
-| `gpts-retirement-check-the-source` | recipes | 2026-12-01 | 変化あり→キューへ（既に項目登録済み・再確認のみ）。help.openai.comの2ページで「Oct 26, 2026: New GPT creation ended」を再確認、記事が引く「Sep 25, 2026 (planned)」の文言は両ページから引き続き見つからない |
+| `gpts-creation-deadline-moved-to-october` | recipes | 2026-12-07 | 変化なし（出典3/3件取得・照合できる数字0個〈AIの実測記事のため〉。「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」の3日付と「New GPT creation and publishing are not available on personal ChatGPT accounts」の文言をWebFetchで再取得し原文と全文照合し一致） |
+| `gpts-retirement-check-the-source` | recipes | 2026-12-07 | 変化あり→キューへ（既に項目登録済み・再確認のみ）。help.openai.comの3ページで「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」と`sharing-and-publishing-gpts`に revenue・payout の記載なしを再確認、記事が引く「Sep 25, 2026 (planned)」の文言は引き続き見つからない |
 | `instagram-two-gates-500-and-10000` | recipes | 2026-12-02 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得。前回〈2026-11-27〉と同じ状態） |
 | `kindle-ai-disclosure-check` | recipes | 2026-12-02 | 変化なし（出典1/1件取得・照合1個一致。「AI生成コンテンツ…お知らせいただく必要があります。AIアシストコンテンツについては開示不要です」と「大幅な編集を行ったとしても…AI生成とみなされます」の2文をWebFetchで再取得し原文と全文照合し一致〈改定日の記載なし〉。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
 | `kindle-royalty-formula` | recipes | 2026-12-03 | 変化なし（出典2/2件取得・照合3個すべて一致。WebFetchで原文を再取得し、70%価格帯250円〜1,650円〈税込〉・消費税10%・配信コスト1円/MB・最低1円・10MB以上は差し引かれない例外・「KDPセレクトに登録していない場合または70%の希望小売価格の要件を満たしていない場合は35%のロイヤリティが適用される」の条文を目で原文と全文照合し一致） |
@@ -73,4 +73,4 @@
 
 | サービス | ページ | 最後に開いた日 | 結果 |
 |---|---|---|---|
-| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-06 | 変化なし（新着を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み・2週間前表示〉より新しい手数料・規約・収益化の告知は無し。他はコンテスト開催・審査結果発表・お題企画・PayPayキャンペーン・年間ランキング等で無関係） |
+| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-07 | 変化なし（新着を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み・2週間前表示〉より新しい手数料・規約・収益化の告知は無し。他はコンテスト開催・審査結果発表・お題企画等で無関係） |

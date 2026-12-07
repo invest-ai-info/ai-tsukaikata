@@ -1498,3 +1498,56 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   は経路遮断で前回と同じ状態（GitHubミラー経由の部分一致のみ）。`ai-writing-rate-below-the-rule-of-thumb`
   はcrowdworksの利用料率を原文と照合し一致。お知らせページ（note）も確認・変化なし。⏸1件
   （bot判定）は規則どおり維持
+
+### 2026-12-07 — 見張り: 3本照合・変化0件。見張るお知らせページも確認（変化なし）
+
+**手順0（⏸の測り直し）＝差分なし。**副業節で`⏸`が付いた項目は`help.coconala.com`（ココナラ出金）
+1件のみ。2026-11-26に「bot判定（`cf-mitigated`の403）」へ切り分け済みで、規則
+（「bot判定は以後その項目は測り直さない」）に従い今日も再測定しなかった。
+
+**手順1〜4（見張る記事3本の照合。「未」は無かったため「最後に照合した日」が最も古い順で選んだ。
+2026-12-01に2件〈`gpts-creation-deadline-moved-to-october`・`gpts-retirement-check-the-source`〉が
+並んでいたため両方を選び、残り1本は2026-12-02の3件のうち表の並び順で先頭の
+`ai-novel-narou-vs-kakuyomu-disclosure`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `gpts-creation-deadline-moved-to-october` | 変化なし（`check_numbers.py`＝出典3/3件取得・
+  照合できる数字0個〈AIの実測記事のため〉。WebFetchで`help.openai.com`の2ページを再取得し、
+  「New GPT creation ended on October 26, 2026」「Custom GPTs are scheduled to retire on
+  Dec 11, 2026」「Feb 28, 2027」（FedRAMP等の延期先）、「New GPT creation and publishing are
+  not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro.」を
+  目で原文と全文照合し一致。ページ表示は「Updated: 4 days ago」で絶対日付なし） |
+| `gpts-retirement-check-the-source` | 変化あり→キューへ（既に項目登録済み・再確認のみ）。
+  `help.openai.com`の2ページで「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」の3日付を再確認し、
+  `sharing-and-publishing-gpts`へ転送される先の本文に revenue・monetiz・earn・payout の
+  いずれも引き続き見つからない。記事が引く「Sep 25, 2026 (planned)」の文言はどちらのページにも
+  見つからない（前回〈2026-12-01〉と同じ状態。変化そのものは`gpts-creation-deadline-moved-to-october`
+  として既に公開済み） |
+| `ai-novel-narou-vs-kakuyomu-disclosure` | 変化なし（`check_numbers.py`＝出典2/2件取得・
+  照合できる数字1個一致。`syosetu.com/site/ai/`をWebFetchで再取得し、「AI直接使用・AI間接利用・
+  AI補助的利用・AI不使用」4区分の定義文・「AI利用状況を設定しない新規作品の投稿は行えない」・
+  「作者による加筆・修正が一切ない…投稿を禁止しています」の条文、`kakuyomu.jp`のタグ推奨文言
+  （「タグがあることによってランキング等で不利になることはありません」）・公開日2025-11-19・
+  訂正日2025-11-20（更新なし）を目で原文と全文照合し一致） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`をWebFetchで開き、新着の告知一覧を確認。
+登録済み・記事化済みの「AIに記事が参照された対価を、クリエイターのみなさんに還元します」
+（2週間前表示）より新しい手数料・規約・収益化の告知は無かった。他はコンテスト開催・審査結果発表・
+お題企画等で無関係。
+
+`_money_watch.md`の表3行＋見張るお知らせページの行を更新済み。公式の変化は見つからず、
+キューへの追加は無し（`gpts-retirement-check-the-source`の変化は既に登録・公開済みのため
+新規追加なし）。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は
+本日は見つからなかった。在庫の目標は無いため補充はしない。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`は
+経路遮断、`help.coconala.com`・`help.x.com`はbot判定のままで、いずれもオーナー操作が要る。
+⏸1件（bot判定）は規則どおり維持。
+
+- →保管: 2026-12-07 見張り3本照合・変化0件。`gpts-creation-deadline-moved-to-october`は
+  3日付と個人プラン不可の文言を原文と全文照合し一致。`gpts-retirement-check-the-source`は
+  既登録の変化を再確認（新規追加なし）。`ai-novel-narou-vs-kakuyomu-disclosure`はなろう4区分・
+  禁止条文とカクヨムのタグ推奨文言を原文と全文照合し一致。お知らせページ（note）も確認・変化なし。
+  ⏸1件（bot判定）は規則どおり維持
