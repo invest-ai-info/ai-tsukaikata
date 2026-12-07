@@ -6173,48 +6173,6 @@
       "uid": "d10fdb1e894a060e",
       "url": "https://openai.com/index/the-work-now-within-reach",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-08T18:43:51.366032+00:00",
-      "importance": "major",
-      "label": "OpenAI News",
-      "published": "2026-09-08T11:30:00+00:00",
-      "source_id": "openai-news",
-      "summary": "ChatGPT Images 2.5 helps turn your ideas, sketches, and reference photos into more personalized, polished images that better reflect your ideas.",
-      "summary_ja": "ChatGPT Images 2.5が登場\nアイデアやスケッチから、より個性的で洗練された画像を生成\n元のアイデアをより良く反映した画像が作れる",
-      "summary_source": "gemini",
-      "title": "Introducing ChatGPT Images 2.5",
-      "uid": "5f0843ef8135739c",
-      "url": "https://openai.com/index/introducing-chatgpt-images-2-5",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-08T18:43:51.366032+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-08T10:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "We’re sharing an AI-generated solution to the Navier–Stokes Millennium Prize Problem, including a writeup and a formal proof in Lean.",
-      "summary_ja": "AIがミレニアム懸賞問題の解答を公開\nナビエ・ストークス方程式の解法を提示\n解説書と証明システムLeanでの厳密な証明も公開",
-      "summary_source": "gemini",
-      "title": "On the Navier–Stokes Millennium Prize Problem",
-      "uid": "0db8b8342702ee04",
-      "url": "https://openai.com/index/navier-stokes-solution",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-08T18:43:51.366032+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-08T09:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Apply now for OpenAI’s $5 million grant program supporting independent research on how generative AI affects teen development, well-being, and safety.",
-      "summary_ja": "OpenAIが研究助成金の募集を開始\n生成AIが10代に与える影響の研究に総額500万ドル\n成長、幸福、安全への影響を独立した研究で支援",
-      "summary_source": "gemini",
-      "title": "Funding grants for new research into AI and teen development",
-      "uid": "18cd18ae1fabb4c9",
-      "url": "https://openai.com/index/teen-development-research-grants",
-      "vendor": "OpenAI"
     }
   ]
 }
