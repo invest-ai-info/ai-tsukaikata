@@ -669,18 +669,6 @@
    "summarized_at": "2026-10-25T16:47:04.439213+00:00"
   },
   {
-   "video_id": "EblE2_2dKCg",
-   "title": "SNS嫌いの会社員がスレッズ×noteで3ヶ月30万｜やったことを全部聞きました【note副業】",
-   "url": "https://www.youtube.com/watch?v=EblE2_2dKCg",
-   "published": "2026-10-24T08:00:18+00:00",
-   "channel_key": "uto",
-   "channel_name": "うと-在宅スキルアップの講座",
-   "default_category": "earn",
-   "first_seen": "2026-10-24T11:33:22.173837+00:00",
-   "status": "skipped",
-   "attempts": 0
-  },
-  {
    "video_id": "aCL2SgGIl90",
    "title": "【スキルゼロOK】Claude×Threadsで稼ぐまでの5ステップを初心者向けに完全解説",
    "url": "https://www.youtube.com/watch?v=aCL2SgGIl90",
@@ -2596,71 +2584,140 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-08T02:32:00.129083+00:00"
+  },
+  {
+   "video_id": "jJIDO0DoBWI",
+   "title": "年金はAmazonが払ってくれる！Amazonから毎月60万を支給してもらう具体的方法【副業 AI おすすめ 在宅ワーク ChatGPT】",
+   "url": "https://www.youtube.com/watch?v=jJIDO0DoBWI",
+   "published": "2026-12-08T09:00:07+00:00",
+   "channel_key": "haruto",
+   "channel_name": "Haruto｜AI自動化副業ラボ",
+   "default_category": "earn",
+   "first_seen": "2026-12-08T18:59:45.810488+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "海外で人気のクイズゲームの形式を参考に、日本向けの内容に再構成する戦略を解説している。",
+    "ClaudeとRecraftを連携させ、クイズ本の内容やキャラクター画像を生成する手順を紹介している。",
+    "完成したクイズ本をAmazon KDPでペーパーバック出版し、印税を得る手法を説明している。"
+   ],
+   "for_whom": "AIツールを活用してAmazonで本を出版・販売したい人",
+   "caution": "動画内では月数十万円の利益実績が紹介されていますが再現性は保証されておらず、概要欄や動画内で公式LINE登録への誘導が行われています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-08T18:59:45.810488+00:00"
+  },
+  {
+   "video_id": "19rvMZo6eJc",
+   "title": "【Muse×ココナラ】AIが作る営業資料代行で月9万円！？問い合わせ0件だった57歳家電販売員が出品ページに足した\"たった1枚\"とは？初心者向けに完全解説【おすすめ 副業】【AI副業】【スマホ副業】",
+   "url": "https://www.youtube.com/watch?v=19rvMZo6eJc",
+   "published": "2026-12-08T10:00:40+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "first_seen": "2026-12-08T18:59:45.810488+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "Meta社のAI「Muse」を活用し、ココナラで企業の営業資料作成代行を受注して副業収益を得る方法を紹介している。",
+    "顧客の要望を整理してMuseに構成や競合調査を依頼し、書き出したPowerPointの内容を人間が検証する手順を解説している。",
+    "出品ページに資料修正前後の比較画像を掲載し、編集可能な形式で納品することが高単価受注につながると説明している。"
+   ],
+   "for_whom": "AIツールを活用して営業資料作成代行の副業に挑戦したい初心者や中高年",
+   "caution": "紹介されている月約9万円などの収益実績は出演者の主張であり、成果を保証するものではありません。また、特典配布を名目に公式LINEへの登録を促しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-08T18:59:45.810488+00:00"
+  },
+  {
+   "video_id": "MIDoPy02FHs",
+   "title": "【やめとけ】『Muse』で副業を始める前に、この動画だけは見てください",
+   "url": "https://www.youtube.com/watch?v=MIDoPy02FHs",
+   "published": "2026-12-08T11:00:29+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "first_seen": "2026-12-08T18:59:45.810488+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "AIツール「Muse」等で簡単に稼げると謳う動画の多くは、初心者を釣って高額スクールやLINEへ誘導するテンプレであると指摘している。",
+    "Claude Codeを用いて実写風の釣り動画を短時間で自動生成できる様子を実演し、実績がなくても精巧な動画が作れる怖さを説明している。",
+    "簡単に稼げる副業は存在せず、甘い言葉や不安を煽る発信に安易に引っかからないよう考え方を変える必要があると述べている。"
+   ],
+   "for_whom": "AI副業や「簡単に稼げる」系の情報発信の実態を知り、高額スクール等の勧誘に騙されたくない人。",
+   "caution": "悪質なAI副業の煽りや高額スクールへの勧誘手口に注意を促す内容ですが、本動画の概要欄からも公式LINEへの登録誘導が行われている点には留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-08T18:59:45.810488+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-08T02:32:00.129083+00:00",
+   "last_ok": "2026-12-08T18:59:45.810488+00:00",
    "fail_streak": 0
   }
  }
