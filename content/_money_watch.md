@@ -54,8 +54,8 @@
 | `ai-writing-rate-below-the-rule-of-thumb` | recipes | 2026-12-06 | 変化なし（出典6/6件取得・照合3個すべて一致。crowdworks.jp/pages/guides/employee/feeのシステム利用料率20%／10%／5%／タスク形式20%をWebFetchで再取得し原文と照合し一致） |
 | `gpts-creation-deadline-moved-to-october` | recipes | 2026-12-07 | 変化なし（出典3/3件取得・照合できる数字0個〈AIの実測記事のため〉。「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」の3日付と「New GPT creation and publishing are not available on personal ChatGPT accounts」の文言をWebFetchで再取得し原文と全文照合し一致） |
 | `gpts-retirement-check-the-source` | recipes | 2026-12-07 | 変化あり→キューへ（既に項目登録済み・再確認のみ）。help.openai.comの3ページで「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」と`sharing-and-publishing-gpts`に revenue・payout の記載なしを再確認、記事が引く「Sep 25, 2026 (planned)」の文言は引き続き見つからない |
-| `instagram-two-gates-500-and-10000` | recipes | 2026-12-02 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得。前回〈2026-11-27〉と同じ状態） |
-| `kindle-ai-disclosure-check` | recipes | 2026-12-02 | 変化なし（出典1/1件取得・照合1個一致。「AI生成コンテンツ…お知らせいただく必要があります。AIアシストコンテンツについては開示不要です」と「大幅な編集を行ったとしても…AI生成とみなされます」の2文をWebFetchで再取得し原文と全文照合し一致〈改定日の記載なし〉。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
+| `instagram-two-gates-500-and-10000` | recipes | 2026-12-08 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得。前回〈2026-12-02〉と同じ状態） |
+| `kindle-ai-disclosure-check` | recipes | 2026-12-08 | 変化なし（出典1/1件取得・照合1個一致。「AI生成コンテンツ…お知らせいただく必要があります。AIアシストコンテンツについては開示不要です」と「AI ベースのツールを使用して実際のコンテンツ…作成した場合、後で大幅な編集を行ったとしても、そのコンテンツは『AI 生成』と見なされます」の2文をWebFetchで再取得し原文と全文照合し一致〈改定日の記載なし〉。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
 | `kindle-royalty-formula` | recipes | 2026-12-03 | 変化なし（出典2/2件取得・照合3個すべて一致。WebFetchで原文を再取得し、70%価格帯250円〜1,650円〈税込〉・消費税10%・配信コスト1円/MB・最低1円・10MB以上は差し引かれない例外・「KDPセレクトに登録していない場合または70%の希望小売価格の要件を満たしていない場合は35%のロイヤリティが適用される」の条文を目で原文と全文照合し一致） |
 | `note-ai-reference-compensation-unknown-to-ai` | recipes | 2026-12-04 | 変化なし（出典1/1件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。WebFetchで原文を再取得し、公開日2026-11-18・対象者「2026年4月〜7月のあいだに…AIの回答に参照された実績のあるクリエイター」・対象コンテンツ（無料記事のテキスト部分）・対象外（有料部分・メンバーシップ特典・画像音声動画）・申込不要（個別メール連絡）・分配の考え方（AI事業者からの対価からnote手数料を差し引いて参照実績等に応じ分配）・受取方法（銀行振込かAmazonギフトカード）・支払い時期（2026年12月中旬予定）・学習拒否設定との関係（拒否設定オンでも参照対象外にはならない）を目で原文と照合し一致。改定日の記載なし（前回と同じ）） |
 | `note-fee-before-you-sell` | recipes | 2026-12-03 | 開けず＝経路遮断（出典1/1件とも`help-note.com`。`curl`で再確認すると`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。前回〈2026-11-28〉と同じ状態） |
@@ -66,7 +66,7 @@
 | `coconala-ai-automation-634-listings` | tools | 2026-12-05 | 開けず＝bot判定（手数料ページ`help.coconala.com`が`cf-mitigated: challenge`付き403で未到達。前回〈2026-11-30〉と同じ状態。コンプラ節の⏸項目〈2026-11-26確認・bot判定で以後測り直さない〉とも整合。一覧ページとJILPT PDFは取得できた。手数料率20%×1.1=22%の再照合は今回もできず） |
 | `mercor-ai-evaluation-job-anatomy` | tools | 2026-12-05 | 開けず＝経路遮断（`work.mercor.com`・`talent.docs.mercor.com`とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」で未到達。前回〈2026-11-30〉と同じ状態。mercor.comがこの環境の許可リストに無い。国民生活センターの注意喚起ページとJILPT PDFは取得できた） |
 | `a8net-minimum-payout-is-5000-not-1000` | recipes | 2026-12-06 | 変化なし（出典6/6件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。WebFetchで支払方法・振込手数料・審査有無の3ページを再取得し、支払方式3種類〈新規会員登録時の初期設定は5,000円支払方式・他に1,000円支払方式・キャリーオーバー方式〉、振込日「翌々月15日（金融機関休日は翌営業日）」、振込手数料〈ゆうちょ銀行一律66円・他行3万円未満495円/3万円以上660円〉、入会審査は無く提携審査は別、を目で原文と全文照合し一致） |
-| `capcut-commercial-sounds-tiktok-only` | recipes | 未 | ― |
+| `capcut-commercial-sounds-tiktok-only` | recipes | 2026-12-08 | 変化なし（初回照合。`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。WebFetchで`capcut.com/clause/material-license-agreement`・`filmora.wondershare.com/filmora-commercial-use-license.html`を再取得し、「Commercial Users may show or share their video that includes a Commercial Sound within CapCut, TikTok and TikTok for Business」「Brand sponsorship: Videos produced in cooperation with brands for product placement, brand promotion, or direct sponsorship」「Used as material for analysis or research, such as training data for AI」「even a very minor edit」の各文を目で原文と全文照合し一致。CapCut側は「Last Updated: January 22, 2026」、Filmora側は改定日の記載なし） |
 
 ## 見張るお知らせページ
 
@@ -74,4 +74,4 @@
 
 | サービス | ページ | 最後に開いた日 | 結果 |
 |---|---|---|---|
-| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-07 | 変化なし（新着を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み・2週間前表示〉より新しい手数料・規約・収益化の告知は無し。他はコンテスト開催・審査結果発表・お題企画等で無関係） |
+| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-08 | 変化なし（新着を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み・2週間前表示〉より新しい手数料・規約・収益化の告知は無し。他はコンテスト開催・審査結果発表・お題企画・PayPayキャンペーン等で無関係） |
