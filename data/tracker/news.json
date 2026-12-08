@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-08T02:09:48.258138+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-07T21:23:46+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with …",
+      "title": "v2.1.339",
+      "uid": "a73d88915215fe07",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-08T02:09:48.258138+00:00",
+      "importance": "major",
+      "label": "Anthropic SDK (Python)",
+      "published": "2026-12-07T18:36:26+00:00",
+      "source_id": "anthropic-sdk",
+      "summary": "Features api: add plugin_id to organization skills analytics api: add policy attestations and eligibility lists to beta user profiles The beta user profiles resource no longer sends a beta value by d…",
+      "title": "v2.18.0",
+      "uid": "23b9559880410fee",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-08T02:09:48.258138+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-07T18:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Abstract intersecting boxes",
+      "summary_ja": "グーグルとカグルが新しいAI評価の集中講座を開催\n参加者の募集を開始",
+      "summary_source": "gemini",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "uid": "dcecff35d8cf6af9",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "vendor": "Google"
+    },
+    {
       "first_seen": "2026-12-05T19:19:45.392763+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -50,6 +88,18 @@
       "title": "qwen/qwen4-35b-a3b",
       "uid": "f3a904e1a000e70c",
       "url": "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "vendor": "Alibaba Qwen"
+    },
+    {
+      "first_seen": "2026-12-08T02:09:48.258138+00:00",
+      "importance": "minor",
+      "label": "Qwen 新モデル",
+      "published": "2026-12-04T02:21:08+00:00",
+      "source_id": "openrouter-qwen",
+      "summary": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, a…",
+      "title": "qwen/qwen4-35b-a3b:tee",
+      "uid": "5dc98d4e4ae3b49e",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
       "vendor": "Alibaba Qwen"
     },
     {
@@ -6106,72 +6156,6 @@
       "title": "GPT-6 Astra: The next generation in intelligence for work",
       "uid": "328a4bc206969fae",
       "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-09T00:18:03.279528+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-08T23:55:14+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Fixed a 2.1.265 regression affecting LLM-gateway and proxy setups: the undocumented CLAUDE_CODE_USE_GATEWAY environment variable, previously ignored unless ANTHROPIC_BASE_URL and ANTHR…",
-      "title": "v2.1.266",
-      "uid": "95d3e0d2155f7ef8",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.266",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-08T21:53:36.719703+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-08T20:37:31+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added user.email and user.groups to the telemetry Claude Desktop and Cowork send through a Claude apps gateway, matching terminal sessions Added support for pointing --plugin-dir at a …",
-      "title": "v2.1.265",
-      "uid": "aceda12e39358788",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.265",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-08T21:53:36.719703+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-08T17:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "See how an MIT researcher uses GPT-5.6 Sol with Codex to autonomously run quantum computing experiments, analyze results, and calibrate qubits.",
-      "summary_ja": "MITの研究者がAIを使い量子実験を自動化\nGPT-5.6 SolとCodexで実行・分析・調整\n量子ビットの調整まで自動で可能に",
-      "summary_source": "gemini",
-      "title": "How GPT-5.6 Sol helps run quantum computing experiments",
-      "uid": "b320466795ac2ed8",
-      "url": "https://openai.com/index/codex-quantum-computing-experiments",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-08T14:36:06.739205+00:00",
-      "importance": "minor",
-      "label": "DeepMind Blog",
-      "published": "2026-09-08T14:00:15+00:00",
-      "source_id": "deepmind-blog",
-      "summary": "AlphaGenome Atlas maps the molecular effects of 9 billion single-letter DNA variants across the human genome.",
-      "summary_ja": "DNAの変化による体への影響を予測する地図が公開\n90億個のDNAのわずかな違いが体へ与える影響をまとめた\n「アルファゲノムアトラス」として人間全体のDNAを対象",
-      "summary_source": "gemini",
-      "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
-      "uid": "21f09c755466587c",
-      "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome/",
-      "vendor": "Google DeepMind"
-    },
-    {
-      "first_seen": "2026-09-08T14:36:06.739205+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-08T13:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Explore how more capable, affordable AI can expand the work people and businesses can accomplish—and make growth more economical.",
-      "summary_ja": "AIにより企業や個人の仕事の幅が広がると示された\n能力が高く手頃なAIによって可能になる\nより効率的な経済成長につながると説明",
-      "summary_source": "gemini",
-      "title": "The Work Now Within Reach",
-      "uid": "d10fdb1e894a060e",
-      "url": "https://openai.com/index/the-work-now-within-reach",
       "vendor": "OpenAI"
     }
   ]
