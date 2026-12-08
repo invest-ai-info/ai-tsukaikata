@@ -6129,34 +6129,6 @@
       "uid": "d93675cf6b469cf6",
       "url": "/scsk-sc-partnership/",
       "vendor": "Sakana AI"
-    },
-    {
-      "first_seen": "2026-09-10T01:07:11.826079+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-09T13:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Chris Lehane argues that stronger AI capabilities require stronger safety evidence, shared standards, and durable policy action while the policy window remains open.",
-      "summary_ja": "AI政策の本格的な議論の必要性が主張された\nChris Lehane氏が、AIの高性能化にはより厳格な安全証明と\n共通ルール、長期的な政策が必要だと指摘。好機に実施を提言。",
-      "summary_source": "gemini",
-      "title": "The AI policy window is open. We need to act.",
-      "uid": "1a53377338a9550e",
-      "url": "https://openai.com/index/ai-policy-window",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-09T22:35:14.494679+00:00",
-      "importance": "major",
-      "label": "OpenAI News",
-      "published": "2026-09-09T11:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Meet GPT-6 Astra, OpenAI’s most capable model for business, with advanced reasoning, computer use, and stronger writing and design judgment.",
-      "summary_ja": "OpenAIがビジネス向けAI「GPT-6 Astra」を発表\n企業向けで最も高性能なモデルとして登場\n高度な推論、PC操作、文章・デザイン判断を強化",
-      "summary_source": "gemini",
-      "title": "GPT-6 Astra: The next generation in intelligence for work",
-      "uid": "328a4bc206969fae",
-      "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
-      "vendor": "OpenAI"
     }
   ]
 }
