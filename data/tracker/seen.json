@@ -89,41 +89,7 @@
     "openrouter-xai": "2026-09-21T16:19:01+00:00",
     "sakana-blog": "2026-12-02T15:00:00+00:00"
   },
-  "pending_minor": [
-    {
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-12-07T21:23:46+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with …",
-      "title": "v2.1.339",
-      "uid": "a73d88915215fe07",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "vendor": "Anthropic"
-    },
-    {
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-12-07T18:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Abstract intersecting boxes",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "uid": "dcecff35d8cf6af9",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "vendor": "Google"
-    },
-    {
-      "importance": "minor",
-      "label": "Qwen 新モデル",
-      "published": "2026-12-04T02:21:08+00:00",
-      "source_id": "openrouter-qwen",
-      "summary": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, a…",
-      "title": "qwen/qwen4-35b-a3b:tee",
-      "uid": "5dc98d4e4ae3b49e",
-      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:tee",
-      "vendor": "Alibaba Qwen"
-    }
-  ],
+  "pending_minor": [],
   "uids": {
     "000097b83b5ee3bf": "2026-11-13T09:36:48.865953+00:00",
     "002f4005dd8860f3": "2026-09-29T08:36:30.590774+00:00",
