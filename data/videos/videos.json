@@ -2550,71 +2550,117 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-06T20:53:27.085068+00:00"
+  },
+  {
+   "video_id": "bhHmTedLhZk",
+   "title": "ボイスクローンを作って1ヶ月経った結果｜作り方と注意事項",
+   "url": "https://www.youtube.com/watch?v=bhHmTedLhZk",
+   "published": "2026-12-07T11:00:34+00:00",
+   "channel_key": "shizuma",
+   "channel_name": "ガチ検証｜シズマ",
+   "default_category": "earn",
+   "first_seen": "2026-12-08T02:32:00.129083+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "ElevenLabsで作成したボイスクローンを公開し、34日間で8.39ドル（約1,340円）の収益が得られた実績を紹介している。",
+    "高精度なプロフェッショナルボイスクローンの作成には、最大2時間のクリーンな音声データの学習が必要だと説明している。",
+    "ボイスクローン作成には有料のCreatorプラン以上が必要だが、公開後は無料プランに変更しても報酬受取が可能と説明している。"
+   ],
+   "for_whom": "ElevenLabsのボイスクローン機能による収益化や、自分の声のAI化に興味がある人",
+   "caution": "投稿者は完全放置で稼げたと紹介していますが、収益額は利用者に左右され保証されるものではありません。また高精度なボイスクローン作成には有料プラン（Creator以上）への加入が必要となる点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-08T02:32:00.129083+00:00"
+  },
+  {
+   "video_id": "_EoL9DN3Bx8",
+   "title": "How to go viral (without getting lucky)",
+   "url": "https://www.youtube.com/watch?v=_EoL9DN3Bx8",
+   "published": "2026-12-07T17:00:03+00:00",
+   "channel_key": "greg-isenberg",
+   "channel_name": "Greg Isenberg",
+   "default_category": "earn",
+   "first_seen": "2026-12-08T02:32:00.129083+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "Composioのグロース責任者が、SNSで伸びる投稿形式を需給バランスやフォロワー数対比の再生数から分析する手法を解説している。",
+    "ClaudeとComposioを連携させ、競合の伸びている動画を自動収集・分析して企画を作るAIワークフローを紹介している。",
+    "Claudeを活用して動画のトリミングやテロップ挿入などの編集を自動化し、多数のクリエイターへ台本を展開して拡散する体制を説明している。"
+   ],
+   "for_whom": "SNSやショート動画を活用して自社サービスを効率的に拡散したいマーケターや事業開発者",
+   "caution": "6か月で3億5000万回再生や100万ユーザー獲得といった実績は出演者側の主張であり、同様の成果を得るにはクリエイター管理やツールの設定・調整の手間が伴います。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-08T02:32:00.129083+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-07T08:53:22.411445+00:00",
+   "last_ok": "2026-12-08T02:32:00.129083+00:00",
    "fail_streak": 0
   }
  }
