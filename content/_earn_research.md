@@ -1508,3 +1508,49 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   照合し一致。`instagram-two-gates-500-and-10000`は経路遮断で前回と同じ状態（GitHubミラー経由の
   部分一致のみ）。`kindle-ai-disclosure-check`はKDPのAI生成/AIアシストの開示条文を原文と全文
   照合し一致。お知らせページ（note）も確認・変化なし。⏸1件（bot判定）は規則どおり維持
+
+### 2026-12-09 — 見張り: 3本照合・変化0件。見張るお知らせページも確認（変化なし）
+
+**手順0（⏸の測り直し）＝差分なし。**副業節で`⏸`が付いた項目は`help.coconala.com`（ココナラ出金）
+1件のみ（`grep`で副業節全体を確認し再確定）。2026-11-26にbot判定へ切り分け済みで、規則に従い
+今日も再測定しなかった。
+
+**手順1〜4（見張る記事3本の照合。「未」は無く、「最後に照合した日」が最も古い〈いずれも
+2026-12-03で並んでいた〉`kindle-royalty-formula`・`note-fee-before-you-sell`・
+`note-membership-monthly-formula`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `kindle-royalty-formula` | 変化なし（`check_numbers.py`＝出典2/2件取得・照合3個すべて一致。
+  WebFetchで「電子書籍の希望小売価格」「日本のマーケットプレイス向けの価格設定」の2ページを
+  再取得し、70%価格帯250円〜1,650円〈税込〉・消費税10%・配信コスト1円/MB・最低1円・10MB以上は
+  差し引かれない例外・式「35%×（希望小売価格−付加価値税等）」「70%×（希望小売価格−付加価値税等
+  −配信コスト）」を目で原文と全文照合し一致。「電子書籍の希望小売価格」ページに「最終更新日:
+  2026年4月21日」の表示があり、記事の確認日〈2026-08-26〉より前＝記事公開後に改定されていない） |
+| `note-fee-before-you-sell` | 開けず＝経路遮断（出典1/1件とも`help-note.com`。`curl`で再確認すると
+  `CONNECT tunnel failed, response 403`、`WebFetch`でも`ENOTFOUND`（許可リスト外の案内）＝
+  両方の経路で未到達。前回〈2026-12-03〉と同じ状態） |
+| `note-membership-monthly-formula` | 開けず＝経路遮断（`check_numbers.py`で出典4件のうち
+  `help-note.com`3件が`URLError`。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字33個中32個一致、
+  「37%」は記事の計算値で出典に無くて当然。前回〈2026-12-03〉と同じ状態） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`をWebFetchで開き、新着の告知一覧と公開
+からの経過時間を確認。登録済み・記事化済みの「AIに記事が参照された対価を、クリエイターの
+みなさんに還元します」（3週間前表示）より新しい手数料・規約・収益化の告知は無かった。他は
+年間ランキング2026発表・ログイン通知機能の提供開始・お題企画「#Netflix感想文」・Google Gemini
+投稿コンテスト「#AIで広がった2026」・「BOOK OF THE YEAR」参加企画等で、いずれも無関係。
+
+`_money_watch.md`の表3行＋見張るお知らせページの行を更新済み。公式の変化は見つからず、
+キューへの追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は
+本日は見つからなかった。在庫の目標は無いため補充はしない。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`は
+経路遮断、`help.coconala.com`・`help.x.com`はbot判定のままで、いずれもオーナー操作が要る。
+⏸1件（bot判定）は規則どおり維持。
+
+- →保管: 2026-12-09 見張り3本照合・変化0件。`kindle-royalty-formula`はKDPの70%価格帯・消費税・
+  配信コスト・ロイヤリティ式を原文と全文照合し一致（出典ページの最終更新日は記事の確認日より前）。
+  `note-fee-before-you-sell`・`note-membership-monthly-formula`は経路遮断で前回と同じ状態
+  （`note-membership-monthly-formula`はJILPT PDF経由の部分一致のみ）。お知らせページ（note）も
+  確認・変化なし。⏸1件（bot判定）は規則どおり維持

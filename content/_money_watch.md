@@ -56,10 +56,10 @@
 | `gpts-retirement-check-the-source` | recipes | 2026-12-07 | 変化あり→キューへ（既に項目登録済み・再確認のみ）。help.openai.comの3ページで「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」と`sharing-and-publishing-gpts`に revenue・payout の記載なしを再確認、記事が引く「Sep 25, 2026 (planned)」の文言は引き続き見つからない |
 | `instagram-two-gates-500-and-10000` | recipes | 2026-12-08 | 開けず＝経路遮断（help.instagram.comが許可リスト外。出典4件とも`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。githubのミラー1件のみ取得。前回〈2026-12-02〉と同じ状態） |
 | `kindle-ai-disclosure-check` | recipes | 2026-12-08 | 変化なし（出典1/1件取得・照合1個一致。「AI生成コンテンツ…お知らせいただく必要があります。AIアシストコンテンツについては開示不要です」と「AI ベースのツールを使用して実際のコンテンツ…作成した場合、後で大幅な編集を行ったとしても、そのコンテンツは『AI 生成』と見なされます」の2文をWebFetchで再取得し原文と全文照合し一致〈改定日の記載なし〉。「70%」の未照合は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
-| `kindle-royalty-formula` | recipes | 2026-12-03 | 変化なし（出典2/2件取得・照合3個すべて一致。WebFetchで原文を再取得し、70%価格帯250円〜1,650円〈税込〉・消費税10%・配信コスト1円/MB・最低1円・10MB以上は差し引かれない例外・「KDPセレクトに登録していない場合または70%の希望小売価格の要件を満たしていない場合は35%のロイヤリティが適用される」の条文を目で原文と全文照合し一致） |
+| `kindle-royalty-formula` | recipes | 2026-12-09 | 変化なし（`check_numbers.py`で出典2/2件取得・照合3個すべて一致。WebFetchで両ページを再取得し、70%価格帯250円〜1,650円〈税込〉・消費税10%・配信コスト1円/MB・最低1円・10MB以上は差し引かれない例外、35%＝35%×（希望小売価格−付加価値税等）／70%＝70%×（希望小売価格−付加価値税等−配信コスト）の式を目で原文と照合し一致。「電子書籍の希望小売価格」ページに「最終更新日: 2026年4月21日」の表示があり、記事の確認日〈2026-08-26〉より前＝未更新） |
 | `note-ai-reference-compensation-unknown-to-ai` | recipes | 2026-12-04 | 変化なし（出典1/1件取得・`check_numbers.py`は照合できる数字0個〈AIの実測記事のため〉。WebFetchで原文を再取得し、公開日2026-11-18・対象者「2026年4月〜7月のあいだに…AIの回答に参照された実績のあるクリエイター」・対象コンテンツ（無料記事のテキスト部分）・対象外（有料部分・メンバーシップ特典・画像音声動画）・申込不要（個別メール連絡）・分配の考え方（AI事業者からの対価からnote手数料を差し引いて参照実績等に応じ分配）・受取方法（銀行振込かAmazonギフトカード）・支払い時期（2026年12月中旬予定）・学習拒否設定との関係（拒否設定オンでも参照対象外にはならない）を目で原文と照合し一致。改定日の記載なし（前回と同じ）） |
-| `note-fee-before-you-sell` | recipes | 2026-12-03 | 開けず＝経路遮断（出典1/1件とも`help-note.com`。`curl`で再確認すると`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」。前回〈2026-11-28〉と同じ状態） |
-| `note-membership-monthly-formula` | recipes | 2026-12-03 | 開けず＝経路遮断（出典4件のうち`help-note.com`3件が未到達〈前回と同じ〉。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字33個中32個一致、「37%」は記事の計算値で出典に無くて当然） |
+| `note-fee-before-you-sell` | recipes | 2026-12-09 | 開けず＝経路遮断（出典1/1件とも`help-note.com`。`curl`と`WebFetch`の両方で再確認し、`curl`は`CONNECT tunnel failed, response 403`、`WebFetch`は`ENOTFOUND`＝ともに許可リスト外。前回〈2026-12-03〉と同じ状態） |
+| `note-membership-monthly-formula` | recipes | 2026-12-09 | 開けず＝経路遮断（`check_numbers.py`で出典4件のうち`help-note.com`3件が`URLError`〈前回と同じ〉。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字33個中32個一致、「37%」は記事の計算値で出典に無くて当然） |
 | `udemy-97-or-37-who-brings-the-student` | recipes | 2026-12-04 | 開けず＝経路遮断（`check_numbers.py`で出典3件のうち`support.udemy.com`2件が`URLError`。`curl`で再確認すると`CONNECT tunnel failed, response 403`「no rule or network setting allows this host」＝許可リスト外のまま。前回〈2026-11-29〉と同じ状態。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・10.8%〉は記事の計算値で出典に無くて当然） |
 | `x-pay-before-you-earn` | recipes | 2026-12-04 | 開けず＝bot判定（`check_numbers.py`で出典5件のうち`help.x.com`4件が`HTTPError`。`curl`で確認すると`cf-mitigated: challenge`付き403＝前回〈2026-11-29〉と同じ状態。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
 | `youtube-payout-thresholds` | recipes | 2026-12-05 | 変化なし（出典4/4件取得・照合3個すべて一致。お支払い基準額の表〈税務情報なし・確認$0/$10相当・お支払い方法¥1,000・お支払い¥8,000・キャンセル¥1,000〉、収益分配率〈ウォッチページ広告55%・Shorts45%・メンバーシップ等70%〉、参加条件〈登録者1,000人＋総再生時間4,000時間またはShorts視聴1,000万回〉をWebFetchで原文と再照合し一致。⚠️ 参考＝`youtube/answer/72851`に「2027年2月1日よりYPPの更新を導入・2027年1月31日までに最新の利用規約に同意」の予告が前回同様に残るが、しきい値等の具体的な変更内容は今回も書かれていない。2027-02-01が近づいたら要再照合） |
@@ -74,4 +74,4 @@
 
 | サービス | ページ | 最後に開いた日 | 結果 |
 |---|---|---|---|
-| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-08 | 変化なし（新着を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み・2週間前表示〉より新しい手数料・規約・収益化の告知は無し。他はコンテスト開催・審査結果発表・お題企画・PayPayキャンペーン等で無関係） |
+| note | [note公式ブログ](https://note.com/info)（新着告知の一覧） | 2026-12-09 | 変化なし（新着を確認。「AIに記事が参照された対価を還元」〈登録済み・既に記事化済み・3週間前表示〉より新しい手数料・規約・収益化の告知は無し。他はコンテスト開催・審査結果発表・お題企画・年間ランキング・ログイン通知機能等で無関係） |
