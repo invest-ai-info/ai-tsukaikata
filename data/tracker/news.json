@@ -6075,46 +6075,6 @@
       "uid": "0142ff57a6111b2d",
       "url": "/fugu-max-release/",
       "vendor": "Sakana AI"
-    },
-    {
-      "first_seen": "2026-09-10T16:28:03.909484+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-10T07:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI and GSA will offer eligible federal, state, local, and tribal governments $0 license fees, 50% off usage, and expanded cyber defense support.",
-      "summary_ja": "OpenAIとGSAが政府機関向けにAI利用を拡大。\nライセンス料は無料、利用料が50%割引。\nサイバー攻撃対策の支援も強化される。",
-      "summary_source": "gemini",
-      "title": "Expanding AI access and cyber defense for federal, state, local, and tribal governments",
-      "uid": "7b459373a371c69b",
-      "url": "https://openai.com/index/expanding-ai-access-us-government",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-10T19:44:31.507839+00:00",
-      "importance": "major",
-      "label": "OpenAI News",
-      "published": "2026-09-10T07:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Introducing ChatGPT for Financial Services, combining built-in financial data and GPT-6 Astra for research, modeling, and client-ready materials.",
-      "summary_ja": "金融業界向けChatGPTが発表されました\n金融データとGPT-6 Astraを組み合わせ\n調査、モデル作成、資料作成に活用できます",
-      "summary_source": "gemini",
-      "title": "Introducing ChatGPT for Financial Services",
-      "uid": "8e8339dfe9ef6ed9",
-      "url": "https://openai.com/index/introducing-chatgpt-financial-services",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-10T06:01:05.671464+00:00",
-      "importance": "major",
-      "label": "DeepSeek 新モデル",
-      "published": "2026-09-10T02:17:58+00:00",
-      "source_id": "hf-deepseek",
-      "summary": "HuggingFace に新しいモデル deepseek-ai/DeepSeek-V4.1-Flash が公開されました。",
-      "title": "deepseek-ai/DeepSeek-V4.1-Flash",
-      "uid": "b5bb02768d91e7ac",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
-      "vendor": "DeepSeek"
     }
   ]
 }
