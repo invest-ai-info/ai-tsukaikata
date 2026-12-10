@@ -37,7 +37,7 @@ API同期で「SYNC禁忌」ルールがあるが、こちらは**普通のgit�
 | GitHub | `invest-ai-info/ai-tsukaikata`（public） |
 | ドメイン | `ai-tsukaikata.com`（2026-08-01 取得済み。GitHub Pages への接続は2段目の作業） |
 | Python | 3.12.10。依存は `requirements.txt`（feedparser / PyYAML / pytest / Jinja2 / Markdown） |
-| テスト | `python -m pytest -q` → **813 passed**（2026-11-29 実測） |
+| テスト | `python -m pytest -q` → **816 passed**（2026-12-10 実測） |
 | 記事の数字の照合 | `python tools/check_numbers.py <記事>` → 出典に無い数字を報告（ビルドには組み込まない） |
 | 図の生成 | `python tools/make_figures.py` → `static/images/` に再生成。**座標は計算で出す** |
 
@@ -736,6 +736,25 @@ h2 は帯＋アイコンで「ここで話題が変わる」ことを見せる�
 
 計画書: `docs/superpowers/plans/2026-08-01-ai-tsukaikata-site.md`
 
+### 解決済み: 動画・ニュースの自動更新がサイトに出ていなかった（2026-12-10）
+
+**症状**＝動画の要約もニュースも `data/` には毎日増えているのに、本番の `/videos/`・`/news/`・`/ainews/` が 12/7 22:51 のまま。
+Actions は**全部緑**だった。
+
+**原因**＝`GITHUB_TOKEN` で push したコミットは、GitHub の仕様で**他のワークフローを起動しない**。`build.yml` の `paths:` に
+`data/tracker/news.json`・`data/videos/videos.json` を並べてあったが、書き換えるのはボットなので1回も効いていなかった
+（8/2 からの公開614回のうち、自動更新が起動した回は**0回**）。毎晩の記事公開に相乗りして出ていただけで、
+12/8・12/9 に記事の公開が0本になって初めて表に出た。
+
+**直し方**＝`tracker.yml`・`videos.yml` が、push のあとに `gh workflow run build.yml` で公開を呼ぶ（`workflow_dispatch` は例外として起動する。
+`permissions: actions: write` が要る）。ニュースか動画のデータが変わった回だけ呼ぶ。
+
+- ⚠️ **サイトに載る `data/` を自動で書き換えるワークフローを足したら、同じ呼び出しを付ける。**`tests/test_workflows.py` が付け忘れを止める
+- 呼び出しの失敗は握り潰さない（赤くする）。保存は済んでいるので失うものは無い
+- **「動画・ニュースの更新が止まった」と思ったら、3つを順に見る**＝①`data/` のファイルの最新日 ②公開（Build & Deploy Site）の最新の実行
+  ③本番ページの `Last-Modified`。①だけ新しければ公開の段
+- 🔑 **教訓＝別の仕組みに相乗りして動いていたものは、そちらが減った日に止まる。**緑の実行履歴は「そのワークフローが終わった」ことしか言っていない
+
 ### 設計上、触ると壊れるところ
 
 - **`validate.py` のチェックを「うるさいから」で外さない。** これは機密漏れをコードで止める唯一の層で、記事化のたびに人間の注意力に頼らないためにある。誤検知が出たら**除外条件を精密にする**（例: 穴埋め語の許可リストに足す）。チェック自体を消さない
@@ -752,7 +771,7 @@ h2 は帯＋アイコンで「ここで話題が変わる」ことを見せる�
 | ホスティング | GitHub Pages（Source = **GitHub Actions**。branch方式ではない） |
 | DNS | エックスドメイン。Aレコード4件（ホスト名 空欄）＋ `www` は CNAME → `invest-ai-info.github.io` |
 | 証明書 | GitHub が自動発行・自動更新 |
-| 配信 | `main` への push（`content/` `templates/` `static/` `src/` `requirements.txt` の変更時）→ テスト → ビルド → Pages |
+| 配信 | `main` への push（`content/` `templates/` `static/` `src/` `requirements.txt` の変更時）→ テスト → ビルド → Pages。**ボットの更新（ニュース・動画）は push では動かない**＝下の節 |
 
 ⚠️ **`build/CNAME` の生成を消さない。** 生成HTMLをコミットしない方式では、artifact に CNAME が無いとデプロイのたびに独自ドメインが外れる。
 
