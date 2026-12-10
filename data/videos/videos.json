@@ -715,18 +715,6 @@
    "summarized_at": "2026-10-25T11:57:10.880305+00:00"
   },
   {
-   "video_id": "g9J_-5w9Nrs",
-   "title": "The Playbook I Used To Hit $10K/Month",
-   "url": "https://www.youtube.com/watch?v=g9J_-5w9Nrs",
-   "published": "2026-10-25T17:00:05+00:00",
-   "channel_key": "starter-story",
-   "channel_name": "Starter Story",
-   "default_category": "earn",
-   "first_seen": "2026-10-25T21:11:53.725275+00:00",
-   "status": "skipped",
-   "attempts": 0
-  },
-  {
    "video_id": "6JBpLu5TLwI",
    "title": "【衝撃】SNSの数字を売るスマホ農場の実態｜運営者の正体",
    "url": "https://www.youtube.com/watch?v=6JBpLu5TLwI",
@@ -2676,71 +2664,117 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-09T11:56:25.859196+00:00"
+  },
+  {
+   "video_id": "orF-zpB9eTI",
+   "title": "How I Built This $45K/month AI Music App",
+   "url": "https://www.youtube.com/watch?v=orF-zpB9eTI",
+   "published": "2026-12-09T18:00:00+00:00",
+   "channel_key": "starter-story",
+   "channel_name": "Starter Story",
+   "default_category": "earn",
+   "first_seen": "2026-12-10T03:34:10.645492+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "創業者のBerkan氏が、指示文で音楽マスタリングができるAIアプリ「Soundboost」で月4.5万ドルを稼ぐまでの経緯を説明している。",
+    "登録不要の無料音源分離ツールを公開し、SEOで月3万件超の登録を集めて認知度を急拡大させたと解説している。",
+    "事前の登録をなくして成果物を先に体感させ、ダウンロード時に課金を促す導線に変えたことで転換率が改善したと述べている。"
+   ],
+   "for_whom": "AIを活用したニッチ向けSaaSやWebアプリの開発・収益化を目指す個人開発者",
+   "caution": "概要欄で外部リストへのリンク誘導があるほか、語られている売上規模は出演者個人のビジネス事例であり、同様の成果が保証されているわけではありません。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-10T03:34:10.645492+00:00"
+  },
+  {
+   "video_id": "oYPrhYiPaMY",
+   "title": "Build a 1-Person Business with AI Agents",
+   "url": "https://www.youtube.com/watch?v=oYPrhYiPaMY",
+   "published": "2026-12-09T20:30:09+00:00",
+   "channel_key": "greg-isenberg",
+   "channel_name": "Greg Isenberg",
+   "default_category": "earn",
+   "first_seen": "2026-12-10T03:34:10.645492+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "ゲストのKenshi氏は、3人のチームと9つのAIエージェント部門をSlack上で連携させ、事業を急成長させた組織構造を紹介している。",
+    "各エージェントはスキルやGit上の記憶、自己改善ループを持ち、人間のフィードバックを経て自律性を段階的に高めると説明している。",
+    "1日約1,700ドルのAPI費用で約60人分の業務をこなす体制を構築し、女性向けチャットゲームを運営していると述べている。"
+   ],
+   "for_whom": "AIエージェントを自社業務に組み込み、少人数で事業をスケールさせたい起業家や開発者。",
+   "caution": "売上や削減効果は出演者の主張や推計に基づくものであり、同様のシステム構築には高度なエンジニアリング技術や日々のAPI費用、深い業界知識が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-10T03:34:10.645492+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-09T11:56:25.859196+00:00",
+   "last_ok": "2026-12-10T03:34:10.645492+00:00",
    "fail_streak": 0
   }
  }
