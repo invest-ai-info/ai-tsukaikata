@@ -1554,3 +1554,75 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   `note-fee-before-you-sell`・`note-membership-monthly-formula`は経路遮断で前回と同じ状態
   （`note-membership-monthly-formula`はJILPT PDF経由の部分一致のみ）。お知らせページ（note）も
   確認・変化なし。⏸1件（bot判定）は規則どおり維持
+
+### 2026-12-10 — 見張り: 3本照合・変化0件。⏸1件（混在型）を再測定したが条件未達
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件（`grep`で副業節全体を
+確認し確定）:
+
+1. **ココナラ出金**（`help.coconala.com`）＝2026-11-26にbot判定へ切り分け済み。規則
+   （「bot判定は以後その項目は測り直さない」）に従い測り直さなかった。⚠️ 他ドメインの再測定の
+   副作用で`help.coconala.com`にも`curl`が当たり、`/hc`→`/hc/ja`の転送まで開通した上で最終応答が
+   変わらず`cf-mitigated: challenge`付き403だったことを確認した（状態不変。規則どおり以後は対象外
+   のまま）
+2. **Suno配信サービス**（2026-12-09にレシピ担当が再測定・distrokid=bot判定／残り13候補=経路遮断の
+   混在型）＝`curl`で再測定。`suno.com`=200（変化なし）。`distrokid.com`は変わらず
+   `cf-mitigated: challenge`付き403（bot判定・不変）。`tunecore.co.jp`は301で`www.tunecore.co.jp`へ
+   転送されるが転送先は`CONNECT tunnel failed, response 403`で許可リスト外のまま（前回と同じ状態）。
+   代替候補のうち正確なドメインが判明している`landr.com`・`awal.com`・`believe.com`・
+   `theorchard.com`・`artists.spotify.com`・`amuse.io`の6件も`CONNECT tunnel failed, response 403`
+   で全件経路遮断のまま。**「印を消す条件」（14サービスのうち1つでも許可リストに入るか、bot判定を
+   回避できる一次情報が見つかる）は未達**のため、⏸は維持。キュー本文は書き手（レシピ担当）の
+   詳細記録のため書き換えない（結果はこの作業ログに残す）
+
+**手順1〜4（見張る記事3本の照合。「未」は無く、「最後に照合した日」が最も古い〈いずれも
+2026-12-04で4件並んでいた〉`creema-minne-fee-rate-ai-gets-wrong`・
+`note-ai-reference-compensation-unknown-to-ai`・`udemy-97-or-37-who-brings-the-student`を表の
+並び順で選んだ。残る1件〈`x-pay-before-you-earn`〉は次回に回す）:**
+
+| slug | 結果 |
+|---|---|
+| `creema-minne-fee-rate-ai-gets-wrong` | 変化なし（`check_numbers.py`＝出典2/2件取得・照合できる
+  数字4個中2個一致〈10.67%・10.659%〉、残る2個〈11%・10.56%〉はAIの誤答として記事が引用した値で
+  出典に無くて当然。`WebFetch`で`creema.jp`を開くと403で止まったため`curl`で本文を取り直し、
+  「振込手数料として…合計金額が30,000円未満：200円(税込)」「合計金額が30,000円以上：275円(税込)」
+  と販売手数料10.67%を目で原文と照合し一致。`minne.com/trading`は`WebFetch`で「10.659%（税込）」
+  「220円の振込手数料」を原文と照合し一致） |
+| `note-ai-reference-compensation-unknown-to-ai` | 変化なし（`check_numbers.py`＝出典1/1件取得・
+  照合できる数字0個〈AIの実測記事のため〉。`WebFetch`で`note.com/info/n/n19e062e42e9e`を再取得し、
+  公開日「2026年11月18日 12:00」・対象期間「2026年4月〜7月のあいだに…AIの回答に参照された実績の
+  あるクリエイター」・対象コンテンツ（無料記事のテキスト部分。有料部分・メンバーシップ特典・
+  画像音声動画は対象外）・申込不要（個別メール連絡）・分配の考え方（AI事業者からの対価からnote
+  運営手数料を差し引いて参照実績等に応じ分配）・受取方法（銀行振込かAmazonギフトカード）・
+  支払い時期（2026年12月中旬予定）・学習拒否設定との関係（拒否設定オンでも参照対象外にはならない）
+  を目で原文と全文照合し一致。⚠️ **支払い予定の「2026年12月中旬」は今月**＝実際の支払い告知や
+  トラブル報告が出たら優先して照合すること） |
+| `udemy-97-or-37-who-brings-the-student` | 開けず＝経路遮断（`check_numbers.py`で出典3件のうち
+  `support.udemy.com`2件が`URLError`。`curl`で再確認すると`CONNECT tunnel failed, response 403`
+  「no rule or network setting allows this host」＝許可リスト外のまま。前回〈2026-12-04〉と同じ
+  状態。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・10.8%〉は
+  記事の計算値で出典に無くて当然） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`をWebFetchで開き、新着告知17件の題名と
+経過時間を確認。登録済み・記事化済みの「AIに記事が参照された対価を、クリエイターのみなさんに
+還元します」（3週間前表示）より新しい手数料・規約・収益化の告知は無かった。他は年間ランキング
+2026発表・ログイン通知機能・審査結果発表・お題企画・コンテスト開催等で、いずれも無関係。
+
+`_money_watch.md`の表3行＋見張るお知らせページの行を更新済み。公式の変化は見つからず、キューへの
+追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は本日は見つからな
+かった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため補充はしない。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・
+`landr.com`・`awal.com`・`believe.com`・`theorchard.com`・`artists.spotify.com`・`amuse.io`・
+`www.tunecore.co.jp`は経路遮断、`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定の
+ままで、いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・Suno配信サービス＝混在型で条件
+未達）は規則どおり維持。
+
+- →保管: 2026-12-10 見張り3本照合・変化0件。`creema-minne-fee-rate-ai-gets-wrong`はcreema.jp・
+  minne.comの手数料率・振込手数料を原文と照合し一致（`WebFetch`はcreema.jpで403・`curl`で代替）。
+  `note-ai-reference-compensation-unknown-to-ai`はnoteのAI参照対価還元の告知文を原文と全文照合し
+  一致（支払い予定12月中旬は今月＝次回優先）。`udemy-97-or-37-who-brings-the-student`は経路遮断で
+  前回と同じ状態（JILPT PDF経由の部分一致のみ）。お知らせページ（note）も確認・変化なし。
+  ⏸2件（ココナラ＝bot判定・Suno配信サービス＝残り候補も経路遮断/bot判定で条件未達）は規則どおり
+  維持
