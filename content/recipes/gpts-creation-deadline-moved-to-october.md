@@ -134,6 +134,6 @@ Enterpriseワークスペースについても、2回とも条件付きで正し
 
 同じ「原文で確かめる」型は、[GPTsで稼ぐ門は閉じた](/recipes/gpts-retirement-check-the-source/)(この記事の前回)と[noteで売る前に、引かれる手数料を原文で確かめる](/recipes/note-fee-before-you-sell/)にあります。収益化の変化そのものを追う記事は[noteの「AI参照」の対価還元](/recipes/note-ai-reference-compensation-unknown-to-ai/)にもあります。3つの流れのどこに自分がいるかは、[副業のお金は3つの流れで届く](/tools/money-map-three-routes/)の地図で確かめられます。
 
-⚠️ この記事は特定のサービスへの参加をすすめるものでも、やめるようすすめるものでもありません。<mark class="warn">予定は原文が「変わりうる」と書いているとおり、また変わります。</mark>読むときは、記事の日付と原文の日付を必ず並べてください。
+⚠️ この記事は特定のサービスへの参加をすすめるものでも、やめるようすすめるものでもありません。<mark class="warn">この記事の日付は、2026年12月1日に開いた原文のものです。使う前に、公式ページで最新の日付を確かめてください。</mark>「9月25日(planned)」が「10月26日」に変わったように、日付はあとから動くことがあります。
 
 ⚠️ **この記事の数字はAIの回答についての実測です**(全15回＝聞き方6種類・①②③は各3回・④⑤⑥は各2回)。送った指示文と返り、照合の結果は `docs/evidence/gpts-creation-deadline-moved-to-october.md` に置いてあります。日付そのものは、原文(<a href="https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq">Custom GPT retirement and migration FAQ</a>)から転記したもので、使う前にご自身で開いて確かめてください。
