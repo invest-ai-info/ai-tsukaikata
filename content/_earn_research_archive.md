@@ -5031,3 +5031,104 @@ Gemini投稿コンテスト審査結果・年間ランキングコメント企�
   `coconala-ai-automation-634-listings`はbot判定・`mercor-ai-evaluation-job-anatomy`は経路遮断で
   前回と同じ状態（どちらもJILPT PDF等経由の部分一致のみ）。お知らせページ（note）も確認・
   変化なし。⏸1件（bot判定）は規則どおり維持
+
+## 2026-12-10 回転
+
+### 2026-12-06 — 見張り: 3本照合・変化0件。見張るお知らせページも確認（変化なし）
+
+**手順0（⏸の測り直し）＝差分なし。**副業節で`⏸`が付いた項目は`help.coconala.com`（ココナラ出金）
+1件のみ。2026-11-26に「bot判定（`cf-mitigated`の403）」へ切り分け済みで、規則
+（「bot判定は以後その項目は測り直さない」）に従い今日も再測定しなかった（`grep`で副業節全体を
+確認し、`⏸ **いま着手できない**` はこの1件のみと確定）。
+
+**手順1〜4（見張る記事3本の照合。「未」最優先で`a8net-minimum-payout-is-5000-not-1000`を選び、
+残り2本は「最後に照合した日」が最も古い〈いずれも2026-12-01で並んでいた〉ものから選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `a8net-minimum-payout-is-5000-not-1000` | 変化なし（初回照合。`check_numbers.py`＝出典6/6件取得・
+  照合できる数字0個〈AIの実測記事のため〉。WebFetchで支払方法・振込手数料・審査有無の3ページを
+  再取得し、支払方式3種類〈新規会員登録時の初期設定は5,000円支払方式・他に1,000円支払方式・
+  キャリーオーバー方式〉、振込日「翌々月15日（金融機関休日は翌営業日）」、振込手数料
+  〈ゆうちょ銀行一律66円・他行3万円未満495円/3万円以上660円〉、入会審査は無く提携審査は別、
+  を目で原文と全文照合し一致） |
+| `ai-stock-images-adobe-vs-pixta` | 開けず＝経路遮断（`check_numbers.py`で出典5件のうち
+  `pixta.jp`・`helpx.adobe.com`4件が`URLError`。`curl`で再確認すると`CONNECT tunnel failed,
+  response 403`「no rule or network setting allows this host」＝許可リスト外のまま。前回
+  〈2026-12-01〉と同じ状態。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字13個は
+  一致、未照合2個〈$119・$356〉は記事の計算値で出典に無くて当然） |
+| `ai-writing-rate-below-the-rule-of-thumb` | 変化なし（`check_numbers.py`＝出典6/6件取得・
+  照合できる数字3個すべて一致。`crowdworks.jp/pages/guides/employee/fee`をWebFetchで再取得し、
+  ワーカーのシステム利用料率〈10万円以下20%・10万円超20万円以下10%・20万円超5%・タスク形式20%〉を
+  目で原文と照合し一致） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`をWebFetchで開き、新着の告知一覧と
+公開からの経過時間を確認。登録済み・記事化済みの「AIに記事が参照された対価を、クリエイターの
+みなさんに還元します」（2週間前表示）より新しい手数料・規約・収益化の告知は無かった。他は
+「Google Gemini×noteで投稿コンテスト開催」「ダ・ヴィンチWeb「BOOK OF THE YEAR」コンテスト開催」
+「#AIとできたこと投稿コンテストの審査結果発表」等で、いずれも無関係。
+
+`_money_watch.md`の表3行＋見張るお知らせページの行を更新済み。公式の変化は見つからず、
+キューへの追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は
+本日は見つからなかった。在庫の目標は無いため補充はしない。
+
+詰まったところ＝`pixta.jp`・`helpx.adobe.com`は経路遮断のまま、前回〈2026-12-01〉と同じ状態で
+オーナー操作が要る。⏸1件（bot判定）は規則どおり維持。
+
+- →保管: 2026-12-06 見張り3本照合・変化0件。`a8net-minimum-payout-is-5000-not-1000`は初回照合で
+  支払方式3種類・振込日・振込手数料・審査有無とも原文と全文照合し一致。`ai-stock-images-adobe-vs-pixta`
+  は経路遮断で前回と同じ状態（GitHubミラー経由の部分一致のみ）。`ai-writing-rate-below-the-rule-of-thumb`
+  はcrowdworksの利用料率を原文と照合し一致。お知らせページ（note）も確認・変化なし。⏸1件
+  （bot判定）は規則どおり維持
+### 2026-12-07 — 見張り: 3本照合・変化0件。見張るお知らせページも確認（変化なし）
+
+**手順0（⏸の測り直し）＝差分なし。**副業節で`⏸`が付いた項目は`help.coconala.com`（ココナラ出金）
+1件のみ。2026-11-26に「bot判定（`cf-mitigated`の403）」へ切り分け済みで、規則
+（「bot判定は以後その項目は測り直さない」）に従い今日も再測定しなかった。
+
+**手順1〜4（見張る記事3本の照合。「未」は無かったため「最後に照合した日」が最も古い順で選んだ。
+2026-12-01に2件〈`gpts-creation-deadline-moved-to-october`・`gpts-retirement-check-the-source`〉が
+並んでいたため両方を選び、残り1本は2026-12-02の3件のうち表の並び順で先頭の
+`ai-novel-narou-vs-kakuyomu-disclosure`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `gpts-creation-deadline-moved-to-october` | 変化なし（`check_numbers.py`＝出典3/3件取得・
+  照合できる数字0個〈AIの実測記事のため〉。WebFetchで`help.openai.com`の2ページを再取得し、
+  「New GPT creation ended on October 26, 2026」「Custom GPTs are scheduled to retire on
+  Dec 11, 2026」「Feb 28, 2027」（FedRAMP等の延期先）、「New GPT creation and publishing are
+  not available on personal ChatGPT accounts, including Free, Go, Plus, and Pro.」を
+  目で原文と全文照合し一致。ページ表示は「Updated: 4 days ago」で絶対日付なし） |
+| `gpts-retirement-check-the-source` | 変化あり→キューへ（既に項目登録済み・再確認のみ）。
+  `help.openai.com`の2ページで「Oct 26, 2026」「Dec 11, 2026」「Feb 28, 2027」の3日付を再確認し、
+  `sharing-and-publishing-gpts`へ転送される先の本文に revenue・monetiz・earn・payout の
+  いずれも引き続き見つからない。記事が引く「Sep 25, 2026 (planned)」の文言はどちらのページにも
+  見つからない（前回〈2026-12-01〉と同じ状態。変化そのものは`gpts-creation-deadline-moved-to-october`
+  として既に公開済み） |
+| `ai-novel-narou-vs-kakuyomu-disclosure` | 変化なし（`check_numbers.py`＝出典2/2件取得・
+  照合できる数字1個一致。`syosetu.com/site/ai/`をWebFetchで再取得し、「AI直接使用・AI間接利用・
+  AI補助的利用・AI不使用」4区分の定義文・「AI利用状況を設定しない新規作品の投稿は行えない」・
+  「作者による加筆・修正が一切ない…投稿を禁止しています」の条文、`kakuyomu.jp`のタグ推奨文言
+  （「タグがあることによってランキング等で不利になることはありません」）・公開日2025-11-19・
+  訂正日2025-11-20（更新なし）を目で原文と全文照合し一致） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`をWebFetchで開き、新着の告知一覧を確認。
+登録済み・記事化済みの「AIに記事が参照された対価を、クリエイターのみなさんに還元します」
+（2週間前表示）より新しい手数料・規約・収益化の告知は無かった。他はコンテスト開催・審査結果発表・
+お題企画等で無関係。
+
+`_money_watch.md`の表3行＋見張るお知らせページの行を更新済み。公式の変化は見つからず、
+キューへの追加は無し（`gpts-retirement-check-the-source`の変化は既に登録・公開済みのため
+新規追加なし）。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は
+本日は見つからなかった。在庫の目標は無いため補充はしない。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`は
+経路遮断、`help.coconala.com`・`help.x.com`はbot判定のままで、いずれもオーナー操作が要る。
+⏸1件（bot判定）は規則どおり維持。
+
+- →保管: 2026-12-07 見張り3本照合・変化0件。`gpts-creation-deadline-moved-to-october`は
+  3日付と個人プラン不可の文言を原文と全文照合し一致。`gpts-retirement-check-the-source`は
+  既登録の変化を再確認（新規追加なし）。`ai-novel-narou-vs-kakuyomu-disclosure`はなろう4区分・
+  禁止条文とカクヨムのタグ推奨文言を原文と全文照合し一致。お知らせページ（note）も確認・変化なし。
+  ⏸1件（bot判定）は規則どおり維持
