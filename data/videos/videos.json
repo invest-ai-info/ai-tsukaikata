@@ -715,18 +715,6 @@
    "summarized_at": "2026-10-25T11:57:10.880305+00:00"
   },
   {
-   "video_id": "6JBpLu5TLwI",
-   "title": "【衝撃】SNSの数字を売るスマホ農場の実態｜運営者の正体",
-   "url": "https://www.youtube.com/watch?v=6JBpLu5TLwI",
-   "published": "2026-10-26T11:00:21+00:00",
-   "channel_key": "shizuma",
-   "channel_name": "ガチ検証｜シズマ",
-   "default_category": "earn",
-   "first_seen": "2026-10-26T13:29:48.827012+00:00",
-   "status": "skipped",
-   "attempts": 0
-  },
-  {
    "video_id": "vd-HRExj5l8",
    "title": "【ぬらない塗り絵】売上0円に心が折れた人にガチおすすめしたい！ほったらかしで成果を生み出す自動販売機を世界中に設置する方法【副業 AI おすすめ 在宅ワーク ChatGPT】",
    "url": "https://www.youtube.com/watch?v=vd-HRExj5l8",
@@ -2710,71 +2698,152 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-10T03:34:10.645492+00:00"
+  },
+  {
+   "video_id": "2T9W8TKEzQ8",
+   "title": "5秒尺なら視聴者維持率100%は取れるのか？",
+   "url": "https://www.youtube.com/watch?v=2T9W8TKEzQ8",
+   "published": "2026-12-10T11:00:18+00:00",
+   "channel_key": "shizuma",
+   "channel_name": "ガチ検証｜シズマ",
+   "default_category": "earn",
+   "first_seen": "2026-12-10T23:28:18.087474+00:00",
+   "status": "skipped",
+   "attempts": 0
+  },
+  {
+   "video_id": "3bFvLEjPAw8",
+   "title": "【最新】Anthropic公式が発表したClaude Codeで月30万を狙える副業TOP3",
+   "url": "https://www.youtube.com/watch?v=3bFvLEjPAw8",
+   "published": "2026-12-10T09:00:20+00:00",
+   "channel_key": "muttyo",
+   "channel_name": "むっちょの副業月5万攻略",
+   "default_category": "earn",
+   "first_seen": "2026-12-10T23:28:18.087474+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "投稿者は、Claude Codeと動画生成AI等を連携させてTikTok向けのアフィリエイト動画を自動作成する手順を解説している。",
+    "投稿者は、AI動画生成のクライアントワークとしてポートフォリオを作成し、クラウドソーシングや直営業で案件を受注する方法を紹介している。",
+    "投稿者は、AI時代に代替されないマーケティングスキルを身につける手段としてThreadsアフィリエイトを推奨している。"
+   ],
+   "for_whom": "Claude CodeやAIツールを活用した動画生成や副業案件の獲得に関心がある人",
+   "caution": "動画内で示される月収例や案件単価には具体的な実績の裏付けがなく、投稿者の主張に基づいています。また公式LINEへの登録や勉強会への誘導が含まれています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-10T23:28:18.087474+00:00"
+  },
+  {
+   "video_id": "oqLZpCcOna4",
+   "title": "【Muse×LINEスタンプ】たった6セットの正月LINEスタンプで月60万4,853円！LINEスタンプで年金を支給してもらう、チート級の裏技【副業 AI おすすめ 在宅ワーク ChatGPT】",
+   "url": "https://www.youtube.com/watch?v=oqLZpCcOna4",
+   "published": "2026-12-10T09:00:16+00:00",
+   "channel_key": "haruto",
+   "channel_name": "Haruto｜AI自動化副業ラボ",
+   "default_category": "earn",
+   "first_seen": "2026-12-10T23:28:18.087474+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "MetaのAIエージェントMuseを使い、正月向けLINEスタンプの需要がある穴場市場をリサーチする手法を解説している。",
+    "MuseとClaude、Recraftを連携させてキャラクター作成から文字入れ、出品下書きまで自動化する手順を紹介している。",
+    "投稿者のモニターが正月スタンプ販売で月約60万円を稼いだ事例を挙げ、勝てる根拠を固めてから制作する重要性を説いている。"
+   ],
+   "for_whom": "AIツールを活用してLINEスタンプを効率的に制作・販売し、副業収入を得たい人。",
+   "caution": "動画内ではモニターが月約60万円を稼いだ実績が紹介されていますが、再現性が保証されているわけではありません。また、無料特典の配布や個別サポートを名目に公式LINEへの登録を促している点には注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-10T23:28:18.087474+00:00"
+  },
+  {
+   "video_id": "dZj9KGCZws4",
+   "title": "【AIで絵心不要】絵文字ゲームのEtsy無在庫販売で月17万！？注文0件だった51歳会社員が直した\"たった1つ\"とは？初心者向けに完全解説【おすすめ 副業】【ChatGPT】【Canva】",
+   "url": "https://www.youtube.com/watch?v=dZj9KGCZws4",
+   "published": "2026-12-10T10:00:04+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "first_seen": "2026-12-10T23:28:18.087474+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "ChatGPTで問題とイラストを作成し、Canvaで整えた絵文字ゲームをEtsyでダウンロード販売する手順を解説している。",
+    "誰がどんな場面で遊ぶかを明確にし、実際に印刷して視認性や文字の書きやすさを確認することが売れるポイントだと説明している。",
+    "51歳の男性が改善を重ねて半年後に月約17万円の純利益を得た事例を挙げ、具体的な出品設定の手順を紹介している。"
+   ],
+   "for_whom": "ChatGPTやCanvaを使って海外向けデジタルコンテンツ販売を始めたい人",
+   "caution": "動画内で紹介される「半年で月約17万円」という収益実績は個人の事例であり再現性は保証されていません。また、動画および概要欄から公式LINEへの登録誘導があります。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-10T23:28:18.087474+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-10T05:18:06.700478+00:00",
+   "last_ok": "2026-12-10T23:28:18.087474+00:00",
    "fail_streak": 0
   }
  }
