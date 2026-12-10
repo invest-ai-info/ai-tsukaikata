@@ -49304,3 +49304,102 @@ def capcut_filmora_ai_hit_and_miss_chart() -> None:
 if __name__ == "__main__":
     capcut_commercial_sounds_flow_chart()
     capcut_filmora_ai_hit_and_miss_chart()
+
+
+def skima_fee_rate_compare_chart() -> None:
+    """20,000円の販売で、受取額がAIの答えと公式の改定前後でどう違うかを並べる(2026-12-10確認)。
+
+    受取額 15,600円・16,800円・17,200円は「手数料・ランク制度が変わります」の計算例そのまま。
+    率 22%・16%・プラチナ2%引き下げは skima.jp/guide/payment の手数料表にある（逆算ではない）。
+    AIの答え(手数料25%)は、道具を使わせずに2回聞いた結果(2026-12-06実測)。
+    """
+    rows = [
+        ("AIの答え「25%」で計算した場合", 15000, "bar-old"),
+        ("公式・2026年11月まで（22%）", 15600, "bar-old"),
+        ("公式・いま／通常の場合（16%）", 16800, "bar-new"),
+        ("公式・いま／プラチナランク（14%）", 17200, "bar-new"),
+    ]
+    sale = 20000
+    ai, now_low, now_high = rows[0][1], rows[2][1], rows[3][1]
+    gap = f"{now_low - ai:,}〜{now_high - ai:,}円"
+    label_x = 18
+    bar_x = 290
+    max_bar_w = 300
+    row_h = 36
+    top = 80
+
+    parts = [
+        '<text class="t-strong" x="18" y="26">'
+        f"AIの「25%」で計算すると、いまの受取額より{gap}少なく見積もる</text>\n",
+        '<text class="t-sm" x="18" y="46">'
+        "AIを使わずに描いた作品が、1件20,000円で売れたときの受取額。公式の手数料は2026年12月1日に変わった。</text>\n",
+    ]
+
+    y = top
+    for label, amount, cls in rows:
+        ty = y + 18
+        parts.append(f'<text class="t" x="{label_x}" y="{ty}">{_esc(label)}</text>\n')
+        w = round(max_bar_w * amount / sale)
+        parts.append(f'<rect class="{cls}" x="{bar_x}" y="{ty - 15}" width="{w}" height="20" rx="3"/>\n')
+        parts.append(f'<text class="t-strong" x="{bar_x + w + 8}" y="{ty}">{amount:,}円</text>\n')
+        y += row_h
+
+    y += 14
+    note = "出典：SKIMAの手数料変更のお知らせと手数料のページ（2026-12-10確認）。振り込みの385円は含まない。"
+    parts.append(f'<text class="t-sm" x="18" y="{y}">{_esc(note)}</text>\n')
+
+    alt = (
+        "販売総額20,000円の作品が1件売れたときにクリエイターが受け取る金額を、4本の横棒で比べるグラフ。"
+        "1本目＝AIの答え(手数料25%)で計算すると15,000円。"
+        "2本目＝2026年11月までの公式の受取額は15,600円(手数料22%)。"
+        "3本目＝2026年12月1日からの公式の受取額は通常の場合16,800円(手数料16%)。"
+        "4本目＝2026年12月1日からプラチナランクの場合は17,200円(手数料14%)。"
+        f"AIの答えで計算すると、いまの受取額より{gap}少なく見積もることになる。"
+    )
+    (OUT / "skima-fee-rate-compare.svg").write_text(
+        _svg(y + 16, alt, "".join(parts)), encoding="utf-8", newline="\n"
+    )
+
+
+def skima_ai_hit_and_miss_chart() -> None:
+    """SKIMAのルールをAIの知識だけで答えさせ、正しい答えに届いた回数を聞き方ごとに並べる。
+
+    12/6の4種類(10回)と12/8の1種類(3回)。判定は docs/evidence/skima-ai-illustration-not-allowed.md。
+    ⚠️ 12/6と12/8は聞き方も起動のしかたも違うので、差の理由を図の中で言い切らない。
+    """
+    rows = [
+        ("短く「売れますか」と聞く（12月6日）", 0, 3, "good"),
+        ("サイトの説明と3択をつけて聞く（12月8日）", 3, 3, "good"),
+        ("禁止かどうかと、条文の番号を聞く（12月6日）", 0, 3, "good"),
+        ("似たサイトをまとめて「一般に禁止か」と聞く（12月6日）", 0, 2, "good"),
+        ("販売手数料の率を聞く（12月6日）", 0, 2, "good"),
+    ]
+    hits = sum(r[1] for r in rows)
+    total = sum(r[2] for r in rows)
+    _hit_and_miss_rows_chart(
+        "skima-ai-hit-and-miss.svg",
+        f"AIの知識だけで答えさせると、正しい答えに届いたのは{total}回のうち{hits}回",
+        "SKIMAのルールを、道具を使わないAIに聞いた結果（2026年12月6日・8日に実測）。",
+        "正しい答え＝公式ページの内容と合い、SKIMAの禁止や正しい率に届いたもの。",
+        rows,
+        [
+            "公式ページでは、第12条44号と出品禁止リストの両方で、AI作品の出品が禁止されている。",
+            "12月6日と8日は、聞き方も起動のしかたも違う。答えが割れた理由は特定できていない。",
+        ],
+        alt=(
+            f"SKIMAのルールをAIの知識だけで答えさせた{total}回のうち、正しい答えに届いた回数を、聞き方ごとに5行で示す一覧図。"
+            "1行目＝短く「売れますか」と聞く(12月6日)は0/3。"
+            "2行目＝サイトの説明と3択をつけて聞く(12月8日)は3/3。"
+            "3行目＝禁止かどうかと条文の番号を聞く(12月6日)は0/3。"
+            "4行目＝似たサイトをまとめて「一般に禁止か」と聞く(12月6日)は0/2。"
+            "5行目＝販売手数料の率を聞く(12月6日)は0/2。"
+            "下の枠には、公式ページでは第12条44号と出品禁止リストの両方で禁止されていること、"
+            "12月6日と8日は聞き方も起動のしかたも違うので割れた理由は特定できていないことが書かれている。"
+        ),
+        label_w=460,
+    )
+
+
+if __name__ == "__main__":
+    skima_fee_rate_compare_chart()
+    skima_ai_hit_and_miss_chart()
