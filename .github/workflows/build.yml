@@ -7,6 +7,10 @@ on:
     # 1日24回リビルドされる。news.json はトップの「AIアップデート」欄の
     # 中身なので例外（ニュースが実際に増えたコミットだけ再ビルドされる。
     # seen.json だけの既読更新では動かない）
+    # ⚠️ ここに data/ を並べても、ボットの push では起動しない（GITHUB_TOKEN の push は
+    # 他のワークフローを起動しない）。効くのは人が push したときだけ。ボットの分は
+    # tracker.yml / videos.yml が push のあとに workflow_dispatch で呼ぶ
+    # （tests/test_workflows.py が守る）
     paths:
       - "content/**"
       # `_` 始まりはビルド対象外（content.py）なので、キュー・ログ・保管庫だけの

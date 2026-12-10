@@ -21,6 +21,8 @@ on:
 
 permissions:
   contents: write
+  # サイトの公開（build.yml）を呼び出すため
+  actions: write
 
 concurrency:
   group: videos
@@ -47,6 +49,7 @@ jobs:
         run: python -m videos.run
 
       - name: 動画の一覧をコミット
+        id: commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -54,6 +57,9 @@ jobs:
           if git diff --staged --quiet; then
             echo "変更なし。コミットしません"
             exit 0
+          fi
+          if ! git diff --staged --quiet -- data/videos/videos.json; then
+            echo "site_changed=true" >> "$GITHUB_OUTPUT"
           fi
           git commit -m "chore: AI動画まとめを更新"
           for attempt in 1 2 3; do
@@ -70,3 +76,12 @@ jobs:
           done
           echo "3回試しても push できませんでした" >&2
           exit 1
+
+      # ⚠️ 上の push だけではサイトは更新されない。GITHUB_TOKEN で push したコミットは
+      # 他のワークフローを起動しない（GitHub の仕様）。例外の workflow_dispatch で呼ぶ。
+      # 失敗したら赤くする（保存は済んでいるので失うものは無い）。
+      - name: サイトの公開を呼び出す
+        if: steps.commit.outputs.site_changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run build.yml --ref main
