@@ -89,74 +89,7 @@
     "openrouter-xai": "2026-09-21T16:19:01+00:00",
     "sakana-blog": "2026-12-02T15:00:00+00:00"
   },
-  "pending_minor": [
-    {
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-12-09T20:25:55+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added customHeadersHelper , a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when \"defa…",
-      "title": "v2.1.341",
-      "uid": "00c2c688affdfcef",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.341",
-      "vendor": "Anthropic"
-    },
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-09T18:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "uid": "9e34027aa49a4f4f",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-09T16:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "uid": "54ebf10ca88c755a",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-09T09:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "title": "How much water and electricity does AI use?",
-      "uid": "45447b972fbd6bbb",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-12-09T22:30:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, …",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "uid": "0c7895645669957b",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "vendor": "Google"
-    },
-    {
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-12-09T17:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "uid": "f859edef5930873b",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "vendor": "Google"
-    }
-  ],
+  "pending_minor": [],
   "uids": {
     "000097b83b5ee3bf": "2026-11-13T09:36:48.865953+00:00",
     "002073b13fb7eeeb": "2026-12-09T12:51:29.454321+00:00",
