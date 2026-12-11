@@ -5132,3 +5132,60 @@ Gemini投稿コンテスト審査結果・年間ランキングコメント企�
   既登録の変化を再確認（新規追加なし）。`ai-novel-narou-vs-kakuyomu-disclosure`はなろう4区分・
   禁止条文とカクヨムのタグ推奨文言を原文と全文照合し一致。お知らせページ（note）も確認・変化なし。
   ⏸1件（bot判定）は規則どおり維持
+
+## 2026-12-11 回転
+
+### 2026-12-08 — 見張り: 3本照合・変化0件。見張るお知らせページも確認（変化なし）
+
+**手順0（⏸の測り直し）＝差分なし。**副業節で`⏸`が付いた項目は`help.coconala.com`（ココナラ出金）
+1件のみ。2026-11-26に「bot判定（`cf-mitigated`の403）」へ切り分け済みで、規則
+（「bot判定は以後その項目は測り直さない」）に従い今日も再測定しなかった（`grep`で副業節全体を
+確認し、`⏸ **いま着手できない**` はこの1件のみと確定）。
+
+**手順1〜4（見張る記事3本の照合。「未」最優先で`capcut-commercial-sounds-tiktok-only`を選び、
+残り2本は「最後に照合した日」が最も古い〈いずれも2026-12-02で並んでいた〉
+`instagram-two-gates-500-and-10000`・`kindle-ai-disclosure-check`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `capcut-commercial-sounds-tiktok-only` | 変化なし（初回照合。`check_numbers.py`＝出典3/3件取得・
+  照合できる数字0個〈AIの実測記事のため〉。WebFetchで`capcut.com/clause/material-license-agreement`・
+  `filmora.wondershare.com/filmora-commercial-use-license.html`を再取得し、「Commercial Users may
+  show or share their video that includes a Commercial Sound within CapCut, TikTok and TikTok for
+  Business」「even a very minor edit」「Brand sponsorship: Videos produced in cooperation with
+  brands for product placement, brand promotion, or direct sponsorship」「Used as material for
+  analysis or research, such as training data for AI」の各文を目で原文と全文照合し一致。CapCut側は
+  ページ表示「Last Updated: January 22, 2026」、Filmora側は改定日の記載なし） |
+| `instagram-two-gates-500-and-10000` | 開けず＝経路遮断（`check_numbers.py`で出典5件のうち
+  `help.instagram.com`4件が`URLError`。`curl`で再確認すると`CONNECT tunnel failed, response 403`
+  「no rule or network setting allows this host」＝許可リスト外のまま。前回〈2026-12-02〉と同じ
+  状態。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字9個は一致、未照合3個
+  〈$300・$1,200・$6,000〉は記事の計算値で出典に無くて当然） |
+| `kindle-ai-disclosure-check` | 変化なし（`check_numbers.py`＝出典1/1件取得・照合できる数字1個
+  一致。`kdp.amazon.co.jp/ja_JP/help/topic/G200672390`をWebFetchで再取得し、「KDP で新しい本を
+  出版する場合、または既存の本を編集して再出版する場合、AI 生成コンテンツ (テキスト、画像、または
+  翻訳) についてお知らせいただく必要があります。AI アシスト コンテンツについては開示不要です。」
+  「AI ベースのツールを使用して実際のコンテンツ…を作成した場合、後で大幅な編集を行ったとしても、
+  そのコンテンツは『AI 生成』と見なされます。」の2文を目で原文と全文照合し一致〈改定日の記載
+  なし〉。未照合の「70%」は別記事〈kindle-royalty-formula〉への参照文言で出典対象外） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`をWebFetchで開き、新着の告知一覧と公開
+からの経過時間を確認。登録済み・記事化済みの「AIに記事が参照された対価を、クリエイターの
+みなさんに還元します」（2週間前表示）より新しい手数料・規約・収益化の告知は無かった。他は
+お題企画「#Netflix感想文」・「#AIで広がった2026」コンテスト開催・「BOOK OF THE YEAR」
+参加企画・「#AIとできたこと」審査結果発表・年間ランキングコメント企画等で、いずれも無関係。
+
+`_money_watch.md`の表3行＋見張るお知らせページの行を更新済み。公式の変化は見つからず、
+キューへの追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は
+本日は見つからなかった。在庫の目標は無いため補充はしない。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`は
+経路遮断、`help.coconala.com`・`help.x.com`はbot判定のままで、いずれもオーナー操作が要る。
+⏸1件（bot判定）は規則どおり維持。
+
+- →保管: 2026-12-08 見張り3本照合・変化0件。`capcut-commercial-sounds-tiktok-only`は初回照合で
+  CapCutのPermitted Platforms条文・Filmoraのブランドタイアップ/AI学習データ区分を原文と全文
+  照合し一致。`instagram-two-gates-500-and-10000`は経路遮断で前回と同じ状態（GitHubミラー経由の
+  部分一致のみ）。`kindle-ai-disclosure-check`はKDPのAI生成/AIアシストの開示条文を原文と全文
+  照合し一致。お知らせページ（note）も確認・変化なし。⏸1件（bot判定）は規則どおり維持
