@@ -2779,71 +2779,167 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-10T23:28:18.087474+00:00"
+  },
+  {
+   "video_id": "FHZi5u6KU1I",
+   "title": "【雑談#3】副業検証Youtuberまったりトーク",
+   "url": "https://www.youtube.com/watch?v=FHZi5u6KU1I",
+   "published": "2026-12-11T09:16:44+00:00",
+   "channel_key": "shizuma",
+   "channel_name": "ガチ検証｜シズマ",
+   "default_category": "earn",
+   "description": "１２月は毎週金曜日21:00~22:00雑談配信となっております。\nアーカイブ全て残す予定です\n\nマシュマロ作りました\n※配信や動画内で使用させていただく場合がございます。\nhttps://marshmallow-qa.com/ez343gds1mz8715?t=iewzLF&utm_medium=url_text&utm_source=promotion",
+   "first_seen": "2026-12-11T15:42:35.563845+00:00",
+   "status": "pending",
+   "attempts": 1,
+   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact"
+  },
+  {
+   "video_id": "kmR9vGVxnek",
+   "title": "【真似するだけOK‼︎】1日30分！超最新AI「Muse」×Threadsで月30万円を達成する全手順｜ログイン〜投稿・収益化まで実演公開",
+   "url": "https://www.youtube.com/watch?v=kmR9vGVxnek",
+   "published": "2026-12-11T12:16:35+00:00",
+   "channel_key": "honami",
+   "channel_name": "ほなみ【在宅ワーク・副業のトリセツ】",
+   "default_category": "earn",
+   "first_seen": "2026-12-11T15:42:35.563845+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "AIエージェント「Muse」を活用し、Threadsでの楽天アフィリエイト投稿文作成を自動化する手順を解説している。",
+    "Museにリサーチや下書き作成を指示し、毎晩決まった時間に投稿案が届くようスケジュール設定する方法を紹介している。",
+    "楽天アフィリエイトで料率の高い商品を選び、短文投稿とリプライ欄のリンクを組み合わせて収益化を狙う流れを実演している。"
+   ],
+   "for_whom": "AIツールを使ってSNSでのアフィリエイト副業を自動化・効率化したい人",
+   "caution": "出演者が月30万円などの収益目安を示しているが確定明細などの根拠は示されていない。また特典プロンプトの受け取りとして公式LINEへの登録へ誘導している点に注意が必要。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-11T15:42:35.563845+00:00"
+  },
+  {
+   "video_id": "g2M7bvy5tWQ",
+   "title": "【国産AIと好相性】知らん内にUdemyで月100万を達成させてくれた、日本が開発したAI、Sakanaが最強すぎた件【副業 AI おすすめ 在宅ワーク Muse】",
+   "url": "https://www.youtube.com/watch?v=g2M7bvy5tWQ",
+   "published": "2026-12-11T09:00:13+00:00",
+   "channel_key": "haruto",
+   "channel_name": "Haruto｜AI自動化副業ラボ",
+   "default_category": "earn",
+   "first_seen": "2026-12-11T15:42:35.563845+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "国産AI「Sakana AI」を活用し、動画や録音なしで資格試験の練習問題を作成してUdemyで販売する手法を解説している。",
+    "作成モデルと解答モデルを分けてAI同士で答え合わせをさせることで、問題の正確性や品質を担保する具体的な手順を実演している。",
+    "生成した問題をUdemy用CSV形式で出力し、ココナラやKindle等にも横展開して不労所得化を狙えると説明している。"
+   ],
+   "for_whom": "動画編集や顔出しをせず、AIで資格試験の演習問題を作成・販売して副収入を得たい人",
+   "caution": "月100万円超の収益が紹介されていますが、投稿者の主張であり公式な売上明細等の客観的証拠は示されていません。また、無料プレゼントや個別サポートを名目とした公式LINEへの登録誘導があるため注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-11T15:42:35.563845+00:00"
+  },
+  {
+   "video_id": "_1NpY_J_tsk",
+   "title": "【🔰初心者も使える ChatGPT コーデックス】これは凄い！台本も動画編集もAIにおまかせ！解説動画の作り方【専用プロンプトを無料プレゼント】",
+   "url": "https://www.youtube.com/watch?v=_1NpY_J_tsk",
+   "published": "2026-12-11T11:04:34+00:00",
+   "channel_key": "maria",
+   "channel_name": "AI副業チャンネル AIクリエーターMARIA",
+   "default_category": "earn",
+   "first_seen": "2026-12-11T15:42:35.563845+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "AI解説動画を活用してYouTube広告や海外AIツールの紹介案件、店舗PR動画などで収益化を目指せると説明している。",
+    "ChatGPTからの質問に番号などで答えるだけで台本や動画の指示文を作成できる専用プロンプトを紹介している。",
+    "作成した台本をもとにSunoやCanvaなどを組み合わせて、音声やテロップ入りの解説動画を完成させる手順を実演している。"
+   ],
+   "for_whom": "ChatGPTやAIツールを活用して解説動画の台本作成から編集まで効率化したい人",
+   "caution": "概要欄のリンクからプロンプト受け取りとともに外部の無料セミナーへ誘導されているほか、本格的な制作にはChatGPTの有料プランが推奨されています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-11T15:42:35.563845+00:00"
+  },
+  {
+   "video_id": "ENbvpK4D3yk",
+   "title": "【副業の闇】イレブンラボは3.3万円稼げました。でも今年、35万円の高額塾に入って後悔しています【副業界隈の裏について】",
+   "url": "https://www.youtube.com/watch?v=ENbvpK4D3yk",
+   "published": "2026-12-11T07:07:04+00:00",
+   "channel_key": "mira",
+   "channel_name": "AI副業の真実 (データ分析) - みら",
+   "default_category": "earn",
+   "description": "・「相場を知らない」新規狩り\n・一番この人からお金を取れる順番と方法は何か\n・充分満たされているのに、それでもなお、他人を蹴落とし続けてまだ上がろうとする\n\n目次\n0:00 僕も今年、35万の高額スクールに入って後悔しています\n1:03 あなたでもできますよビジネス\n2:59 YouTubeの稼げる情報＝薄まった後のカルピス\n4:29 卯月さんも稼ぐ系では？\n5:21 僕が本当に嫌いな人間\n6:28 じゃあ、どうしたらいいのか\n7:02 僕の好きな発信方法について\n9:02 大手は集客が強い\n\nオープンチャット「AI×ショート動画無料コミュニティ」\nhttps://line.me/ti/g2/sFZpr33j6Je0ZLeULpGuSyrtPDbCIjCZ3XrXQg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default\n\n#elevenlabs",
+   "first_seen": "2026-12-11T15:42:35.563845+00:00",
+   "status": "pending",
+   "attempts": 0
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-10T23:28:18.087474+00:00",
+   "last_ok": "2026-12-11T15:42:35.563845+00:00",
    "fail_streak": 0
   }
  }
