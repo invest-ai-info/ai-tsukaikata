@@ -1530,3 +1530,62 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   前回と同じ状態（JILPT PDF経由の部分一致のみ）。お知らせページ（note）も確認・変化なし。
   ⏸2件（ココナラ＝bot判定・Suno配信サービス＝残り候補も経路遮断/bot判定で条件未達）は規則どおり
   維持
+
+### 2026-12-11 — 見張り: 3本照合・変化0件。見張るお知らせページも確認（変化なし）
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件（`grep`で副業節全体を
+確認し確定）:
+
+1. **ココナラ出金**（`help.coconala.com`）＝2026-11-26にbot判定へ切り分け済み。規則（「bot判定は
+   以後その項目は測り直さない」）に従い測り直さなかった
+2. **Suno配信サービス**＝経路遮断の候補（`www.tunecore.co.jp`・`landr.com`・`awal.com`・
+   `believe.com`・`theorchard.com`・`artists.spotify.com`・`amuse.io`の7件）を`curl`で再測定。
+   全件変わらず`CONNECT tunnel failed, response 403`（許可リスト外）。`suno.com`は変わらず200。
+   bot判定済みの`distrokid.com`は規則どおり測り直さなかった。**「印を消す条件」は未達**のため⏸は維持
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-04〉`x-pay-before-you-earn`を
+最優先で選び、次に2番目に古い〈いずれも2026-12-05で3本並んでいた〉グループから表の並び順で
+`youtube-payout-thresholds`・`coconala-ai-automation-634-listings`を選んだ。残る1本
+〈`mercor-ai-evaluation-job-anatomy`〉は次回に回す）:**
+
+| slug | 結果 |
+|---|---|
+| `x-pay-before-you-earn` | 開けず＝bot判定（`check_numbers.py`で出典5件のうち`help.x.com`4件が
+  `HTTPError`。`curl`で確認すると`cf-mitigated: challenge`付き403＝前回〈2026-12-04〉と同じ状態。
+  残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
+| `youtube-payout-thresholds` | 変化なし（`check_numbers.py`＝出典4/4件取得・照合3個すべて一致。
+  WebFetchで「お支払い基準額」〈税務情報なし・確認$0/$10相当・お支払い方法¥1,000・お支払い¥8,000・
+  キャンセル¥1,000〉、「YouTubeパートナー収益の概要」〈ウォッチページ広告55%・Shorts45%・
+  メンバーシップ等70%・支払いサイクル当月7〜12日に確定→21〜26日に支払い〉、「YouTubeパートナー
+  プログラムの概要と参加資格」〈登録者1,000人＋総再生時間4,000時間またはShorts視聴90日1,000万回・
+  前提6項目〉を再取得し原文と全文照合し一致。「2027年2月1日よりYPPの更新を導入・2027年1月31日
+  までに最新の利用規約に同意」の予告は前回同様に残るが、しきい値の具体的な変更は今回も無し） |
+| `coconala-ai-automation-634-listings` | 開けず＝bot判定（`check_numbers.py`で出典4件のうち
+  `help.coconala.com`1件が`HTTPError`。`curl`で確認すると`cf-mitigated: challenge`付き403＝前回
+  〈2026-11-30〉と同じ状態。残る3件〈一覧ページ・JILPT PDF等〉は取得でき照合できる数字22個は
+  一致、8個〈3.9%・6.9%・10.8%・20%・25%・27.5%・84%・89%〉は記事の計算値で出典に無くて当然） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`をWebFetchで開き、新着告知6件の題名と
+経過時間を確認。「【予告】12/18から「年末年始ポイントバックキャンペーン」を開催！有料記事を
+購入すると5％戻ってきます」（4時間前）が今回新しく出ていたが、**購入者側のポイント還元**で
+クリエイターの手数料・入金条件・規約・収益化の条件には触れていないため無関係と判断した。他は
+無料メンバーシップの期間限定開設・文藝春秋とのコンテスト審査結果発表・年間ランキング発表・
+ログイン通知機能・お題企画で、いずれも無関係。
+
+`_money_watch.md`の表3行＋見張るお知らせページの行を更新済み。公式の変化は見つからず、キューへの
+追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は本日は見つからな
+かった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため補充はしない。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・
+`landr.com`・`awal.com`・`believe.com`・`theorchard.com`・`artists.spotify.com`・`amuse.io`・
+`www.tunecore.co.jp`は経路遮断、`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定の
+ままで、いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・Suno配信サービス＝残り候補も経路
+遮断で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-11 見張り3本照合・変化0件。`x-pay-before-you-earn`は経路遮断（bot判定）で前回と
+  同じ状態。`youtube-payout-thresholds`はお支払い基準額・収益分配率・参加資格を原文と全文照合し
+  一致。`coconala-ai-automation-634-listings`は手数料ページのみbot判定で前回と同じ状態（一覧・
+  JILPT PDF経由の部分一致）。お知らせページ（note）も確認・新規のポイント還元キャンペーンは
+  クリエイター向けの変化ではないため無関係と判断。⏸2件（ココナラ＝bot判定・Suno配信サービス＝
+  経路遮断候補も不変で条件未達）は規則どおり維持
