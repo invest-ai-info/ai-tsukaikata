@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-11T10:19:42.980975+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-10T22:04:55+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows . Agents that had finished don't run again Added Shift-click to select text in fullscreen mode wi…",
+      "title": "v2.1.345",
+      "uid": "f3a1cdf972ec0d25",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.345",
+      "vendor": "Anthropic"
+    },
+    {
       "first_seen": "2026-12-10T19:50:33.926725+00:00",
       "importance": "major",
       "label": "Anthropic SDK (Python)",
@@ -95,6 +107,18 @@
       "vendor": "OpenAI"
     },
     {
+      "first_seen": "2026-12-11T10:19:42.980975+00:00",
+      "importance": "minor",
+      "label": "Sakana AI Blog",
+      "published": "2026-12-10T15:00:00+00:00",
+      "source_id": "sakana-blog",
+      "summary": "",
+      "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
+      "uid": "3eb3ef76e671b5d2",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "vendor": "Sakana AI"
+    },
+    {
       "first_seen": "2026-12-10T19:50:33.926725+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -121,6 +145,34 @@
       "uid": "619a9cb05d8204cc",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "vendor": "Google DeepMind"
+    },
+    {
+      "first_seen": "2026-12-11T10:19:42.980975+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-10T12:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "summary_ja": "オーストラリアの利用者向けプライバシー情報が追加された\nアカウント管理や個人向けサービスで使われる個人情報を解説\nOpenAIのAIプログラムに関する情報が公開された",
+      "summary_source": "gemini",
+      "title": "Additional privacy information for Australian users",
+      "uid": "120a3aa13c1e1d19",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-11T10:19:42.980975+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-10T08:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "summary_ja": "AIで分子の構造を再構築する技術が開発された\nOpenAIとLigo Biosciencesが検証用のベンチマークを構築\nGPT-6.2 Astraが一部の単純な分子構造で専門家と同等の結果を出した",
+      "summary_source": "gemini",
+      "title": "Reconstructing molecular structures with AI",
+      "uid": "2d005ea410cb7921",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "vendor": "OpenAI"
     },
     {
       "first_seen": "2026-12-10T04:13:55.535521+00:00",
