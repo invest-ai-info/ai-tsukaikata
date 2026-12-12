@@ -6229,18 +6229,6 @@
       "uid": "8bd5d91041776b7e",
       "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-28T06:59:28.240897+00:00",
-      "importance": "minor",
-      "label": "Sakana AI Blog",
-      "published": "2026-09-13T15:00:00+00:00",
-      "source_id": "sakana-blog",
-      "summary": "",
-      "title": "Training 1000-layer networks without backpropagation",
-      "uid": "f809a4ca11b03a92",
-      "url": "https://sakana.ai/pc-alm/",
-      "vendor": "Sakana AI"
     }
   ]
 }

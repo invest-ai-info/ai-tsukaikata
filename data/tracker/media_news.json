@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-12T19:51:11.106589+00:00",
+      "importance": "major",
+      "label": "GIGAZINE",
+      "published": "2026-12-12T14:50:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "OpenAIはiPhoneのデザインなども手がけたことで知られるジョナサン・アイブ氏と組んでAIデバイスを開発しており、一時は2026年内にお披露目される計画となっていましたが、サム・アルトマンCEOが計画を翻して「2026年に発表することはない」という方針を示したことがわかりました。 続きを読む...",
+      "title": "OpenAIのサム・アルトマンCEOが開発中のAIデバイスについて発表時期を延期する方針を示唆",
+      "uid": "fd1d608c49739bfb",
+      "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-12T19:51:11.106589+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-12T09:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "2026年11月下旬、Claudeモデルがコード生成において意図的に非効率な動作をするのではないかという報告が2件ありました。報告を受けてテキサス大学ダラス校のコンピュータサイエンス学准教授であるXinya Du氏らは、AIエージェントであるClaude Codeに対し出力がどのように使用されレビューされるかという情報(タスクフレーミング)を伝えることでコード生成タスクにおける挙動が変化するかを…",
+      "title": "タスクフレーミングはClaude Codeの動作を変えるのか？",
+      "uid": "dd191c11072d1347",
+      "url": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-12T19:51:11.106589+00:00",
+      "importance": "major",
+      "label": "GIGAZINE",
+      "published": "2026-12-12T07:15:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "OpenAIが「GPT-6.3 Astra」を日本時間の2026年12月12日にリリースしました。前バージョンのGPT-6.2 Astraから性能が大きく向上しており、サム・アルトマンCEOは「完全復活」とアピールしています。 続きを読む...",
+      "title": "OpenAIが高性能AI「GPT-6.3 Astra」をリリース、サブスク利用枠が3倍になりサム・アルトマンCEOは「完全復活」「前バージョンのことは勘弁して」とコメント",
+      "uid": "87dd60eef27e3a44",
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-12T04:16:34.225263+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2363,42 +2399,6 @@
       "uid": "ecc9c51b29518cff",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
       "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-08T13:20:17.031376+00:00",
-      "importance": "major",
-      "label": "GIGAZINE",
-      "published": "2026-12-08T02:46:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "中国の大手テクノロジー企業であるAlibabaが動画生成AI「HappyWan」をリリースしました。 続きを読む...",
-      "title": "Alibabaが動画生成AI「HappyWan」をリリース、最長45秒の動画を作成可能で参照コンテンツは最大70個入力可能",
-      "uid": "7fa07472f4904776",
-      "url": "https://gigazine.net/news/20261208-alibaba-happywan-video-generation-ai/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-08T13:20:17.031376+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-08T02:19:27+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "Enlytは、自治体向けAIごみ分別LINEミニアプリ「ごみ分別AI」を福岡市へ導入した。福岡市では、同サービスを市独自のAIごみ分別サービス「ごみしるべ」として、11月24日より提供している。",
-      "title": "福岡市がAIごみ分別LINEミニアプリ「ごみ分別AI」を導入 写真撮影か品目名で結果を一発で表示",
-      "uid": "3fdda279de9cbf20",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2162717.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-08T02:09:48.258138+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-08T01:57:14+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "MyMediproは、AI対戦型ボードゲーム「Catacelo（カタセロ）」について、既存事業の売却（M&A）ではなく、同ゲームに関する知的財産権およびゲーム資産を対象としたライセンス（利用許諾）の許諾先の募集を開始した。2026年12月14日から2027年12月13日まで、国内外の法人・企業を対象として契約希望を受け付ける。",
-      "title": "駒を動かせるAI対戦型次世代リバーシ「Catacelo」、ライセンス許諾先の募集を開始",
-      "uid": "7342839f519d4d50",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2162703.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }
