@@ -1,6 +1,46 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-12T04:16:34.225263+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-11T19:54:56+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /pl…",
+      "title": "v2.1.346",
+      "uid": "6e20c61b901b578d",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-12T04:16:34.225263+00:00",
+      "importance": "major",
+      "label": "OpenAI News",
+      "published": "2026-12-11T19:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary_ja": "最も難しい作業向けの新主力モデルGPT-6.3 Astraを発表した。\n新モデルのGPT-6.3 Astraの提供を開始する。",
+      "summary_source": "gemini",
+      "title": "Introducing GPT‑6.3 Astra",
+      "uid": "4fcf596123629a99",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-12T04:16:34.225263+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summary_ja": "モジラがGPT-6 Cyberを使い約3週間のテストで146件の不具合を見つけた。\nエンジニアが内容を評価し修正を確認してから利用者へ届けている。",
+      "summary_source": "gemini",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "uid": "2faf4eb22a4c549b",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-11T10:19:42.980975+00:00",
       "importance": "minor",
       "label": "Claude Code",
@@ -6201,18 +6241,6 @@
       "uid": "f809a4ca11b03a92",
       "url": "https://sakana.ai/pc-alm/",
       "vendor": "Sakana AI"
-    },
-    {
-      "first_seen": "2026-09-12T22:23:20.866067+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-12T19:45:44+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Fixed read-only git commands in Bash unexpectedly asking for permission after a session had been running for a while (regression in 2.1.269)",
-      "title": "v2.1.270",
-      "uid": "faacea1d00f09334",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.270",
-      "vendor": "Anthropic"
     }
   ]
 }
