@@ -1536,3 +1536,62 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   JILPT PDF経由の部分一致）。お知らせページ（note）も確認・新規のポイント還元キャンペーンは
   クリエイター向けの変化ではないため無関係と判断。⏸2件（ココナラ＝bot判定・Suno配信サービス＝
   経路遮断候補も不変で条件未達）は規則どおり維持
+
+### 2026-12-12 — 見張り: 3本照合・変化0件。見張るお知らせページも確認（変化なし）
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **ココナラ出金**（`help.coconala.com`）＝2026-11-26にbot判定へ切り分け済み。規則に従い測り
+   直さなかった
+2. **Suno配信サービス**＝経路遮断の候補（`tunecore.co.jp`・`www.tunecore.co.jp`・`amuse.io`・
+   `landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`の
+   8件）を`curl`で再測定。`tunecore.co.jp`自体は301を返すが転送先`www.tunecore.co.jp`は変わらず
+   `CONNECT tunnel failed, response 403`、残り7件も同じ経路遮断。`suno.com`は変わらず200。
+   bot判定済みの`distrokid.com`も確認目的で測ったところ`cf-mitigated: challenge`付き403で不変
+   （規則の「bot判定は以後測り直さない」は次回から厳守する）。**「印を消す条件」は未達**のため
+   ⏸は維持
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-05〉`mercor-ai-evaluation-job-anatomy`を
+最優先で選び、次に2026-12-06で3本並んでいたグループから表の並び順で`ai-stock-images-adobe-vs-pixta`・
+`ai-writing-rate-below-the-rule-of-thumb`を選んだ。残る1本〈`a8net-minimum-payout-is-5000-not-1000`〉
+は次回に回す）:**
+
+| slug | 結果 |
+|---|---|
+| `mercor-ai-evaluation-job-anatomy` | 開けず＝経路遮断（`check_numbers.py`で`work.mercor.com`・
+  `talent.docs.mercor.com`が`URLError`。`curl`で確認すると両方とも`CONNECT tunnel failed,
+  response 403`＝前回〈2026-12-05〉と同じ状態。残る3件は取得でき、照合できる数字15個は一致、
+  14個〈$12.68等〉は記事の計算値で出典に無くて当然） |
+| `ai-stock-images-adobe-vs-pixta` | 開けず＝経路遮断（`pixta.jp`・`helpx.adobe.com`とも
+  `curl`で`CONNECT tunnel failed, response 403`＝前回〈2026-12-06〉と同じ状態。GitHubの
+  エビデンスミラー1件のみ取得・照合できる数字13個は一致） |
+| `ai-writing-rate-below-the-rule-of-thumb` | 変化なし（`check_numbers.py`で出典6/6件取得・
+  照合3個すべて一致。`crowdworks.jp/pages/guides/employee/fee`を`curl`で再取得し、料率表
+  〈10万円以下の部分20%・10万円超20万円以下の部分10%・20万円超の部分5%・タスク形式での場合
+  20%〉を記事中の表と1行ずつ目で照合し一致） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、新着7件の題名と経過時間を
+確認。「【予告】12/18から「年末年始ポイントバックキャンペーン」」は前回〈12/11〉と同じ項目
+（表示が1日前に進んだだけ）で判断も不変＝購入者側のポイント還元で無関係。新たに増えた
+「【期間限定】メンバーシップをはじめたいひとへ！note運営に直接相談できる無料メンバーシップを
+開設しました」も無料の相談枠の案内で、クリエイターの手数料・入金条件・規約・収益化の条件には
+触れていないため無関係と判断した。他は文藝春秋とのコンテスト審査結果発表・年間ランキング発表・
+ログイン通知機能・お題企画で、いずれも無関係。
+
+`_money_watch.md`の表3行＋見張るお知らせページの行を更新済み。公式の変化は見つからず、キューへの
+追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は本日は見つから
+なかった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため補充はしない。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・
+`tunecore.co.jp`（転送先）・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
+`artists.spotify.com`・`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・
+`distrokid.com`はbot判定のままで、いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・
+Suno配信サービス＝残り候補も経路遮断で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-12 見張り3本照合・変化0件。`mercor-ai-evaluation-job-anatomy`・
+  `ai-stock-images-adobe-vs-pixta`は出典の主要ページが経路遮断のままで前回と同じ状態。
+  `ai-writing-rate-below-the-rule-of-thumb`はクラウドワークスの料率表〈20%/10%/5%/タスク
+  形式20%〉を原文と全行照合し一致。お知らせページ（note）も確認・新規のメンバーシップ無料相談
+  枠はクリエイター向けの収益化の変化ではないため無関係と判断。⏸2件（ココナラ＝bot判定・
+  Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
