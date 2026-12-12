@@ -94,30 +94,7 @@
     "openrouter-xai": "2026-09-21T16:19:01+00:00",
     "sakana-blog": "2026-12-10T15:00:00+00:00"
   },
-  "pending_minor": [
-    {
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-12-11T19:54:56+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /pl…",
-      "title": "v2.1.346",
-      "uid": "6e20c61b901b578d",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
-      "vendor": "Anthropic"
-    },
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-11T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "uid": "2faf4eb22a4c549b",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "vendor": "OpenAI"
-    }
-  ],
+  "pending_minor": [],
   "uids": {
     "000097b83b5ee3bf": "2026-11-13T09:36:48.865953+00:00",
     "002073b13fb7eeeb": "2026-12-09T12:51:29.454321+00:00",
