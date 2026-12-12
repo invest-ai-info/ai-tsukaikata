@@ -53,7 +53,7 @@ tags: [副業, Threads, 楽天アフィリエイト, SNS, 料率, 稼ぎ方]
 
 <mark class="warn">違反すると、予告なしの利用停止や、紹介料の返金を求められることがあります。</mark>
 
-Threadsは、返信のやり取りが盛んなSNSです。Metaの説明では、Threadsの表示回数の50%超を返信が占めます。日本では、その傾向がより強いとされています（[Impress Watchの記事](https://www.watch.impress.co.jp/docs/news/2121668.html)・2026年7月2日）。<mark>楽天のリンクを貼ってよいのは、そのうち自分の投稿だけです。</mark>
+Threadsは、返信のやり取りが盛んなSNSです。Metaの説明では、Threadsの表示回数の50%超を返信が占めます。日本では、その傾向がより強いとされています（[Impress Watchの記事](https://www.watch.impress.co.jp/docs/news/2121668.html)・2026年7月2日）。楽天のリンクを貼ってよいのは、そのうち自分の投稿だけです。
 
 ### 2. 紹介料は売値の2〜4%で、上限もある
 

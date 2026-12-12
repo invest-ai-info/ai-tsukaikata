@@ -80,7 +80,7 @@ tags: [副業, AI動画, クラウドワークス, ココナラ, 手数料, 稼�
 <figcaption>公式の計算式どおりに引くと、手元に残るのは1本4,290円と7,800円です。</figcaption>
 </figure>
 
-クラウドワークスの受け取り額は、「（契約金額＋消費税）−（システム利用料＋消費税）」で決まります。システム利用料は、10万円以下の部分が20%です（[クラウドワークスのシステム利用料](https://crowdworks.jp/pages/guides/employee/fee)）。振込には、楽天銀行で100円、ほかの銀行で500円の手数料がかかります。
+クラウドワークスの受け取り額は、「（契約金額＋消費税）−（システム利用料＋消費税）」で決まります。システム利用料は、10万円以下の部分が20%です（[クラウドワークスのシステム利用料](https://crowdworks.jp/pages/guides/employee/fee)）。振込には、楽天銀行で100円、ほかの銀行で500円の手数料がかかります。手数料の段と、税込・税抜のどちらで読むかは、[副業の手取りを契約額から出す](/recipes/take-home-from-the-contract-amount/)で扱っています。
 
 ココナラは、販売時の手数料が税込22%です（[ココナラの販売時の手数料](https://help.coconala.com/hc/ja/articles/230180287-%E8%B2%A9%E5%A3%B2%E6%99%82%E3%81%AE%E6%89%8B%E6%95%B0%E6%96%99%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)）。
 
@@ -144,6 +144,6 @@ tags: [副業, AI動画, クラウドワークス, ココナラ, 手数料, 稼�
 - 「AI WINTER MAGIC 2026」は賞金総額150万円で、募集は2026年12月1日〜16日
 - グランプリと各部門賞は、使うAIツールを問わない
 
-案件ごとのAIの使い方の決まりは、[案件のAI利用ルールを確かめる](/recipes/job-ai-policy-check/)で扱っています。ココナラの一覧を同じやり方で数えた記事に、[自動化を売る出品634件](/tools/coconala-ai-automation-634-listings/)があります。
+案件ごとのAIの使い方の決まりは、[案件のAI利用ルールを確かめる](/recipes/job-ai-policy-check/)で扱っています。ココナラの一覧を同じやり方で数えた記事に、[自動化を売る出品634件](/tools/coconala-ai-automation-634-listings/)があります。納品した後に著作権が誰のものになるかは、[クラウドワークスの著作権は納品しても渡らない](/recipes/crowdworks-copyright-stays-with-you/)で確かめています。
 
 このシリーズの1本目は[TikTok Shopの紹介料](/tools/tiktok-shop-affiliate-reality/)、3本目は[Threadsと楽天のリンク](/tools/threads-rakuten-affiliate-reality/)です。
