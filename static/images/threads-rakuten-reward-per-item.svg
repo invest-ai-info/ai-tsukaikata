@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="256" viewBox="0 0 720 256" role="img" aria-label="3,000円の商品が楽天アフィリエイト経由で1個売れたときの紹介料を、料率ごとに3本の横棒で比べたグラフ。4%のジャンル(食品・コスメ・ファッションなど)は120円、3%(本・日用品・インテリアなど)は90円、2%(家電・パソコン・ゲームなど)は60円。下の枠には、上限が1商品1個につき1,000円・同じ人の購入から月3,000円であること、月1万円には4%の3,000円の商品で84件、月5万円には417件(1日あたり約14件)が要ること、報酬は原則として楽天キャッシュで、銀行振込には3か月続けて毎月3,001円以上が要ることが書かれている。">
+<style>
+  .bg { fill: #fbfcfd; }
+  .box { fill: #ffffff; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-accent { fill: #eaf1fc; stroke: #1a56b8; stroke-width: 1.5; }
+  .box-quiet { fill: #f2f4f6; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-bad { fill: #fdf0ef; stroke: #d92b2b; stroke-width: 1.5; }
+  .box-good { fill: #eef7f0; stroke: #1a7f37; stroke-width: 1.5; }
+  .line { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  .t-bad { fill: #b02020; font-size: 12.5px; font-weight: 700; }
+  .t-good { fill: #16682e; font-size: 12.5px; }
+  .mono { fill: #1f2328; font-size: 12.5px; font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  .t { fill: #1f2328; font-size: 13px; }
+  .t-sm { fill: #616b76; font-size: 11.5px; }
+  .t-xs { fill: #8b949e; font-size: 10.5px; }
+  .t-strong { fill: #1f2328; font-size: 13.5px; font-weight: 700; }
+  .t-accent { fill: #1a56b8; font-size: 13px; font-weight: 700; }
+  .bar-in { fill: #7aa7e0; }
+  .bar-out { fill: #1a56b8; }
+  .bar-old { fill: #c8d1da; }
+  .bar-new { fill: #1a56b8; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191d21; }
+    .box { fill: #14171a; stroke: #363c43; }
+    .box-accent { fill: #1b2735; stroke: #7ab0ff; }
+    .box-quiet { fill: #1c2126; stroke: #363c43; }
+    .box-bad { fill: #2a1a1a; stroke: #f07a7a; }
+    .box-good { fill: #16261b; stroke: #57ab68; }
+    .line { stroke: #6e7781; }
+    .t-bad { fill: #f07a7a; }
+    .t-good { fill: #57ab68; }
+    .mono { fill: #e6e9ec; }
+    .t { fill: #e6e9ec; }
+    .t-sm { fill: #9aa4ae; }
+    .t-xs { fill: #6e7781; }
+    .t-strong { fill: #e6e9ec; }
+    .t-accent { fill: #7ab0ff; }
+    .bar-in { fill: #4a72a8; }
+    .bar-out { fill: #7ab0ff; }
+    .bar-old { fill: #3a4149; }
+    .bar-new { fill: #7ab0ff; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="720" height="256"/>
+<text class="t-strong" x="18" y="26">3,000円の商品が1個売れたときの楽天の紹介料は、60〜120円</text>
+<text class="t-sm" x="18" y="46">楽天市場の料率は商品のジャンルで決まる（2〜4%）。2026年12月12日に公式ページで確認。</text>
+<text class="t" x="18" y="72">4%｜食品・コスメ・ファッションなど</text>
+<rect class="bar-new" x="298" y="57" width="300" height="20" rx="3"/>
+<text class="t-strong" x="606" y="72">120円</text>
+<text class="t" x="18" y="106">3%｜本・日用品・インテリアなど</text>
+<rect class="bar-new" x="298" y="91" width="225" height="20" rx="3"/>
+<text class="t-strong" x="531" y="106">90円</text>
+<text class="t" x="18" y="140">2%｜家電・パソコン・ゲームなど</text>
+<rect class="bar-new" x="298" y="125" width="150" height="20" rx="3"/>
+<text class="t-strong" x="456" y="140">60円</text>
+<rect class="box-accent" x="18" y="176" width="684" height="66" rx="6"/>
+<text class="t-sm" x="32" y="196">上限：1商品1個の売上につき1,000円。同じ人の購入からは月3,000円まで。</text>
+<text class="t-sm" x="32" y="214">月1万円には、4%の3,000円の商品で84件。月5万円には417件（1日あたり約14件）。</text>
+<text class="t-sm" x="32" y="232">報酬は原則として楽天キャッシュ。銀行振込には、3か月続けて毎月3,001円以上が要る。</text>
+</svg>

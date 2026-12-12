@@ -49400,6 +49400,306 @@ def skima_ai_hit_and_miss_chart() -> None:
     )
 
 
+def _flow_boxes(filename: str, title: str, subtitle: str, boxes, notes, alt: str) -> None:
+    """上から下へ流れる箱の図。boxes は (箱のclass, 太字の行, 小さい行) の並び。"""
+    x, w, box_h, gap = 18, 684, 54, 26
+    parts = [
+        f'<text class="t-strong" x="18" y="26">{_esc(title)}</text>\n',
+        f'<text class="t-sm" x="18" y="46">{_esc(subtitle)}</text>\n',
+    ]
+    y = 64
+    for index, (klass, head, sub) in enumerate(boxes):
+        parts.append(f'<rect class="{klass}" x="{x}" y="{y}" width="{w}" height="{box_h}" rx="6"/>\n')
+        parts.append(f'<text class="t-strong" x="{x + 14}" y="{y + 22}">{_esc(head)}</text>\n')
+        parts.append(f'<text class="t-sm" x="{x + 14}" y="{y + 42}">{_esc(sub)}</text>\n')
+        y += box_h
+        if index < len(boxes) - 1:
+            cx = WIDTH // 2
+            parts.append(f'<path class="line" d="M{cx} {y + 4} L{cx} {y + gap - 4}"/>\n')
+            parts.append(
+                f'<path class="line" d="M{cx - 5} {y + gap - 10} L{cx} {y + gap - 4} L{cx + 5} {y + gap - 10}"/>\n'
+            )
+            y += gap
+    y += 22
+    for note in notes:
+        parts.append(f'<text class="t-xs" x="18" y="{y}">{_esc(note)}</text>\n')
+        y += 16
+    (OUT / filename).write_text(_svg(y + 4, alt, "".join(parts)), encoding="utf-8", newline="\n")
+
+
+def _value_bars(filename: str, title: str, subtitle: str, rows, scale_max: float, notes, alt: str,
+                label_w: int = 300, max_bar_w: int = 280, row_h: int = 34) -> None:
+    """横棒グラフ。rows は (ラベル, 値, 値の表示, 棒のclass) の並び。None の行は区切りの余白。"""
+    bar_x = 18 + label_w
+    parts = [
+        f'<text class="t-strong" x="18" y="26">{_esc(title)}</text>\n',
+        f'<text class="t-sm" x="18" y="46">{_esc(subtitle)}</text>\n',
+    ]
+    y = 72
+    for row in rows:
+        if row is None:
+            y += 10
+            continue
+        label, value, shown, klass = row
+        parts.append(f'<text class="t" x="18" y="{y}">{_esc(label)}</text>\n')
+        w = max(2, round(max_bar_w * value / scale_max))
+        parts.append(f'<rect class="{klass}" x="{bar_x}" y="{y - 15}" width="{w}" height="20" rx="3"/>\n')
+        parts.append(f'<text class="t-strong" x="{bar_x + w + 8}" y="{y}">{_esc(shown)}</text>\n')
+        y += row_h
+    y += 2
+    if notes:
+        box_h = 18 * len(notes) + 12
+        parts.append(f'<rect class="box-accent" x="18" y="{y}" width="684" height="{box_h}" rx="6"/>\n')
+        ty = y + 20
+        for note in notes:
+            parts.append(f'<text class="t-sm" x="32" y="{ty}">{_esc(note)}</text>\n')
+            ty += 18
+        y += box_h
+    (OUT / filename).write_text(_svg(y + 14, alt, "".join(parts)), encoding="utf-8", newline="\n")
+
+
+def tiktok_shop_money_flow_chart() -> None:
+    """TikTok Shop のお金が、買う人からクリエイターに届くまで(2026-12-12確認)。
+
+    70%以上＝TikTok Newsroom の日本1周年の発表(2026-12-12確認)。販売手数料7〜12%＝TaTap の解説
+    (TikTok Shop Academy を出典に挙げている)。推奨率の例10〜15%と引き下げの30日＝コマースピック。
+    ⚠️ 参加条件と支払いの時期は公式ページで確かめられなかった＝図の中で言い切らない。
+    """
+    _flow_boxes(
+        "tiktok-shop-money-flow.svg",
+        "TikTok Shopの紹介料は売れた分だけ。率はセラーが商品ごとに決める",
+        "買う人が払ったお金が、クリエイターに届くまで（2026年12月12日に確認）",
+        [
+            ("box", "① 見た人が、動画やLIVEの商品リンクから買う",
+             "日本では初年度の流通総額の70%以上が、動画やLIVEなどを起点にした購入だった"),
+            ("box", "② 代金はセラー（売り手）へ。セラーはTikTokに販売手数料を払う",
+             "販売手数料は商品カテゴリ別に7〜12%（解説記事による。2026年11月時点）"),
+            ("box-accent", "③ セラーが決めた率で、紹介料がクリエイターに付く",
+             "率は商品ごとにセラーが設定する。カテゴリの推奨率の例は10〜15%"),
+            ("box-quiet", "④ 売れなければ0円",
+             "再生が多くても、紹介料は売れた分にしか付かない。率の引き下げは30日後から"),
+        ],
+        [
+            "出典：TikTok Newsroom（日本1周年の発表）、TaTap、コマースピック。",
+            "参加の条件と支払いの時期は、公式のページでは確かめられなかった。",
+        ],
+        alt=(
+            "TikTok Shopのお金の流れを上から下へ4つの箱で示した図。"
+            "1つ目＝見た人が動画やLIVEの商品リンクから買う。日本では初年度の流通総額の70%以上が動画やLIVEなどを起点にした購入だった。"
+            "2つ目＝代金はセラーへ渡り、セラーはTikTokに商品カテゴリ別7〜12%の販売手数料を払う(解説記事による)。"
+            "3つ目＝セラーが商品ごとに決めた率で紹介料がクリエイターに付く。カテゴリの推奨率の例は10〜15%。"
+            "4つ目＝売れなければ0円。再生が多くても紹介料は売れた分にしか付かず、率の引き下げは30日後から適用される。"
+            "下に、参加の条件と支払いの時期は公式のページでは確かめられなかったと注記がある。"
+        ),
+    )
+
+
+def tiktok_shop_sales_needed_chart() -> None:
+    """紹介料を月1万・3万・5万円受け取るのに要る、自分の動画経由の売上(率10%と15%で計算)。
+
+    率は「カテゴリーごとの推奨率（例：10～15%）」(コマースピック・2026-12-12確認)。
+    返品で取り消される分・税・道具代は含まない。
+    """
+    rows = []
+    for target in (10000, 30000, 50000):
+        for rate in (15, 10):
+            need = target * 100 / rate
+            man = need / 10000
+            shown = f"{man:.0f}万円" if abs(man - round(man)) < 1e-9 else f"約{man:.1f}万円"
+            klass = "bar-in" if rate == 15 else "bar-out"
+            rows.append((f"月{target // 10000}万円・紹介料率{rate}%", need, shown, klass))
+        rows.append(None)
+    rows.pop()
+    _value_bars(
+        "tiktok-shop-sales-needed.svg",
+        "紹介料を月1万円受け取るには、自分の動画経由で月6.7万〜10万円売れる必要がある",
+        "紹介料率10%と15%で計算。返品で取り消される分と、税・道具代は引いていない。",
+        rows,
+        500000,
+        [
+            "紹介料率はセラーが商品ごとに決める。10〜15%はカテゴリの推奨率の例。",
+            "出典：コマースピック「TikTok Shopアフィリエイト」の解説（2026年12月12日に確認）。",
+        ],
+        alt=(
+            "紹介料を月にいくら受け取るかごとに、自分の動画経由で必要な売上を横棒で比べたグラフ。"
+            "月1万円なら、紹介料率15%で約6.7万円、10%で10万円。"
+            "月3万円なら、15%で20万円、10%で30万円。"
+            "月5万円なら、15%で約33.3万円、10%で50万円。"
+            "返品で取り消される分と税・道具代は引いていない。紹介料率はセラーが商品ごとに決め、10〜15%はカテゴリの推奨率の例。"
+        ),
+        label_w=230,
+        max_bar_w=330,
+    )
+
+
+def ai_video_client_price_points_chart() -> None:
+    """AI動画の受託で、公開の募集と出品に見えた値段を並べる(2026-12-12閲覧)。
+
+    クラウドワークス＝募集 13199653(30秒程度・5,000円前後・テスト1,000円)、13244156(約60秒・3,000〜5,000円・
+    テスト500円)、13505923(テスト300円)。ココナラ＝「AI CM動画」検索1ページ目60件のうち、題に「AI」と
+    「動画/CM/広告/PR」があり「教」が無い17件の表示価格(docs/evidence/_raw/ai-video-client-work-price/)。
+    """
+    old, new = "bar-old", "bar-new"
+    rows = [
+        ("募集｜採用前のテスト発注", 1000, "300〜1,000円", old),
+        ("募集｜約60秒のAI人物の広告動画", 5000, "3,000〜5,000円（税抜）", old),
+        ("募集｜30秒程度のSNS広告動画", 5000, "5,000円前後（税抜）", old),
+        None,
+        ("出品｜17件のうち最も安い価格", 5000, "5,000円（4件）", new),
+        ("出品｜17件の価格の中央値", 10000, "10,000円", new),
+        ("出品｜17件のうち最も高い価格", 40000, "40,000円", new),
+    ]
+    _value_bars(
+        "ai-video-client-price-points.svg",
+        "AI動画の受託で見えた値段は、1本5,000〜10,000円が多かった",
+        "灰色＝クラウドワークスの募集が示した報酬。青＝ココナラの出品の表示価格。",
+        rows,
+        40000,
+        [
+            "募集は2026年5〜10月に掲載された3件（12月12日に閲覧）。",
+            "出品はココナラ「AI CM動画」検索の1ページ目60件のうち、AIで動画を作る17件。",
+            "表示価格はオプションを足す前の値段。評価が付いていたのは17件中4件。",
+        ],
+        alt=(
+            "AI動画の受託で公開されていた値段を横棒で並べたグラフ。"
+            "クラウドワークスの募集では、採用前のテスト発注が300〜1,000円、約60秒のAI人物の広告動画が1本3,000〜5,000円(税抜)、"
+            "30秒程度のSNS広告動画が1本5,000円前後(税抜)。"
+            "ココナラの「AI CM動画」検索1ページ目60件のうちAIで動画を作る17件では、表示価格の最安が5,000円(4件)、"
+            "中央値が10,000円、最高が40,000円。評価が付いていたのは17件中4件。2026年12月12日に閲覧。"
+        ),
+        label_w=250,
+        max_bar_w=280,
+    )
+
+
+def ai_video_client_take_home_chart() -> None:
+    """1本の値段から手数料を引いた受け取り額(公式の式・2026-12-12確認)。
+
+    クラウドワークス＝（契約金額+消費税）-（システム利用料+消費税）。5,000円(税抜)→5,500円-1,210円=4,290円。
+    ココナラ＝販売金額-販売金額×0.2×1.1。10,000円→7,800円。振込手数料は別。
+    """
+    scale = 400 / 11000
+    bar_x = 18
+    parts = [
+        '<text class="t-strong" x="18" y="26">手数料を引くと、手元に残るのは1本4,290円と7,800円</text>\n',
+        '<text class="t-sm" x="18" y="46">各社の公式の計算式どおりに引いた額。振込手数料と道具代は、まだ引いていない。</text>\n',
+    ]
+    rows = [
+        ("クラウドワークス｜契約金額5,000円（税抜）の仕事", 4290, 1210,
+         "受け取り4,290円", "システム利用料1,210円（税込）"),
+        ("ココナラ｜10,000円の出品が1件売れた", 7800, 2200,
+         "受け取り7,800円", "販売手数料2,200円（22%）"),
+    ]
+    y = 76
+    for label, keep, fee, keep_text, fee_text in rows:
+        parts.append(f'<text class="t" x="18" y="{y}">{_esc(label)}</text>\n')
+        bar_y = y + 10
+        keep_w = round(keep * scale)
+        fee_w = round(fee * scale)
+        parts.append(f'<rect class="bar-new" x="{bar_x}" y="{bar_y}" width="{keep_w}" height="22" rx="3"/>\n')
+        parts.append(
+            f'<rect class="bar-old" x="{bar_x + keep_w + 2}" y="{bar_y}" width="{fee_w}" height="22" rx="3"/>\n'
+        )
+        parts.append(
+            f'<text class="t-strong" x="{bar_x + keep_w + fee_w + 12}" y="{bar_y + 16}">{_esc(keep_text)}</text>\n'
+        )
+        parts.append(f'<text class="t-sm" x="18" y="{bar_y + 42}">{_esc("灰色＝" + fee_text)}</text>\n')
+        y = bar_y + 72
+    notes = [
+        "月1万円の受け取りには、クラウドワークスで3本、ココナラで2本。",
+        "月5万円の受け取りには、クラウドワークスで12本、ココナラで7本。",
+        "出典：クラウドワークス「システム利用料」、ココナラ「販売時の手数料」（2026年12月12日に確認）。",
+    ]
+    box_h = 18 * len(notes) + 12
+    parts.append(f'<rect class="box-accent" x="18" y="{y - 14}" width="684" height="{box_h}" rx="6"/>\n')
+    ty = y + 6
+    for note in notes:
+        parts.append(f'<text class="t-sm" x="32" y="{ty}">{_esc(note)}</text>\n')
+        ty += 18
+    alt = (
+        "1本の値段から手数料を引いた受け取り額を、2本の積み上げ横棒で示した図。"
+        "クラウドワークスで契約金額5,000円(税抜)の仕事は、消費税込み5,500円からシステム利用料1,210円(税込)を引いて受け取り4,290円。"
+        "ココナラで10,000円の出品が1件売れると、販売手数料2,200円(22%)を引いて受け取り7,800円。"
+        "下の枠には、月1万円の受け取りにはクラウドワークスで3本・ココナラで2本、月5万円には12本・7本が要ると書かれている。"
+        "振込手数料と道具代はまだ引いていない。"
+    )
+    (OUT / "ai-video-client-take-home.svg").write_text(
+        _svg(y - 14 + box_h + 14, alt, "".join(parts)), encoding="utf-8", newline="\n"
+    )
+
+
+def threads_rakuten_reward_chart() -> None:
+    """3,000円の商品が1個売れたときの楽天の紹介料を、料率ごとに並べる(2026-12-12確認)。
+
+    料率と上限は affiliate.rakuten.co.jp/guides/rate/ のとおり。件数は 50,000÷120 などの計算。
+    """
+    rows = [
+        ("4%｜食品・コスメ・ファッションなど", 120, "120円", "bar-new"),
+        ("3%｜本・日用品・インテリアなど", 90, "90円", "bar-new"),
+        ("2%｜家電・パソコン・ゲームなど", 60, "60円", "bar-new"),
+    ]
+    _value_bars(
+        "threads-rakuten-reward-per-item.svg",
+        "3,000円の商品が1個売れたときの楽天の紹介料は、60〜120円",
+        "楽天市場の料率は商品のジャンルで決まる（2〜4%）。2026年12月12日に公式ページで確認。",
+        rows,
+        120,
+        [
+            "上限：1商品1個の売上につき1,000円。同じ人の購入からは月3,000円まで。",
+            "月1万円には、4%の3,000円の商品で84件。月5万円には417件（1日あたり約14件）。",
+            "報酬は原則として楽天キャッシュ。銀行振込には、3か月続けて毎月3,001円以上が要る。",
+        ],
+        alt=(
+            "3,000円の商品が楽天アフィリエイト経由で1個売れたときの紹介料を、料率ごとに3本の横棒で比べたグラフ。"
+            "4%のジャンル(食品・コスメ・ファッションなど)は120円、3%(本・日用品・インテリアなど)は90円、"
+            "2%(家電・パソコン・ゲームなど)は60円。"
+            "下の枠には、上限が1商品1個につき1,000円・同じ人の購入から月3,000円であること、"
+            "月1万円には4%の3,000円の商品で84件、月5万円には417件(1日あたり約14件)が要ること、"
+            "報酬は原則として楽天キャッシュで、銀行振込には3か月続けて毎月3,001円以上が要ることが書かれている。"
+        ),
+        label_w=280,
+        max_bar_w=300,
+    )
+
+
+def jao_affiliate_income_chart() -> None:
+    """日本アフィリエイト協議会(JAO)の市場調査で、月の収入の分布がどう動いたか。
+
+    2021・2023・2025年の調査の「月1,000円未満」と「月3万円以上」。2025年調査は2026-06-23発表
+    (ドリームニュース掲載のリリース・2026-12-12確認)。
+    """
+    rows = []
+    for year, low, high in ((2021, 68.6, 8.7), (2023, 66.2, 9.4), (2025, 52.5, 12.4)):
+        rows.append((f"{year}年｜月1,000円未満", low, f"{low}%", "bar-old"))
+        rows.append((f"{year}年｜月3万円以上", high, f"{high}%", "bar-new"))
+        rows.append(None)
+    rows.pop()
+    _value_bars(
+        "jao-affiliate-income-2021-2025.svg",
+        "アフィリエイトをしている人の52.5%は、収入が月1,000円未満（2025年の調査）",
+        "アフィリエイトサイト運営者（アフィリエイター、ブロガー、インフルエンサーなど）への調査。",
+        rows,
+        100,
+        [
+            "2025年の調査は2025年12月1〜4日・1,000名。SNSだけで運営している人を分けた数字は、発表に無い。",
+            "出典：日本アフィリエイト協議会「アフィリエイト市場調査2025」（2026年6月23日発表）。",
+        ],
+        alt=(
+            "日本アフィリエイト協議会の調査で、アフィリエイトの月の収入が1,000円未満の人と3万円以上の人の割合を、"
+            "調査の年ごとに横棒で比べたグラフ。"
+            "2021年は月1,000円未満68.6%・月3万円以上8.7%。2023年は66.2%と9.4%。2025年は52.5%と12.4%。"
+            "2025年の調査は2025年12月1〜4日に、アフィリエイター・ブロガー・インフルエンサーなどのアフィリエイトサイト運営者1,000名を対象に行われた。SNSだけで運営している人を分けた数字は発表に無い。"
+        ),
+        label_w=220,
+        max_bar_w=360,
+        row_h=30,
+    )
+
+
 if __name__ == "__main__":
-    skima_fee_rate_compare_chart()
-    skima_ai_hit_and_miss_chart()
+    tiktok_shop_money_flow_chart()
+    tiktok_shop_sales_needed_chart()
+    ai_video_client_price_points_chart()
+    ai_video_client_take_home_chart()
+    threads_rakuten_reward_chart()
+    jao_affiliate_income_chart()

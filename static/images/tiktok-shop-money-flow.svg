@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="416" viewBox="0 0 720 416" role="img" aria-label="TikTok Shopのお金の流れを上から下へ4つの箱で示した図。1つ目＝見た人が動画やLIVEの商品リンクから買う。日本では初年度の流通総額の70%以上が動画やLIVEなどを起点にした購入だった。2つ目＝代金はセラーへ渡り、セラーはTikTokに商品カテゴリ別7〜12%の販売手数料を払う(解説記事による)。3つ目＝セラーが商品ごとに決めた率で紹介料がクリエイターに付く。カテゴリの推奨率の例は10〜15%。4つ目＝売れなければ0円。再生が多くても紹介料は売れた分にしか付かず、率の引き下げは30日後から適用される。下に、参加の条件と支払いの時期は公式のページでは確かめられなかったと注記がある。">
+<style>
+  .bg { fill: #fbfcfd; }
+  .box { fill: #ffffff; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-accent { fill: #eaf1fc; stroke: #1a56b8; stroke-width: 1.5; }
+  .box-quiet { fill: #f2f4f6; stroke: #d5dae0; stroke-width: 1.5; }
+  .box-bad { fill: #fdf0ef; stroke: #d92b2b; stroke-width: 1.5; }
+  .box-good { fill: #eef7f0; stroke: #1a7f37; stroke-width: 1.5; }
+  .line { stroke: #8b949e; stroke-width: 1.6; fill: none; }
+  .t-bad { fill: #b02020; font-size: 12.5px; font-weight: 700; }
+  .t-good { fill: #16682e; font-size: 12.5px; }
+  .mono { fill: #1f2328; font-size: 12.5px; font-family: Consolas, "SFMono-Regular", Menlo, monospace; }
+  .t { fill: #1f2328; font-size: 13px; }
+  .t-sm { fill: #616b76; font-size: 11.5px; }
+  .t-xs { fill: #8b949e; font-size: 10.5px; }
+  .t-strong { fill: #1f2328; font-size: 13.5px; font-weight: 700; }
+  .t-accent { fill: #1a56b8; font-size: 13px; font-weight: 700; }
+  .bar-in { fill: #7aa7e0; }
+  .bar-out { fill: #1a56b8; }
+  .bar-old { fill: #c8d1da; }
+  .bar-new { fill: #1a56b8; }
+  @media (prefers-color-scheme: dark) {
+    .bg { fill: #191d21; }
+    .box { fill: #14171a; stroke: #363c43; }
+    .box-accent { fill: #1b2735; stroke: #7ab0ff; }
+    .box-quiet { fill: #1c2126; stroke: #363c43; }
+    .box-bad { fill: #2a1a1a; stroke: #f07a7a; }
+    .box-good { fill: #16261b; stroke: #57ab68; }
+    .line { stroke: #6e7781; }
+    .t-bad { fill: #f07a7a; }
+    .t-good { fill: #57ab68; }
+    .mono { fill: #e6e9ec; }
+    .t { fill: #e6e9ec; }
+    .t-sm { fill: #9aa4ae; }
+    .t-xs { fill: #6e7781; }
+    .t-strong { fill: #e6e9ec; }
+    .t-accent { fill: #7ab0ff; }
+    .bar-in { fill: #4a72a8; }
+    .bar-out { fill: #7ab0ff; }
+    .bar-old { fill: #3a4149; }
+    .bar-new { fill: #7ab0ff; }
+  }
+</style>
+<rect class="bg" x="0" y="0" width="720" height="416"/>
+<text class="t-strong" x="18" y="26">TikTok Shopの紹介料は売れた分だけ。率はセラーが商品ごとに決める</text>
+<text class="t-sm" x="18" y="46">買う人が払ったお金が、クリエイターに届くまで（2026年12月12日に確認）</text>
+<rect class="box" x="18" y="64" width="684" height="54" rx="6"/>
+<text class="t-strong" x="32" y="86">① 見た人が、動画やLIVEの商品リンクから買う</text>
+<text class="t-sm" x="32" y="106">日本では初年度の流通総額の70%以上が、動画やLIVEなどを起点にした購入だった</text>
+<path class="line" d="M360 122 L360 140"/>
+<path class="line" d="M355 134 L360 140 L365 134"/>
+<rect class="box" x="18" y="144" width="684" height="54" rx="6"/>
+<text class="t-strong" x="32" y="166">② 代金はセラー（売り手）へ。セラーはTikTokに販売手数料を払う</text>
+<text class="t-sm" x="32" y="186">販売手数料は商品カテゴリ別に7〜12%（解説記事による。2026年11月時点）</text>
+<path class="line" d="M360 202 L360 220"/>
+<path class="line" d="M355 214 L360 220 L365 214"/>
+<rect class="box-accent" x="18" y="224" width="684" height="54" rx="6"/>
+<text class="t-strong" x="32" y="246">③ セラーが決めた率で、紹介料がクリエイターに付く</text>
+<text class="t-sm" x="32" y="266">率は商品ごとにセラーが設定する。カテゴリの推奨率の例は10〜15%</text>
+<path class="line" d="M360 282 L360 300"/>
+<path class="line" d="M355 294 L360 300 L365 294"/>
+<rect class="box-quiet" x="18" y="304" width="684" height="54" rx="6"/>
+<text class="t-strong" x="32" y="326">④ 売れなければ0円</text>
+<text class="t-sm" x="32" y="346">再生が多くても、紹介料は売れた分にしか付かない。率の引き下げは30日後から</text>
+<text class="t-xs" x="18" y="380">出典：TikTok Newsroom（日本1周年の発表）、TaTap、コマースピック。</text>
+<text class="t-xs" x="18" y="396">参加の条件と支払いの時期は、公式のページでは確かめられなかった。</text>
+</svg>
