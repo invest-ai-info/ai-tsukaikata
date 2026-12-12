@@ -46,6 +46,28 @@
 
 ## 記録
 
+### 2026-12-12 21:00（副業枠の回）
+- 公開: 0本（題材なし）
+- `git fetch origin`→HEADが`origin/main`（`bd1d61ce`）と同じコミットを指す**detached HEAD**だった。
+  `git checkout -B main origin/main`でローカルの`main`ブランチを作り直して開始（取り直しは不要だった）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」を読んだ
+- 「### 副業」節（1375〜2356行）を確認。未処理（`- [ ]`）は前回と同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件
+- Suno（配信サービス）項目は、印を消す条件が「14社のうち1社でも許可リストに入るか」なので
+  自分で`curl -sS -o /dev/null -w "%{http_code}"`で14社を再測定した。結果＝`suno.com`のみ200、
+  `distrokid.com`は直接403応答（`cf-mitigated: challenge`ヘッダ確認＝bot判定、前回と同じ）、
+  残り12社（amuse.io・landr.com・awal.com・believedigital.com・bigup.style・
+  open.spotify.com/artists・orchardmusic.com・www.tunecore.co.jp 等）は全部
+  `CONNECT tunnel failed, response 403`＝経路遮断のまま。**変化なし。**
+- ココナラ出金項目は「bot判定確定・以後測り直さない」運用のため今回も測り直していない
+- 【変化】項目は無し。`content/_money_watch.md`を確認＝本日15:30時点の「見張る記事」は
+  全件「変化なし」または「開けず」（前回と同じ状態）、「見張るお知らせページ」のnote公式ブログも
+  「変化なし」で、新規キュー追加は無い
+- 実測: なし（題材なし）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性の
+  問題でどちらも着手できない夜はこれが正常（2026-12-10からの連続。Suno項目は本日改めて
+  自分で再測定したが14社とも状況は変わらなかった）
+
 ### 2026-12-11 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADはorigin/mainと同じコミット（`7c99d915`）だった（取り直し不要）
