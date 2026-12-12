@@ -2788,11 +2788,21 @@
    "channel_key": "shizuma",
    "channel_name": "ガチ検証｜シズマ",
    "default_category": "earn",
-   "description": "１２月は毎週金曜日21:00~22:00雑談配信となっております。\nアーカイブ全て残す予定です\n\nマシュマロ作りました\n※配信や動画内で使用させていただく場合がございます。\nhttps://marshmallow-qa.com/ez343gds1mz8715?t=iewzLF&utm_medium=url_text&utm_source=promotion",
    "first_seen": "2026-12-11T15:42:35.563845+00:00",
-   "status": "pending",
+   "status": "done",
    "attempts": 1,
-   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact"
+   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact",
+   "category": "earn",
+   "summary": [
+    "過去に投稿した副業検証動画の反響や、AIを活用した動画制作の裏話について語っている。",
+    "動画の音質を向上させるため、AudacityやAdobe Podcastなどのツールを用いて音声処理を行っていると説明している。",
+    "所持金1万円から副業を始めていくら稼げるかを毎日生配信で検証する今後の企画案について視聴者と議論している。"
+   ],
+   "for_whom": "AI副業検証チャンネルの制作裏話や今後の配信企画に興味がある人",
+   "caution": "配信内で言及されているSNS等の自動化ツール運用には、各プラットフォームの規約違反となるリスクがある点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-12T09:53:48.525171+00:00"
   },
   {
    "video_id": "kmR9vGVxnek",
@@ -2871,75 +2881,131 @@
    "channel_key": "mira",
    "channel_name": "AI副業の真実 (データ分析) - みら",
    "default_category": "earn",
-   "description": "・「相場を知らない」新規狩り\n・一番この人からお金を取れる順番と方法は何か\n・充分満たされているのに、それでもなお、他人を蹴落とし続けてまだ上がろうとする\n\n目次\n0:00 僕も今年、35万の高額スクールに入って後悔しています\n1:03 あなたでもできますよビジネス\n2:59 YouTubeの稼げる情報＝薄まった後のカルピス\n4:29 卯月さんも稼ぐ系では？\n5:21 僕が本当に嫌いな人間\n6:28 じゃあ、どうしたらいいのか\n7:02 僕の好きな発信方法について\n9:02 大手は集客が強い\n\nオープンチャット「AI×ショート動画無料コミュニティ」\nhttps://line.me/ti/g2/sFZpr33j6Je0ZLeULpGuSyrtPDbCIjCZ3XrXQg?utm_source=invitation&utm_medium=link_copy&utm_campaign=default\n\n#elevenlabs",
    "first_seen": "2026-12-11T15:42:35.563845+00:00",
-   "status": "pending",
-   "attempts": 0
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "副業ビジネスは「誰でもできる」と見せて集客するが、実際に大きく勝てるのは1割程度であると自身のスクール被害経験を交えて述べている。",
+    "YouTubeで拡散された稼げる情報は一気に飽和して薄まるため、発信を鵜呑みにせず自力で穴場を見つける姿勢が重要だと主張している。",
+    "副業で発信する際は、トレンドを追うだけでなく自身が90点を出せる得意領域で少数の濃いファンを作るスタイルを推奨している。"
+   ],
+   "for_whom": "ネットの副業情報や高額スクールに疑問を感じている人",
+   "caution": "動画内で自身のツール収益画面を紹介しているほか、概要欄のLINEオープンチャットへの参加を促している点にご注意ください。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-12T09:53:48.525171+00:00"
+  },
+  {
+   "video_id": "lGznJUvgKmo",
+   "title": "noteが1円も売れない人の共通点｜有料noteを生添削で全部直す",
+   "url": "https://www.youtube.com/watch?v=lGznJUvgKmo",
+   "published": "2026-12-12T08:00:11+00:00",
+   "channel_key": "uto",
+   "channel_name": "うと-在宅スキルアップの講座",
+   "default_category": "earn",
+   "first_seen": "2026-12-12T09:53:48.525171+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "AI丸投げの文章は単調なリズムや曖昧な表現になりやすく、読者に違和感を与えて離脱される原因になると投稿者は説明している。",
+    "売れる有料noteにするため、無料部分でターゲットの悩みや購入後の未来を明確にし、目次を設置することが重要だと解説している。",
+    "ChatGPTを活用して売れているnoteの構成を分析し、タイトルやプロフィールで提供価値を具体的に言い切る修正法を紹介している。"
+   ],
+   "for_whom": "AIを使って有料noteを作成・販売し、収益化を目指している人。",
+   "caution": "概要欄で特典付きの公式LINEへの登録誘導が行われています。また、動画内で示される売上実績は投稿者や特定の受講者の主張であり、成果には個人差があります。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-12T09:53:48.525171+00:00"
+  },
+  {
+   "video_id": "Y5j_E1g_5r8",
+   "title": "GPT-6.3 Astra: How I’d Make Money With It",
+   "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
+   "published": "2026-12-12T04:20:30+00:00",
+   "channel_key": "greg-isenberg",
+   "channel_name": "Greg Isenberg",
+   "default_category": "earn",
+   "first_seen": "2026-12-12T09:53:48.525171+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "Alex Finn氏はGPT-6.3 Astraが自律的にアートやゲームを構築するセンスを持ち、使用枠も大幅に広がったと説明している。",
+    "一方的に指示するのではなく質問を重ねて壁打ちするプロンプト手法や、タスクを長時間自律実行するPersistentモードを紹介している。",
+    "架空の飲料ブランドや3D座席予約の事業例を挙げ、映画などAIを敬遠する業界に参入することで優位に立てると主張している。"
+   ],
+   "for_whom": "最新AIを活用した新規事業やプロダクト開発、マネタイズに関心がある人",
+   "caution": "動画内で「1,000万ドル規模のビジネス」などの事例が紹介されているが、出演者によるアイデア生成や検証シミュレーションであり、実際の売上実績や収益を保証するものではない点に留意が必要。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-12T09:53:48.525171+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-11T15:42:35.563845+00:00",
+   "last_ok": "2026-12-12T09:53:48.525171+00:00",
    "fail_streak": 0
   }
  }
