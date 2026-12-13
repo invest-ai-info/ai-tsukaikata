@@ -1551,3 +1551,74 @@ Suno配信サービス＝残り候補も経路遮断で条件未達）は規則�
   形式20%〉を原文と全行照合し一致。お知らせページ（note）も確認・新規のメンバーシップ無料相談
   枠はクリエイター向けの収益化の変化ではないため無関係と判断。⏸2件（ココナラ＝bot判定・
   Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
+
+### 2026-12-13 — 見張り: 3本照合・変化0件。改稿キューへ1件（図のalt不整合）
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **ココナラ出金**（`help.coconala.com`）＝2026-11-26にbot判定へ切り分け済み。規則（「bot判定は
+   以後その項目は測り直さない」）に従い測り直さなかった
+2. **Suno配信サービス**＝経路遮断の候補（`tunecore.co.jp`・`www.tunecore.co.jp`・`amuse.io`・
+   `landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`の
+   8件）を`curl`で再測定。`tunecore.co.jp`自体は301を返すが転送先`www.tunecore.co.jp`は変わらず
+   `CONNECT tunnel failed, response 403`、残り7件も同じ経路遮断。`suno.com`は変わらず200。
+   bot判定済みの`distrokid.com`は規則どおり測り直さなかった。**「印を消す条件」は未達**のため
+   ⏸は維持
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-06〉
+`a8net-minimum-payout-is-5000-not-1000`を最優先で選び、次に2026-12-07で3本並んでいたグループから
+表の並び順で`ai-novel-narou-vs-kakuyomu-disclosure`・`gpts-creation-deadline-moved-to-october`を
+選んだ。残る1本〈`gpts-retirement-check-the-source`〉は次回に回す）:**
+
+| slug | 結果 |
+|---|---|
+| `a8net-minimum-payout-is-5000-not-1000` | 変化なし（`check_numbers.py`＝出典6/6件取得・照合できる
+  数字0個〈AIの実測記事のため〉。`curl`で5ページ（審査有無・振込手数料・振込日・支払方式・補足）を
+  再取得し、支払方式3種類〈5,000円支払方式（新規会員登録時の初期設定）・1,000円支払方式・
+  キャリーオーバー方式〉、振込日「翌々月15日（金融機関休日は翌営業日）」、振込手数料〈ゆうちょ
+  銀行一律66円・他行3万円未満495円/3万円以上660円〉、入会時の審査なし（提携審査は別）を原文と
+  全文照合し一致。⚠️ **公式の変化ではないが記事側の不整合を発見**＝図のaltが「翌月15日」、本文は
+  正しく「翌々月15日」。改稿キューへ1行足した（下記）） |
+| `ai-novel-narou-vs-kakuyomu-disclosure` | 変化なし（`check_numbers.py`＝出典2/2件取得・照合1個
+  一致。`syosetu.com/site/ai/`を`curl`で再取得し「AI直接使用」「AI間接利用」「AI補助的利用」
+  「AI不使用」の4区分の定義文・「作者による加筆・修正が一切ない…投稿は禁止」の条文を原文と全文
+  照合し一致。`kakuyomu.jp/info/entry/geneai_tag`も再取得し「AI本文利用」「AI本文一部利用」
+  「AI補助利用」のタグ推奨文言を照合し一致・`dateModified: 2025-11-20`で更新なし） |
+| `gpts-creation-deadline-moved-to-october` | 変化なし（`check_numbers.py`＝出典3/3件取得・照合
+  できる数字0個〈AIの実測記事のため〉。`curl`で`custom-gpt-retirement-and-migration-faq`
+  （Updated: 20 hours ago）・`creating-and-editing-gpts`（Updated: 1 hour ago）を再取得し、
+  「Oct 26, 2026: New GPT creation ended for affected Enterprise workspaces」「Dec 11, 2026 at
+  10 AM Pacific」「Feb 28, 2027」の3日付と「New GPT creation and publishing are not available on
+  personal ChatGPT accounts, including Free, Go, Plus, and Pro.」の文言を原文と全文照合し一致。
+  「planned」「subject to change」の文言は引き続き見当たらない） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、新着7件の題名と経過時間を
+確認。「【予告】12/18から「年末年始ポイントバックキャンペーン」」「【期間限定】メンバーシップを
+はじめたいひとへ！…無料メンバーシップを開設しました」はいずれも前回〈12/12〉と同じ項目（表示が
+1日前に進んだだけ）で判断も不変＝購入者側のポイント還元・無料相談枠の案内でクリエイター向けの
+手数料・入金条件・規約・収益化の条件には触れていないため無関係と判断した。他は文藝春秋コンテスト
+審査結果発表・年間ランキング発表・ログイン通知機能・お題企画で、いずれも無関係。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの
+型の題材は本日は見つからなかった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため
+補充はしない。
+
+⚠️ **公式の変化ではないが、見張り照合の副産物として記事側の不整合を1件見つけた**＝
+`a8net-minimum-payout-is-5000-not-1000`の図`a8net-payout-gate-flow.svg`の`alt`が「⑤翌月15日に
+振込」と書いているが、本文§3は出典どおり正しく「翌々月15日」。公開時からの図の誤記で、公式ページ
+が変わったわけではない。研究担当は実測を代行しない縛りに従い自分で直さず、`content/_recipe_queue.md`
+の「🔧 改稿」節へ1件足した（altの文字列のみ・SVG本体とキャプションは別途確認要）。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・
+`tunecore.co.jp`（転送先）・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
+`artists.spotify.com`・`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・
+`distrokid.com`はbot判定のままで、いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・
+Suno配信サービス＝残り候補も経路遮断で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-13 見張り3本照合・変化0件。`a8net-minimum-payout-is-5000-not-1000`・
+  `ai-novel-narou-vs-kakuyomu-disclosure`・`gpts-creation-deadline-moved-to-october`はいずれも
+  原文と全文照合し一致。a8net記事は図のaltが本文と食い違う不整合を見つけ、改稿キューへ1件足した
+  （公式の変化ではない）。お知らせページ（note）も確認・新規は無く無関係。⏸2件（ココナラ＝
+  bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
