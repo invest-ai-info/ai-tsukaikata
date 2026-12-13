@@ -761,18 +761,6 @@
    "summarized_at": "2026-10-30T06:23:19.810939+00:00"
   },
   {
-   "video_id": "pwvnH9S4j60",
-   "title": "I Make $30K/Month From the Most Boring Website on the Internet",
-   "url": "https://www.youtube.com/watch?v=pwvnH9S4j60",
-   "published": "2026-10-28T17:00:22+00:00",
-   "channel_key": "starter-story",
-   "channel_name": "Starter Story",
-   "default_category": "earn",
-   "first_seen": "2026-10-29T06:24:22.150937+00:00",
-   "status": "skipped",
-   "attempts": 0
-  },
-  {
    "video_id": "st61aKW8P5A",
    "title": "$100M ARR Founder: The Next Big AI Opportunity",
    "url": "https://www.youtube.com/watch?v=st61aKW8P5A",
@@ -2941,71 +2929,94 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-12T09:53:48.525171+00:00"
+  },
+  {
+   "video_id": "lbwFSoW_Dnk",
+   "title": "【全自動の続編】AI動画を初級・中級・上級で作ってみた結果【Colab×Antigravity】",
+   "url": "https://www.youtube.com/watch?v=lbwFSoW_Dnk",
+   "published": "2026-12-12T11:00:21+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "first_seen": "2026-12-13T04:52:06.848556+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "Geminiの音声入力を使い、キャラクターシートの作成から短尺動画の生成まで行う初級の手順を実演している。",
+    "Google FlowやGoogle Vidsを活用し、キャラの一貫性を保った動画生成や編集のコツを解説している。",
+    "中級編として、AIエージェントAntigravityからGoogle Colabを遠隔操作して動画を自動生成させる方法を紹介している。"
+   ],
+   "for_whom": "GoogleのツールやAIエージェントで動画生成を効率化したい人",
+   "caution": "概要欄で公式LINEへの登録誘導が行われている点や、動画内で言及されている高額なスクール勧誘には注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-13T04:52:06.848556+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-12T09:53:48.525171+00:00",
+   "last_ok": "2026-12-13T04:52:06.848556+00:00",
    "fail_streak": 0
   }
  }
