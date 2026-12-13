@@ -6215,20 +6215,6 @@
       "uid": "21d50a4daa01db27",
       "url": "https://openai.com/index/fyxer",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-12T01:10:34.433427+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-14T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Perplexity uses Astra to write communications, change software, and monitor production systems, and checks in much less frequently than with earlier models.",
-      "summary_ja": "Perplexityが業務にGPT-6 Astraを導入\n文書作成やプログラム修正、システム監視に活用\n従来モデルより人の確認作業が大幅に減る",
-      "summary_source": "gemini",
-      "title": "Perplexity trusts GPT-6 Astra with end-to-end systems",
-      "uid": "8bd5d91041776b7e",
-      "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
-      "vendor": "OpenAI"
     }
   ]
 }

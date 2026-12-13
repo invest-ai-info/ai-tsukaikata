@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-13T08:40:00.142439+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-13T06:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "大手AI企業のGoogleが、AIの学習・評価用データを提供する「Mercor」との業務提携を一時停止したことが明らかになりました。この背景にはMercorが中国の主要AI研究所にもデータを販売しているという疑惑があります。 続きを読む...",
+      "title": "Googleが「中国AI企業へのデータ提供疑惑」のデータラベリングスタートアップ・Mercorとの業務提携を一時停止",
+      "uid": "c6d187494951e733",
+      "url": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-13T08:40:00.142439+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-12T22:57:07+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "Anthropicは、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」へ引き上げ、次期最先端モデルの事前学習を1月まで延期すると発表した。同日、同社研究者らによる経済モデルの分析も公開され、AIが後継AIを作る「再帰的自己改善」（RSI）により、2028年末までにAIの能力が急加速するとの予測を示した。",
+      "title": "Anthropic、AI研究自動化のリスク評価を引き上げ　RSIによる能力急加速の論文も公開",
+      "uid": "cfe4572fe1786ec6",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-13T08:40:00.142439+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-12T22:30:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "Googleは12月10日、画像や動画、音声をアップロードすると、AIの電子透かしとファイルに記録された作成・編集履歴を同じ画面で確認できるよう、検証ツール「SynthID Detector」を更新したと発表した。",
+      "title": "Google、AI生成物の検証ツール「SynthID Detector」を拡充　画像、動画、音声の編集履歴も確認",
+      "uid": "dc75a094e226092d",
+      "url": "https://japan.cnet.com/article/35256266/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-13T08:40:00.142439+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-12T22:20:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "生成AI「Claude」を開発するAnthropicは12月10日、次世代のAIモデルの開発にAIを使うことで壊滅的な被害が生じるリスクについて、8月時点の評価を「低い」から「不確実」に見直したと発表した。同社は、リスクが低いと言い切れなくなったものの、「中程度」や「高い」とするのも行き過ぎだと説明した。",
+      "title": "AIがAIを改良する「再帰的自己改善」に現実味　Anthropic、次期モデルの学習延期",
+      "uid": "6863fe76962f6359",
+      "url": "https://japan.cnet.com/article/35256267/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-12T19:51:11.106589+00:00",
       "importance": "major",
       "label": "GIGAZINE",
@@ -2351,54 +2399,6 @@
       "uid": "2ed960ce4d27a23c",
       "url": "https://japan.cnet.com/article/35255997/",
       "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-08T13:20:17.031376+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-08T02:59:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米Anthropicの数学者Levent Alpöge氏は12月8日（日本時間）、共同研究者とともに生成AI「Claude」を使い、整数論の難問「ABC予想」を証明したとXで発表した。公開した資料には、証明の手順は含まれていない。",
-      "title": "Anthropic数学者、Claudeを使い「ABC予想」を証明したと主張　証明は未公開",
-      "uid": "12af2682f4a76c03",
-      "url": "https://japan.cnet.com/article/35255996/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-08T13:20:17.031376+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-08T02:58:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "イギリスのAIセキュリティ研究所(AISI)が、AIが人間に与える影響力を調査した結果を報告しました。「AIは人々の愛着形成を促すことができるか？」「AIは会話から個人情報を推測できるのか？」といった分野が調査されています。 続きを読む...",
-      "title": "「人間のAIへの愛着度」や「AIが人間の秘密を知る精度」などの調査結果をイギリスの政府機関が公開",
-      "uid": "85022ff29490a224",
-      "url": "https://gigazine.net/news/20261208-ai-system-influence-people/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-08T13:20:17.031376+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-08T02:51:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "Apple Watchには、会話内容の要約を生成できる「Siri Recap」と、最大15秒前までの会話内容を文字起こしすることができる「Live Rewind」というAI機能が新しく追加されました。これらの機能について、ニューハンプシャー州司法省のデータプライバシー部門が調査を開始していることが報道により明らかになっています。 続きを読む...",
-      "title": "Apple Watchの常時音声認識AI機能についてニューハンプシャー州司法省のデータプライバシー部門が録音同意要件に違反していないか調査を開始",
-      "uid": "f882cda5c71c121f",
-      "url": "https://gigazine.net/news/20261208-new-hampshire-reviews-apple-watch-ai-features-privacy-concerns/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-08T13:20:17.031376+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-08T02:47:55+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "米Anthropicに所属する数学者のレベント・アルポーゲ氏は、同僚とともに同社のAI「Claude」を活用し、数学の未解決問題「ABC予想」を証明したと、自身のXアカウント（@__alpoge__）で投稿した。",
-      "title": "AIで「ABC予想」も証明か　Anthropicの数学者がXに投稿　リーマン予想に続き",
-      "uid": "ecc9c51b29518cff",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/08/2000003814/",
-      "vendor": "ITmedia AI+"
     }
   ]
 }
