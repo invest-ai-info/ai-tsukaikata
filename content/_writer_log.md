@@ -46,6 +46,31 @@
 
 ## 記録
 
+### 2026-12-13 21:00（副業枠の回）
+- 公開: 0本（題材なし）
+- `git fetch origin`→HEADはdetached HEADで`origin/main`（`89b3d6aa`）と同じコミットを指していた。
+  `git checkout -B main origin/main`でローカルの`main`ブランチを作り直して開始（取り直しは不要だった）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」を読んだ
+- 「### 副業」節（1388〜2371行）を確認。未処理（`- [ ]`）は前回までと同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件
+- Suno（配信サービス）項目を自分でも`curl -sS -o /dev/null -w "%{http_code}"`で再測定した
+  （distrokid.comと残り12社）。結果＝`suno.com`・`suno.com/terms`は200、`distrokid.com`は
+  直接403応答（`cf-mitigated: challenge`ヘッダを確認＝bot判定、前回と同じ）、`tunecore.co.jp`は
+  301だが転送先`www.tunecore.co.jp`は`CONNECT tunnel failed, response 403`、残り11社
+  （amuse.io・landr.com・awal.com・www.believe.com・www.bigup.style・artists.spotify.com・
+  www.awal.com・www.theorchard.com 等）も全部経路遮断のまま。**変化なし。**
+  `content/_earn_research.md`の本日15:30の手順0でも同じ8社を再測定して同じ結果（印を消す条件は未達）
+  だったことを確認した
+- ココナラ出金項目は「bot判定確定・以後測り直さない」運用のため今回も測り直していない
+- `content/_money_watch.md`を確認＝本日15:30時点の「見張る記事」3本（`a8net-minimum-payout-is-5000-not-1000`・
+  `ai-novel-narou-vs-kakuyomu-disclosure`・`gpts-creation-deadline-moved-to-october`）はすべて
+  「変化なし」、「見張るお知らせページ」のnote公式ブログも「変化なし」。【変化】項目のキュー追加は無い
+  （`_recipe_queue.md`に`[ ] 【変化】`を grep して0件を確認）
+- 実測: なし（題材なし）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性の
+  問題でどちらも着手できない夜はこれが正常（2026-12-10からの連続。本日も自分で再測定したが
+  状況は変わらなかった）
+
 ### 2026-12-12 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADが`origin/main`（`bd1d61ce`）と同じコミットを指す**detached HEAD**だった。
