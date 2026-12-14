@@ -514,6 +514,15 @@ Upworthy の24,333ペアで、言語特徴を全部入れたモデルの的中�
     ③AIへの頼み方のプロンプト引用（80・100行目）④根拠の出典引用（142行目）⑤応用・次の一手の
     出典リンクの注記（155行目）。`checked:`/`updated:`も再確認日に直す
   - ⚠️ **やらないこと**＝実測9回のやり直し・記事の結論の変更。日付の表記だけ直す（決まり3）
+  - 🆕 **2026-12-14 追記（稼ぎ方研究・見張り照合）**＝標準の退任日「Dec 11, 2026」は今日時点で
+    既に過ぎており、出典ページ（Custom GPT retirement and migration FAQ）の文面も
+    「Custom GPTs are retiring across all ChatGPT plans」と現在形・既成事実の書き方に変わっていた
+    （`curl`で再取得・`Updated: 2 days ago`）。記事の題・本文は今も「止まる予定」と未来形。
+    新事実2点＝「Voice with custom GPTs ended on Dec 11, 2026.」
+    「Enterprise admins can migrate through the ChatGPT Admin plugin until Feb 28, 2027,
+    regardless of their workspace's retirement date; this does not extend use of the
+    original GPTs.」（いずれも原文のまま引用・2026-12-14確認）。直すのは上と同じく日付・時制の
+    表記のみ（実測9回のやり直しや結論の変更はしない）。この追記も含めて改稿してよい
 
 - [ ] 🔧 改稿 `a8net-minimum-payout-is-5000-not-1000` ― 図のaltが「翌月15日」、本文は正しく「翌々月15日」
   - 🚨 **食い違い**＝2026-12-13の見張り照合で、出典（<https://support.a8.net/a8/as/faq/2008/06/post_78.html>）を
