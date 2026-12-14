@@ -27,6 +27,20 @@
       "vendor": "OpenAI"
     },
     {
+      "first_seen": "2026-12-14T01:01:26.280311+00:00",
+      "importance": "minor",
+      "label": "DeepMind Blog",
+      "published": "2026-12-11T14:59:34+00:00",
+      "source_id": "deepmind-blog",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "summary_ja": "電力網の混雑を解消する新システムが発表された\nCANOS-PSTとCANOS-Switchが網の混雑を緩和する\n処理にかかる時間はわずか数ミリ秒である",
+      "summary_source": "gemini",
+      "title": "Easing power grid congestion",
+      "uid": "24e7ba130e23bd3d",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "vendor": "Google DeepMind"
+    },
+    {
       "first_seen": "2026-12-12T04:16:34.225263+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -6149,72 +6163,6 @@
       "uid": "363e5e7915e079c2",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026/",
       "vendor": "Google"
-    },
-    {
-      "first_seen": "2026-09-15T01:31:41.645080+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-15T00:42:25+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Bug fixes and reliability improvements",
-      "title": "v2.1.272",
-      "uid": "8868b602a14ee484",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.272",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-14T23:10:08.125153+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-14T22:12:54+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added fast mode in Claude Code Remote sessions (cloud and self-hosted runners): the host's fast-mode setting or /fast typed in the session applies where your organization allows it Add…",
-      "title": "v2.1.271",
-      "uid": "90851688cd0d5cbf",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.271",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-14T23:10:08.125153+00:00",
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-09-14T19:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Christina Koch sits down with James Manyika, Google’s Senior Vice President of Research, Labs, Technology & Society.",
-      "summary_ja": "宇宙飛行士とGoogle幹部が対談\n宇宙飛行士クリスティーナ・コック氏と\nGoogleのマニーカ副社長が語り合う",
-      "summary_source": "gemini",
-      "title": "Watch astronaut Christina Koch and Google’s James Manyika discuss space, technology, and discovery.",
-      "uid": "5929e3bbcded8ade",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-christina-koch/",
-      "vendor": "Google"
-    },
-    {
-      "first_seen": "2026-09-14T19:25:37.289624+00:00",
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-09-14T16:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Animation of the text \"{DevFest} 2026 Join us! Google Developer Groups\" with a globe icon, asterisk icon, icon",
-      "summary_ja": "DevFestが2026年に開催されます\nGoogle Developer Groupsが主催します",
-      "summary_source": "gemini",
-      "title": "DevFest is back",
-      "uid": "b928bf8d8d7e918b",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/devfest2026/",
-      "vendor": "Google"
-    },
-    {
-      "first_seen": "2026-09-14T19:25:37.289624+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-14T12:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Fyxer uses OpenAI models, fine-tuning, memory, and real user feedback to organize inboxes and draft emails in each user’s voice.",
-      "summary_ja": "Fyxerが信頼されるAI秘書を開発しました\nOpenAIのAIモデルなどを使い受信箱を整理\n利用者ごとの文章スタイルでメールを作成します",
-      "summary_source": "gemini",
-      "title": "How Fyxer built an AI executive assistant people trust",
-      "uid": "21d50a4daa01db27",
-      "url": "https://openai.com/index/fyxer",
-      "vendor": "OpenAI"
     }
   ]
 }
