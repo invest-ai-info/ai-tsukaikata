@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-14T15:44:40.267240+00:00",
+      "importance": "major",
+      "label": "DeepSeek 新モデル",
+      "published": "2026-12-12T15:40:56+00:00",
+      "source_id": "hf-deepseek",
+      "summary": "HuggingFace に新しいモデル deepseek-ai/DeepSeek-V4.1-Flash-1214 が公開されました。",
+      "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "uid": "7665ef8e4c624f5c",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "vendor": "DeepSeek"
+    },
+    {
       "first_seen": "2026-12-12T04:16:34.225263+00:00",
       "importance": "minor",
       "label": "Claude Code",
@@ -6124,44 +6136,6 @@
       "title": "AI for everyone in every language",
       "uid": "1cdeb185087ad596",
       "url": "https://blog.google/innovation-and-ai/technology/ai/ai-for-every-language/",
-      "vendor": "Google"
-    },
-    {
-      "first_seen": "2026-09-15T18:14:36.215237+00:00",
-      "importance": "major",
-      "label": "Anthropic SDK (Python)",
-      "published": "2026-09-15T15:14:42+00:00",
-      "source_id": "anthropic-sdk",
-      "summary": "1.6.0 (2026-09-15) Full Changelog: v1.5.0...v1.6.0 Features api: add auto mode tool permissions for Managed Agents ( 909d92f ) api: add compaction parameter and signed compaction blocks (beta) ( 8689…",
-      "title": "v1.6.0",
-      "uid": "6ec2757fa3320187",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.6.0",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-15T21:28:25.537882+00:00",
-      "importance": "minor",
-      "label": "Sakana AI Blog",
-      "published": "2026-09-15T15:00:00+00:00",
-      "source_id": "sakana-blog",
-      "summary": "",
-      "title": "Sakana Marlinアップデート：レポートと対話する「Interactive Reading」と、出力スライドのPowerPoint対応",
-      "uid": "be80f7b7ff73adca",
-      "url": "https://sakana.ai/marlin-update/",
-      "vendor": "Sakana AI"
-    },
-    {
-      "first_seen": "2026-09-15T13:36:52.400656+00:00",
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-09-15T13:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Text \"AI & Economy Atlas v1.0 2026\" with the Google G and a spinning globe illustration",
-      "summary_ja": "GoogleがAIと経済に関する分析書を公開\n書名は「AI & Economy Atlas v1.0 2026」",
-      "summary_source": "gemini",
-      "title": "New insights from Google’s AI & Economy ATLAS",
-      "uid": "363e5e7915e079c2",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-september-2026/",
       "vendor": "Google"
     }
   ]
