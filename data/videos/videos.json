@@ -853,30 +853,6 @@
    "summarized_at": "2026-10-31T21:50:15.831614+00:00"
   },
   {
-   "video_id": "VJk8SRHfEbA",
-   "title": "【未経験からの始め方】クラウドワークス初心者が最初の1件を取るまで全部見せます",
-   "url": "https://www.youtube.com/watch?v=VJk8SRHfEbA",
-   "published": "2026-11-01T11:00:06+00:00",
-   "channel_key": "yuimama",
-   "channel_name": "飽き性主婦ゆいママの人気副業チャレンジ日記",
-   "default_category": "earn",
-   "first_seen": "2026-11-01T18:04:19.257753+00:00",
-   "status": "skipped",
-   "attempts": 0
-  },
-  {
-   "video_id": "hnxn16HtLIk",
-   "title": "How I Built It: $400K/Month iOS App",
-   "url": "https://www.youtube.com/watch?v=hnxn16HtLIk",
-   "published": "2026-11-01T18:00:28+00:00",
-   "channel_key": "starter-story",
-   "channel_name": "Starter Story",
-   "default_category": "earn",
-   "first_seen": "2026-11-01T22:22:08.984645+00:00",
-   "status": "skipped",
-   "attempts": 0
-  },
-  {
    "video_id": "67BmkptgTms",
    "title": "The $1M+ Solo Grok Bot Business (Full Course)",
    "url": "https://www.youtube.com/watch?v=67BmkptgTms",
@@ -3126,71 +3102,152 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-16T08:48:00.213940+00:00"
+  },
+  {
+   "video_id": "E79gCAIYC0E",
+   "title": "I Built a $1.8M SaaS: Here's My Exact Playbook",
+   "url": "https://www.youtube.com/watch?v=E79gCAIYC0E",
+   "published": "2026-12-16T18:00:14+00:00",
+   "channel_key": "starter-story",
+   "channel_name": "Starter Story",
+   "default_category": "earn",
+   "first_seen": "2026-12-16T21:21:56.252615+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "ECストア構築AI「Dropmagic」の月間売上を、UGCファーム戦略により1年で約3倍の月15万ドルまで伸ばしたと説明している。",
+    "TikTokで拡散を狙うため、複数クリエイターと契約して競合の伸びた動画形式を模倣・大量投稿するUGCファームの手法を紹介している。",
+    "クリエイターへは月額固定費と再生数ボーナスで契約し、独自アイデアを試す前に成功パターンの複製から始めるべきだと述べている。"
+   ],
+   "for_whom": "AIツールやSaaSを開発し、TikTok等を活用したマーケティングで収益を伸ばしたい人",
+   "caution": "紹介されている売上や成長率は出演者の主張に基づく実績です。クリエイターの雇用や管理には費用と手間がかかり、概要欄ではマーケティング資料のダウンロードへ誘導しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-16T21:21:56.252615+00:00"
+  },
+  {
+   "video_id": "EpNuXhuZoa0",
+   "title": "【AI副業】52歳がAIを使ってYouTubeで収益化して月17万円を稼げるようになった方法【在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=EpNuXhuZoa0",
+   "published": "2026-12-16T11:06:39+00:00",
+   "channel_key": "ai-youtube-michi",
+   "channel_name": "AIを使ってYouTubeで稼ぐ道",
+   "default_category": "earn",
+   "first_seen": "2026-12-16T21:21:56.252615+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "52歳の受講生がAIツールを活用し、YouTube参入から3ヶ月強で月17万円の収益を達成した事例を紹介している。",
+    "CodexやCursorなどのAIツールで台本の叩き台を作成し、YMM4等を用いて編集時間を短縮していると説明している。",
+    "収益化達成には平日3〜4時間、休日10時間以上の作業時間を確保する熱量やリサーチの深さが重要だと述べている。"
+   ],
+   "for_whom": "AIツールを活用したYouTube運営や副業収益化に興味がある人",
+   "caution": "月17万円の収益は出演者の口頭での主張であり客観的な明細は示されていません。また概要欄を通じて公式LINEやコンサルへの誘導が行われています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-16T21:21:56.252615+00:00"
+  },
+  {
+   "video_id": "7rzYQU98JS8",
+   "title": "【今すぐ確認】あなたのジャンルは入ってない？YouTubeの危険ランキング",
+   "url": "https://www.youtube.com/watch?v=7rzYQU98JS8",
+   "published": "2026-12-16T11:00:21+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "first_seen": "2026-12-16T21:21:56.252615+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "投稿者のリサーチ記録をもとに、AI美女や雑学などYouTubeでBANや収益化停止になりやすい危険ジャンルベスト9を紹介している。",
+    "簡単に量産できるAI動画は規約違反や量産型判定を受けやすく、関連するチャンネルまで連鎖して停止するリスクがあると説明している。",
+    "テンプレートに頼った量産をやめ、最低限声や顔を出して独自の視点やオリジナルの考えを取り入れることが大切だと述べている。"
+   ],
+   "for_whom": "AI動画を活用したYouTube運営や収益化副業に関心がある人",
+   "caution": "動画の最後で公式LINEへの登録による特典配布へ誘導しています。また、動画内で語られる収益実績や事例は個人の体験談であり、誰でも同様に稼げることを保証するものではありません。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-16T21:21:56.252615+00:00"
+  },
+  {
+   "video_id": "gFsh6qXCRKE",
+   "title": "（身内の方向け動画）今後の動画の方向性について、雑談など",
+   "url": "https://www.youtube.com/watch?v=gFsh6qXCRKE",
+   "published": "2026-12-16T11:02:49+00:00",
+   "channel_key": "mira",
+   "channel_name": "AI副業の真実 (データ分析) - みら",
+   "default_category": "earn",
+   "first_seen": "2026-12-16T21:21:56.252615+00:00",
+   "status": "skipped",
+   "attempts": 0
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-16T08:48:00.213940+00:00",
+   "last_ok": "2026-12-16T21:21:56.252615+00:00",
    "fail_streak": 0
   }
  }
