@@ -1571,3 +1571,70 @@ Suno配信サービス＝残り候補も経路遮断で条件未達）は規則�
   変化なし。お知らせページ（note）も確認・新規は年末アンケート企画1件のみで無関係。⏸2件
   （ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
   不変で条件未達）は規則どおり維持
+
+### 2026-12-16 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **ココナラ出金**（`help.coconala.com`）＝`curl -L`で再測定。`/hc`→`/hc/ja`まで301/302で
+   転送された（経路は開通したまま）が、最終応答は変わらず`cf-mitigated: challenge`付きの403＝
+   **先方のbot判定**。2026-11-26にbot判定へ切り分け済みのため、規則（「bot判定は以後その項目は
+   測り直さない」）に従い対照の`coconala.com`（200）だけ確認し、この項目は測り直さなかった
+2. **Suno配信サービス**＝経路遮断の候補8件（`tunecore.co.jp`・`www.tunecore.co.jp`・`amuse.io`・
+   `landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を
+   `curl`で再測定。`tunecore.co.jp`自体は301を返すが転送先`www.tunecore.co.jp`は変わらず
+   `CONNECT tunnel failed, response 403`、残り7件も同じ経路遮断（agent-proxyログでも
+   `connect_rejected, HTTP 403`を確認）。bot判定済みの`distrokid.com`はヘッダで`cf-mitigated:
+   challenge`を再確認したのみで測り直さなかった。`suno.com`は変わらず200。**「印を消す条件」は
+   未達**のため⏸は維持
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-09〉
+`note-membership-monthly-formula`を最優先で選び、次に2026-12-10で4本並んでいたグループから
+表の並び順で`creema-minne-fee-rate-ai-gets-wrong`・`note-ai-reference-compensation-unknown-to-ai`
+を選んだ。残る2本〈`udemy-97-or-37-who-brings-the-student`・`skima-ai-illustration-not-allowed`〉
+は次回に回す）:**
+
+| slug | 結果 |
+|---|---|
+| `note-membership-monthly-formula` | 開けず＝経路遮断（`check_numbers.py`＝出典4件のうち
+  `help-note.com`3件が`URLError`。`curl`で`help-note.com`・`www.help-note.com`とも再確認し
+  `CONNECT tunnel failed, response 403`、agent-proxyログも`connect_rejected, HTTP 403`を確認＝
+  許可リスト外のまま。前回〈2026-12-09〉と同じ状態。残る1件〈JILPT調査PDF〉のみ取得・照合できる
+  数字33個中32個一致、「37%」は記事の計算値で出典に無くて当然） |
+| `creema-minne-fee-rate-ai-gets-wrong` | 変化なし（`check_numbers.py`＝出典2/2件取得・照合できる
+  数字4個中2個一致〈10.67%・10.659%〉、残る2個〈11%・10.56%〉はAIの誤答として記事が引用した値で
+  出典に無くて当然。`curl`で`www.creema.jp/page/legal/trading`・`minne.com/trading`を再取得し、
+  販売手数料「10.67%」・振込手数料「200円」（Creema）、販売手数料「10.659%」・振込手数料
+  「220円」（minne）を原文と照合し一致） |
+| `note-ai-reference-compensation-unknown-to-ai` | 変化なし（`check_numbers.py`＝出典1/1件取得・
+  照合できる数字0個〈AIの実測記事のため〉。`curl`で`note.com/info/n/n19e062e42e9e`を再取得し、
+  公開日「2026年4月」を含む対象期間の記述・受取方法（「銀行振込」「Amazonギフトカード」）・
+  支払い時期「12月中旬」を目で原文と照合し一致。改定日の記載なし（前回と同じ）。⚠️ 支払い時期
+  「2026年12月中旬」は今月中だが、実際の支払い告知のページはまだ見当たらない＝引き続き要再照合） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、新着のh3見出しを確認。
+新規は「新しい「好き」と出会える「2026年 グッドレビュー50選」をご紹介します」1件のみ（読者向けの
+レビュー紹介企画で、クリエイターの手数料・入金条件・規約・収益化の条件には無関係と判断）。
+「今年をふりかえる質問に答えて、Amazonギフトカードを当てよう！」「積水ハウス×noteで、投稿
+コンテスト「#わが家がくれる力」を開催します」「【予告】12/18から「年末年始ポイントバック
+キャンペーン」」「【期間限定】メンバーシップをはじめたいひとへ！…無料メンバーシップを開設
+しました」は前回〈12/15〉と同じ項目で判断も不変。他は文藝春秋コンテスト審査結果発表・年間
+ランキング発表で、いずれも無関係。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの
+型の題材は本日は見つからなかった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため
+補充はしない。
+
+詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
+`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・
+`tunecore.co.jp`（転送先）・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
+`artists.spotify.com`・`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・
+`distrokid.com`はbot判定のままで、いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・
+Suno配信サービス＝残り候補も経路遮断で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-16 見張り3本照合・変化0件。`note-membership-monthly-formula`は経路遮断で変化
+  なし、`creema-minne-fee-rate-ai-gets-wrong`・`note-ai-reference-compensation-unknown-to-ai`は
+  原文と照合し一致で変化なし。お知らせページ（note）も確認・新規はレビュー紹介企画1件のみで
+  無関係。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり
+  維持
