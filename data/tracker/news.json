@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-17T18:30:30.623169+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "summary_ja": "OpenAIが2026年の選挙におけるChatGPTの活用状況を発表した\n有権者が信頼できる情報を見つけるのをどう助けたかを振り返る\nAIの悪用抑制と選挙システム保護の取り組みを報告している",
+      "summary_source": "gemini",
+      "title": "Global post-election report",
+      "uid": "ea15059b28e4353b",
+      "url": "https://openai.com/index/global-post-election-report",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-17T18:30:30.623169+00:00",
+      "importance": "major",
+      "label": "Google AI Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "EmbeddingGemma for Biomedicine",
+      "summary_ja": "生物医学向けの新モデル「EmbeddingGemma」が発表された",
+      "summary_source": "gemini",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "uid": "0daf5519b65a730b",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "vendor": "Google"
+    },
+    {
+      "first_seen": "2026-12-17T18:30:30.623169+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-17T17:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "summary_ja": "iOS向けの新Googleファイナンスアプリの提供が始まった\nリアルタイムデータでの資産管理やAIによる即座の分析が利用できる",
+      "summary_source": "gemini",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "uid": "adf27b2377bd5c13",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "vendor": "Google"
+    },
+    {
+      "first_seen": "2026-12-17T18:30:30.623169+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-17T14:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Scrolling collage of various artistic works",
+      "summary_ja": "2026年にアーティストが創作ツールについて教えてくれたことが公開された\n様々な芸術作品のスクロールコラージュが掲載されている",
+      "summary_source": "gemini",
+      "title": "What artists taught us about creative tools in 2026",
+      "uid": "0ce29995ee5068fd",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "vendor": "Google"
+    },
+    {
       "first_seen": "2026-12-17T13:16:31.267223+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -6201,56 +6257,6 @@
       "uid": "1f1b9768d218f289",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.278",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-18T19:40:05.592936+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-18T18:06:32+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added AGENTS.md support: in a project with no CLAUDE.md, Claude Code reads AGENTS.md instead; change it under \"Project instructions\" in /config (not yet on Bedrock, Vertex or Foundry) …",
-      "title": "v2.1.277",
-      "uid": "d662a12e039c3d1a",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.277",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-18T16:28:04.341211+00:00",
-      "importance": "major",
-      "label": "Anthropic SDK (Python)",
-      "published": "2026-09-18T16:12:53+00:00",
-      "source_id": "anthropic-sdk",
-      "summary": "1.7.0 (2026-09-18) Full Changelog: v1.6.0...v1.7.0 Features api: add group with display_name to rate limits, deprecate group_type ( 28f0a83 ) tools: add compact_before_next_turn() to the tool runner …",
-      "title": "v1.7.0",
-      "uid": "73de77b4448dcfd2",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.7.0",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-18T22:37:04.827143+00:00",
-      "importance": "minor",
-      "label": "Anthropic 公式ニュース",
-      "published": "2026-09-18T16:00:00+00:00",
-      "source_id": "anthropic-news",
-      "summary": "",
-      "title": "Partnering with Accenture on embedded evaluation",
-      "uid": "8e16ea08c36ba1df",
-      "url": "https://www.anthropic.com/news/accenture-embedded-evaluation",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-18T16:28:04.341211+00:00",
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-09-18T14:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Text \"AI & Economy Research Program\" all over a green grid background, with the Google G logo in the bottom right corner",
-      "summary_ja": "GoogleのAI経済チームに新しい専門家が加わった。",
-      "summary_source": "gemini",
-      "title": "New experts join Google’s AI & Economy team",
-      "uid": "f6ce9ccb6fd06832",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/expanding-ai-economy-research-bench/",
-      "vendor": "Google"
     }
   ]
 }

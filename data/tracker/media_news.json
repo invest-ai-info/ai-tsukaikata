@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-17T18:30:30.623169+00:00",
+      "importance": "minor",
+      "label": "Publickey",
+      "published": "2026-12-17T15:14:45+00:00",
+      "source_id": "media-publickey",
+      "summary": "Webアプリケーションのホスティングサービスを提供しているRailwayは、無料で静的Webサイトのホスティングを提供する新サービス「Railway Websites」を発表しました。 Introducing Railway Website...",
+      "title": "WebアプリホスティングのRailway、静的Webサイトのホスティングを無料で提供へ",
+      "uid": "44f736238060e1eb",
+      "url": "https://www.publickey1.jp/blog/26/webrailwayweb.html",
+      "vendor": "Publickey"
+    },
+    {
+      "first_seen": "2026-12-17T18:30:30.623169+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-17T14:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit worktreeを使って並列実行・連携させ、…",
+      "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+      "uid": "125c96e205429b52",
+      "url": "https://gigazine.net/news/20261217-orca/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-17T13:16:31.267223+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2375,30 +2399,6 @@
       "uid": "0ff58644ffb4d8c1",
       "url": "https://gigazine.net/news/20261214-contents-credentials-google-synthid-detector/",
       "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-14T15:44:40.267240+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-14T01:34:09+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "ニコラとBUSCAは、子どもとのおでかけ先を探せるWebサービス「あそぶっぺ」を共同開発し、12月1日に公開した。利用料金は無料。",
-      "title": "AIがお出かけ先を提案。子連れお出かけ検索サービス「あそぶっぺ」公開 授乳室・おむつ替え・ベビーカーでの行きやすさが一目でわかる",
-      "uid": "4074e73914c4f056",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164417.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-14T15:44:40.267240+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-14T01:30:00+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "大日本印刷（DNP）とアトムは12月14日、アトムが開発する国産ヒューマノイド（人型）ロボットの開発・製造・社会実装に向けた基本合意書（MOU）を締結したと発表した。",
-      "title": "DNPとアトム、国産ヒューマノイドの開発・社会実装で基本合意 フィジカルAI、部材、セキュリティの3領域で共創",
-      "uid": "53ca2ab3f95ff9f6",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164415.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }
