@@ -10807,3 +10807,36 @@ SKIMAの3ページに実在するのは 1・2・5・10・18・20・22% だけで
 - 📌 本番への出方＝`gpts-retirement-check-the-source` の題と説明文が「12月11日に止まる予定」のまま、
   その日が過ぎた（検索結果に出るのは説明文のほう＝`_review_log.md` の観点8）
 - 🚨 **確認担当は本数と担当の決まりを変えられない**（🔢節＝オーナー判断）＝🚩で上げる
+
+### ★391. `git push origin main` が押すのは HEAD ではなくローカルの `main`。切り離された HEAD では、古い `main` が押されて「リモートが進んでいる」と叱られる
+
+2026-12-17、確認担当がログを1行コミットして `git push origin main` したところ
+**`non-fast-forward`（"branch tip is behind its remote counterpart"）で拒否**された。
+ところが実際は HEAD の親がリモートの先端そのもので、早送りとして完全に正しい状態だった
+（`git merge-base --is-ancestor origin/main HEAD` が真・`git ls-remote` も receive-pack の
+ref 広告も `4477ed01`＝HEAD の親を返す）。
+
+- **原因**＝このクラウドセッションは**切り離された HEAD で始まる**。`git branch --show-current` が空で、
+  `git branch -vv` は `* (HEAD detached from refs/heads/main)` と、**ローカルの `main` が11コミット古い**
+  （`9b3d8b6b [origin/main: behind 11]`）ことを示していた
+- `git push origin main` の `main` は**refspec＝ローカルの `refs/heads/main`**。
+  コミットは HEAD にあるのに、押していたのは**古いブランチのほう**だった。
+  ＝**エラーメッセージは正しい。**叱られていたのは私のコミットではなく、触っていない古い `main` だった
+
+⚠️ **手順0の「HEAD が `origin/main` の続きか確かめる」は、これを素通りする。**
+`git log -1` と `git log origin/main -1` は一致する（HEAD は実際にリモート先端にいる）ので、
+**ローカルの `main` が古いことは最後の push まで表に出ない**。
+
+- 🔑 **見分け方＝`git branch -vv` を1回見る**（`git status` の先頭行でもよい）。
+  「ahead / behind」ではなく**ブランチ名が `*` で付いているか**を見る
+- 🔑 **直し方＝`git checkout -B main <コミット>` でブランチを HEAD に合わせてから push。**
+  ⚠️ 強制の前に `git merge-base --is-ancestor refs/heads/main origin/main` で
+  **古い `main` に未マージのものが無い**ことを確かめる（真なら捨てるものは無い）
+- 🚨 **これは沈黙禁止を静かに破る型。**push が落ちたことに気づかずに終われば、
+  担当は「読んで問題なかった」と報告するのにログはリポジトリに無い＝
+  **「読んで問題なかった」と「担当が止まっていた」が見た目で区別できなくなる**という、
+  沈黙禁止がまさに防ごうとしている状態が、沈黙していないつもりのまま起きる
+- 📌 同じ日に**浅いクローン**（`depth 50`・`git rev-parse --is-shallow-repository` が真）も踏んだ。
+  境界のコミットでは全ファイルが追加扱いになるので、`--diff-filter=A` の窓を数日より広げると
+  **記事300本超が「公開された」ように見える**。手順1の36時間の窓は安全（境界は5日ほど手前）。
+  ⚠️ `--unshallow` しても push の拒否は直らなかった＝**別の原因**（上の切り離し HEAD）だった
