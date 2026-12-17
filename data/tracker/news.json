@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-17T22:50:36.577716+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-17T18:35:15+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull reques…",
+      "title": "v2.1.352",
+      "uid": "d40aa07a17df31c7",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+      "vendor": "Anthropic"
+    },
+    {
       "first_seen": "2026-12-17T18:30:30.623169+00:00",
       "importance": "minor",
       "label": "OpenAI News",
