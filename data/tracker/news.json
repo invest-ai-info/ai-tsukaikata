@@ -6265,18 +6265,6 @@
       "uid": "95da83dd4c3af8ac",
       "url": "https://openai.com/index/australian-youth-safety-blueprint",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-18T05:58:12.647888+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-18T02:12:26+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Fixed every request failing with 400 … Input tag 'advisor_20260301' when ANTHROPIC_BASE_URL points at a proxy or gateway (2.1.275 regression)",
-      "title": "v2.1.276",
-      "uid": "fc704ac01bee2e51",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.276",
-      "vendor": "Anthropic"
     }
   ]
 }
