@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-18T16:17:53.737807+00:00",
+      "importance": "major",
+      "label": "OpenAI News",
+      "published": "2026-12-18T08:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "summary_ja": "GPT-Live-1.2が発表された\nチャットGPTとAPIで動画の双方向通信が可能になった\n画面を見せながらリアルタイムで会話や音声応答ができる",
+      "summary_source": "gemini",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "uid": "0484acf47f5ab8d6",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-17T22:50:36.577716+00:00",
       "importance": "minor",
       "label": "Claude Code",
