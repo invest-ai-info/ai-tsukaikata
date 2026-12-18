@@ -3264,7 +3264,7 @@
    "description": "１２月は毎週金曜日21:00~22:00雑談配信となっております。\nアーカイブ全て残す予定です\n\nマシュマロ作りました\n※配信や動画内で使用させていただく場合がございます。\nhttps://marshmallow-qa.com/ez343gds1mz8715?t=iewzLF&utm_medium=url_text&utm_source=promotion",
    "first_seen": "2026-12-18T13:17:33.302014+00:00",
    "status": "pending",
-   "attempts": 1,
+   "attempts": 2,
    "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact"
   },
   {
@@ -3312,71 +3312,94 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-18T13:17:33.302014+00:00"
+  },
+  {
+   "video_id": "teKrzyyaEgU",
+   "title": "goodbye.",
+   "url": "https://www.youtube.com/watch?v=teKrzyyaEgU",
+   "published": "2026-12-18T16:00:10+00:00",
+   "channel_key": "liam-ottley",
+   "channel_name": "Liam Ottley",
+   "default_category": "earn",
+   "first_seen": "2026-12-18T22:24:17.344415+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "AI自動化代理店モデルで事業を拡大させたものの、コース販売者のようになって苦悩したと述べている。",
+    "自身の価値観との乖離や重圧から、6か月前にMorningside AIなどの関連事業から離脱したと説明している。",
+    "今後はアメリカへ拠点を移し、宇宙分野や人類の課題解決につながるAI活用を発信していくと語っている。"
+   ],
+   "for_whom": "AIを活用した起業やエージェンシー運営の実態に関心がある人",
+   "caution": "動画内で過去の売上金額に言及していますが客観的な根拠は示されておらず、概要欄では個人のニュースレター登録へ誘導しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-18T22:24:17.344415+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-18T13:17:33.302014+00:00",
+   "last_ok": "2026-12-18T22:24:17.344415+00:00",
    "fail_streak": 0
   }
  }
