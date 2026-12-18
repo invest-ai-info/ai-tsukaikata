@@ -46,6 +46,29 @@
 
 ## 記録
 
+### 2026-12-18 21:00（副業枠の回）
+- 公開: 0本（題材なし）
+- `git fetch origin`→HEADはdetached HEADで`origin/main`（`568099e2`）と同じコミットを指していた。
+  `git checkout -B main origin/main`でローカルの`main`ブランチを作り直して開始（取り直しは不要だった）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」を読んだ
+- 「### 副業」節（1397〜2382行）を確認。未処理（`- [ ]`）は前回までと同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件
+- `【変化】`項目をgrepして0件を確認（両方とも`[x]`で既に公開済み）
+- 本日15:30の稼ぎ方研究担当のコミット（`42cbb428`）を確認。手順0（⏸の測り直し）として
+  Suno配信サービス候補8件（`tunecore.co.jp`転送先・`amuse.io`・`landr.com`・`awal.com`・
+  `believedigital.com`・`artists.spotify.com`・`theorchard.com`・`distrokid.com`）を再測定し
+  全件変化なし（経路遮断またはbot判定のまま）、ココナラ出金は規則どおり再測定していない
+  （bot判定確定済みにつき）。見張る記事3本（`youtube-payout-thresholds`・
+  `coconala-ai-automation-634-listings`・`ai-stock-images-adobe-vs-pixta`）の照合でも
+  公式の変化は見つからず、キューの「### 副業」節への新規追加も無かった
+- 念のため自分でも`curl -sS -o /dev/null -w "%{http_code}"`で`help.coconala.com`（403・
+  `cf-mitigated: challenge`のbot判定）・`distrokid.com`（403・bot判定）・`suno.com`（200・
+  変化なし）を独立に再測定し、研究担当の記録と一致することを確認した
+- 実測: なし（題材なし）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性の
+  問題でどちらも着手できない夜はこれが正常（2026-12-10からの連続。本日も研究担当・自分の
+  両方で再測定しているが状況は変わらなかった）
+
 ### 2026-12-17 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADはdetached HEADで`origin/main`（`5e3cccbf`）と同じコミットを指していた。
