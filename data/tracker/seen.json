@@ -89,63 +89,7 @@
     "openrouter-xai": "2026-09-21T16:19:01+00:00",
     "sakana-blog": "2026-12-14T15:00:00+00:00"
   },
-  "pending_minor": [
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-17T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "uid": "41b000496d277e85",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "title": "Global post-election report",
-      "uid": "ea15059b28e4353b",
-      "url": "https://openai.com/index/global-post-election-report",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-12-17T17:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "uid": "adf27b2377bd5c13",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "vendor": "Google"
-    },
-    {
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-12-17T14:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Scrolling collage of various artistic works",
-      "title": "What artists taught us about creative tools in 2026",
-      "uid": "0ce29995ee5068fd",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "vendor": "Google"
-    },
-    {
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-12-17T18:35:15+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment , each finding goes to its own branch's pull reques…",
-      "title": "v2.1.352",
-      "uid": "d40aa07a17df31c7",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
-      "vendor": "Anthropic"
-    }
-  ],
+  "pending_minor": [],
   "uids": {
     "000097b83b5ee3bf": "2026-11-13T09:36:48.865953+00:00",
     "002073b13fb7eeeb": "2026-12-09T12:51:29.454321+00:00",
