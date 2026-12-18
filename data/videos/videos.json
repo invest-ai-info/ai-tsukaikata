@@ -3252,71 +3252,131 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-17T13:42:53.718417+00:00"
+  },
+  {
+   "video_id": "fwM_xqpwshQ",
+   "title": "【雑談#4】副業検証Youtuberまったりトーク",
+   "url": "https://www.youtube.com/watch?v=fwM_xqpwshQ",
+   "published": "2026-12-18T11:34:22+00:00",
+   "channel_key": "shizuma",
+   "channel_name": "ガチ検証｜シズマ",
+   "default_category": "earn",
+   "description": "１２月は毎週金曜日21:00~22:00雑談配信となっております。\nアーカイブ全て残す予定です\n\nマシュマロ作りました\n※配信や動画内で使用させていただく場合がございます。\nhttps://marshmallow-qa.com/ez343gds1mz8715?t=iewzLF&utm_medium=url_text&utm_source=promotion",
+   "first_seen": "2026-12-18T13:17:33.302014+00:00",
+   "status": "pending",
+   "attempts": 1,
+   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact"
+  },
+  {
+   "video_id": "VDSKvQr_q9I",
+   "title": "【AI×Spotify】楽器ゼロで曲配信して月15万！プロミュージシャンが本気で採点したら60点！？Sunoの曲が\"お金になる曲\"に変わる頼み方とは？初心者向けに完全解説【AI副業】【ChatGPT】",
+   "url": "https://www.youtube.com/watch?v=VDSKvQr_q9I",
+   "published": "2026-12-18T10:00:07+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "first_seen": "2026-12-18T13:17:33.302014+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "音楽生成AIのSunoとChatGPTを使い、コード進行やテンポなどの骨組みを具体的に指示して楽曲のクオリティを高める手順を解説している。",
+    "サビの盛り上がりや音の長さといったメロディーの作り方をプロンプトに追加し、より口ずさみやすい曲に仕上げる方法を紹介している。",
+    "音楽配信で収益化するにはSunoの有料プラン加入が必須であり、配信先ごとのAI楽曲に関する規約確認が重要だと注意を促している。"
+   ],
+   "for_whom": "楽器や音楽の専門知識がないが、音楽生成AIを使って楽曲配信や副業収入を目指したい人",
+   "caution": "動画内では月15万円などの収益事例が紹介されていますが成果を保証するものではなく、作詞作曲プロンプトやチェックリストの配布を名目に公式LINEへの登録へ誘導しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-18T13:17:33.302014+00:00"
+  },
+  {
+   "video_id": "w4oMR8JT1w0",
+   "title": "【革命】GPT-6.3 Astraで動画編集と作業時間を劇的に短縮する全手順",
+   "url": "https://www.youtube.com/watch?v=w4oMR8JT1w0",
+   "published": "2026-12-18T11:06:26+00:00",
+   "channel_key": "ai-youtube-michi",
+   "channel_name": "AIを使ってYouTubeで稼ぐ道",
+   "default_category": "earn",
+   "first_seen": "2026-12-18T13:17:33.302014+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "GPT-6.3 AstraとCodexを使い、動画素材から短時間で議事録を作成したり動画編集を自動で行える機能を紹介している。",
+    "参考動画のURLと素材を渡してテンポを合わせたショート動画編集や、コードによるCG映像の自動生成を実演している。",
+    "作業の受託代行よりも、AIの機能を一連の流れとして組み合わせて自身のYouTube運営に活かすことが副業として最適だと主張している。"
+   ],
+   "for_whom": "AIを使った動画編集の効率化や、YouTube運営での副業活用に興味がある人",
+   "caution": "公式LINE登録を通じた個別相談への誘導があるほか、動画内で提示される生徒の実績金額について詳細な収益明細などの客観的根拠は示されていません。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-18T13:17:33.302014+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-18T05:51:36.800538+00:00",
+   "last_ok": "2026-12-18T13:17:33.302014+00:00",
    "fail_streak": 0
   }
  }
