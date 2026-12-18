@@ -1372,68 +1372,7 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
 
 - →保管: 2026-12-14 — 見張り: 3本照合・変化1件（既存の改稿項目に追記）
 
-### 2026-12-15 — 見張り: 3本照合・変化0件
-
-**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
-
-1. **ココナラ出金**（`help.coconala.com`）＝2026-11-26にbot判定へ切り分け済み。規則（「bot判定は
-   以後その項目は測り直さない」）に従い測り直さなかった
-2. **Suno配信サービス**＝経路遮断の候補8件（`tunecore.co.jp`・`www.tunecore.co.jp`・`amuse.io`・
-   `landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を
-   `curl`で再測定。`tunecore.co.jp`自体は301を返すが転送先`www.tunecore.co.jp`は変わらず
-   `CONNECT tunnel failed, response 403`、残り7件も同じ経路遮断（agent-proxyログでも
-   `connect_rejected, HTTP 403`を確認）。bot判定済みの`distrokid.com`は規則どおり測り直さなかった。
-   `suno.com`は変わらず200。**「印を消す条件」は未達**のため⏸は維持
-
-**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-08〉
-`capcut-commercial-sounds-tiktok-only`を最優先で選び、次に2026-12-09で3本並んでいたグループから
-表の並び順で`kindle-royalty-formula`・`note-fee-before-you-sell`を選んだ。残る1本
-〈`note-membership-monthly-formula`〉は次回に回す）:**
-
-| slug | 結果 |
-|---|---|
-| `capcut-commercial-sounds-tiktok-only` | 変化なし（`check_numbers.py`＝出典3/3件取得・照合できる
-  数字0個〈AIの実測記事のため〉。`curl`で`capcut.com/clause/material-license-agreement`・
-  `filmora.wondershare.com/filmora-commercial-use-license.html`を再取得し、「Commercial Users
-  may show or share their video that includes a Commercial Sound within CapCut, TikTok and
-  TikTok for Business ("Permitted Plaforms")」「Brand sponsorship: Videos produced in
-  cooperation with brands for product placement, brand promotion, or direct sponsorship」
-  「Used as material for analysis or research, such as training data for AI」の各文を原文と
-  全文照合し一致） |
-| `kindle-royalty-formula` | 変化なし（`check_numbers.py`＝出典2/2件取得・照合3個すべて一致。
-  `curl`で`kdp.amazon.co.jp`の2ページを再取得し、70%オプションの価格帯〈最低250円・最高1,650円
-  （税込）〉・消費税10%・配信コスト〈Amazon.co.jp 1円/MB・最低1円〉を原文と照合し一致。
-  「電子書籍の希望小売価格」ページは「最終更新日: 2026年4月21日」のままで、前回〈2026-12-09〉と
-  不変） |
-| `note-fee-before-you-sell` | 開けず＝経路遮断（`check_numbers.py`＝出典1件が`URLError`。`curl`で
-  `help-note.com`・`www.help-note.com`とも再確認し`CONNECT tunnel failed, response 403`、
-  agent-proxyログも`connect_rejected, HTTP 403`を確認。前回〈2026-12-09〉と同じ状態） |
-
-🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、新着のh3見出しを確認。
-新規は「今年をふりかえる質問に答えて、Amazonギフトカードを当てよう！」1件のみ（読者向けの年末
-アンケート企画で、クリエイターの手数料・入金条件・規約・収益化の条件には無関係と判断）。
-「積水ハウス×noteで、投稿コンテスト「#わが家がくれる力」を開催します」「【予告】12/18から
-「年末年始ポイントバックキャンペーン」」「【期間限定】メンバーシップをはじめたいひとへ！…
-無料メンバーシップを開設しました」は前回〈12/14〉と同じ項目で判断も不変。他は文藝春秋コンテスト
-審査結果発表・年間ランキング発表・ログイン通知機能で、いずれも無関係。
-
-`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
-キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの
-型の題材は本日は見つからなかった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため
-補充はしない。
-
-詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
-`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・
-`tunecore.co.jp`（転送先）・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
-`artists.spotify.com`・`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・
-`distrokid.com`はbot判定のままで、いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・
-Suno配信サービス＝残り候補も経路遮断で条件未達）は規則どおり維持。
-
-- →保管: 2026-12-15 見張り3本照合・変化0件。`capcut-commercial-sounds-tiktok-only`・
-  `kindle-royalty-formula`は原文と全文照合し一致、`note-fee-before-you-sell`は経路遮断で
-  変化なし。お知らせページ（note）も確認・新規は年末アンケート企画1件のみで無関係。⏸2件
-  （ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
-  不変で条件未達）は規則どおり維持
+- →保管: 2026-12-15 — 見張り: 3本照合・変化0件
 
 ### 2026-12-16 — 見張り: 3本照合・変化0件
 
