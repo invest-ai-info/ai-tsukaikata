@@ -1,6 +1,58 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-18T21:10:47.152863+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-18T20:34:55+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json : the answers of earlier turns, when background work starts another turn Add…",
+      "title": "v2.1.353",
+      "uid": "86da373bf8bf447e",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-18T21:10:47.152863+00:00",
+      "importance": "major",
+      "label": "Anthropic SDK (Python)",
+      "published": "2026-12-18T18:43:12+00:00",
+      "source_id": "anthropic-sdk",
+      "summary": "Features api: add Claude Science to the product filter of the usage and cost reports api: add connector file upload and download counts to user analytics api: add each user's tagged request count to …",
+      "title": "v2.23.0",
+      "uid": "661cf020392e6648",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.23.0",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-18T21:10:47.152863+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-18T16:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "summary_ja": "グーグルが2026年の研究成果を発表した。\nキッチンで動くロボットやハチドリのビジュアルが含まれる。\nGemini NeonやGemma 4のタイルが掲載された。",
+      "summary_source": "gemini",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "uid": "cb30369a74472571",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "vendor": "Google"
+    },
+    {
+      "first_seen": "2026-12-18T21:10:47.152863+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-18T11:30:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "summary_ja": "オープンAIがAI研究での人間による監視を測定した。\n実験設計時のコードエックスの判断を追跡している。\n研究者がそれらを特定できる頻度を測定した。",
+      "summary_source": "gemini",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "uid": "ff114ef498d7d927",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-18T16:17:53.737807+00:00",
       "importance": "major",
       "label": "OpenAI News",
@@ -12,6 +64,34 @@
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
       "uid": "0484acf47f5ab8d6",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-18T21:10:47.152863+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-18T08:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "summary_ja": "オープンAIがチャットGPTの賢い画面の構築法を公開した。\n新しい応答形式やサーバー側コンパイラを使用している。\nクライアントの実行環境や専用の描画機能が使われている。",
+      "summary_source": "gemini",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "uid": "923fb63910ac4899",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-18T21:10:47.152863+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summary_ja": "チャットGPTの新しいマーケティング用機能が発表された。\n顧客調査を企画書やブランドに合うメールに変えられる。\n広告や動画の作成にも利用できる。",
+      "summary_source": "gemini",
+      "title": "Market beyond your means",
+      "uid": "aa8320a5789c7548",
+      "url": "https://openai.com/index/market-beyond-your-means",
       "vendor": "OpenAI"
     },
     {
@@ -914,6 +994,18 @@
       "title": "Nano Banana 3 brings precise creative control to your images",
       "uid": "712e6157f4fa5376",
       "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "vendor": "Google DeepMind"
+    },
+    {
+      "first_seen": "2026-12-18T21:10:47.152863+00:00",
+      "importance": "major",
+      "label": "DeepMind Blog",
+      "published": "2026-12-08T14:20:38+00:00",
+      "source_id": "deepmind-blog",
+      "summary": "",
+      "title": "Introducing Gemini Helium",
+      "uid": "01c3bf5e56648d5e",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
       "vendor": "Google DeepMind"
     },
     {
