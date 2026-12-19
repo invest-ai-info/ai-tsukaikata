@@ -1181,6 +1181,18 @@
       "vendor": "Alibaba Qwen"
     },
     {
+      "first_seen": "2026-12-19T13:17:54.282939+00:00",
+      "importance": "minor",
+      "label": "Qwen 新モデル",
+      "published": "2026-12-04T02:21:08+00:00",
+      "source_id": "openrouter-qwen",
+      "summary": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max. It is suited for coding, tool-driven agents, and long-running knowledge work, a…",
+      "title": "qwen/qwen4-35b-a3b:batch",
+      "uid": "86c81884e69d22de",
+      "url": "https://openrouter.ai/qwen/qwen4-35b-a3b:batch",
+      "vendor": "Alibaba Qwen"
+    },
+    {
       "first_seen": "2026-12-05T01:52:08.549782+00:00",
       "importance": "minor",
       "label": "OpenAI News",

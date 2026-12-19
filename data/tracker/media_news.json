@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T13:17:54.282939+00:00",
+      "importance": "major",
+      "label": "CNET Japan",
+      "published": "2026-12-19T12:30:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Googleは12月16日（現地時間）、人が話している途中でも、間違いに気付けばその場で指摘できる音声対話AI「Gemini Live Duplex 1」を発表した。相手の話を聞きながら相づちを打つこともできる。主に英語向けに調整したモデルで、日本でも開発者向けの「Google AI Studio」で試せる。対象は18歳以上で、無料枠でも利用できる。",
+      "title": "Google、新音声AI「Gemini Live Duplex 1」発表　人間のように「話しながら聞く」が可能に",
+      "uid": "c6a961eab1acfbf3",
+      "url": "https://japan.cnet.com/article/35256650/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-19T13:17:54.282939+00:00",
+      "importance": "major",
+      "label": "ITmedia AI+",
+      "published": "2026-12-19T09:13:57+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "title": "OpenAI、「GPT-Live-1.2」発表　見る、聞く、話すを同時に処理　「dot」との音声通話にも採用",
+      "uid": "d115262984286a61",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2026-12-19T06:20:47.072036+00:00",
       "importance": "minor",
       "label": "ITmedia AI+",
@@ -2374,30 +2398,6 @@
       "title": "ドコモ、dカードの不正利用調査にAI導入。判定業務を簡素化し迅速な対応へ",
       "uid": "6565f28e82b383d9",
       "url": "https://ai.watch.impress.co.jp/docs/news/2164871.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-15T03:45:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "テックタッチは、AIエージェントが業務画面を通じてシステムを操作する「Techtouch UI Agent」を発表した。APIがないWebシステムでも改修不要で入力から添付までを自動実行できる。",
-      "title": "「APIがない既存システム」でもAIが操作可能に――RPAともCUAとも違う新手法",
-      "uid": "851f4b31b893dbb1",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-15T03:32:42+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "DeepSeekは、新モデル「DeepSeek-V4.1-Flash-1214」を公開し、Web、アプリ、APIでの提供およびHugging FaceとModelScopeでのオープンソース公開を開始した。APIの呼び出し方法に変更はない。",
-      "title": "「DeepSeek-V4.1-Flash-1214」公開、自律性と速度を向上",
-      "uid": "18d622d4f6356f52",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164860.html",
       "vendor": "Impress AI Watch"
     }
   ]
