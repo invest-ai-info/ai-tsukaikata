@@ -95,6 +95,48 @@
       "vendor": "OpenAI"
     },
     {
+      "first_seen": "2026-12-19T00:35:03.014499+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "summary_ja": "資産運用会社がAIで業務効率化を実現した\n事務作業の自動化や独自ツールの開発を実施\n問題が大きくなる前に早期発見できるようになった",
+      "summary_source": "gemini",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "uid": "0efe88e499d80a15",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-19T00:35:03.014499+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary_ja": "Qodoがコード確認を従来より1.5倍高速化した\n消費トークン数を50%削減しバグ発見率も向上させた\n新モデルにより効率と成果が改善された",
+      "summary_source": "gemini",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "uid": "b39a58201dc68d35",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-19T00:35:03.014499+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-18T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "summary_ja": "EtchedのチップでOpenAIモデルの処理が高速化した\n28時間で専用プログラムを構築し最適化を実施\n想定パフォーマンスの97%に到達した",
+      "summary_source": "gemini",
+      "title": "From better models to faster inference with Etched",
+      "uid": "34747bac9025d4d8",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-17T22:50:36.577716+00:00",
       "importance": "minor",
       "label": "Claude Code",

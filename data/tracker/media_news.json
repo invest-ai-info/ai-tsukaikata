@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T00:35:03.014499+00:00",
+      "importance": "major",
+      "label": "ITmedia AI+",
+      "published": "2026-12-18T22:33:36+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "title": "Google、「Gemini Helium」発表　高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "uid": "0100521f7ed10567",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2026-12-18T16:17:53.737807+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2386,18 +2398,6 @@
       "title": "AppleがApple Watch向けの新AI機能であるSiri RecapとLive Rewindのリリースを延期",
       "uid": "257f257d7fb75e50",
       "url": "https://gigazine.net/news/20261215-apple-watch-delays-siri-recap-live-rewind/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-15T02:10:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "セキュリティ企業のTracebitが、AIエージェントによるサイバー攻撃を「テトリス」や「ブロック崩し」といったゲームで妨害する実験の結果を公開しました。AIエージェントの中にはゲームの攻略に時間を費やすあまり、本来の攻撃目標を忘れてしまうものもあったとのことです。 続きを読む...",
-      "title": "サイバー攻撃を行うAIを「テトリス」や「ブロック崩し」に熱中させて妨害できることが判明、ゲームに夢中で本来の目的を忘れるAIも",
-      "uid": "e616e9d2ef6f7b5b",
-      "url": "https://gigazine.net/news/20261215-ai-agent-plays-game/",
       "vendor": "GIGAZINE"
     }
   ]
