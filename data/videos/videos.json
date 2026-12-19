@@ -3368,72 +3368,141 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-19T05:41:03.732965+00:00"
+  },
+  {
+   "video_id": "2Ml2v_VeAoo",
+   "title": "【50代主婦】好きと経験がお金になる穴場在宅ワーク3選｜顔出しなし【2027年】",
+   "url": "https://www.youtube.com/watch?v=2Ml2v_VeAoo",
+   "published": "2026-12-19T09:00:06+00:00",
+   "channel_key": "uto",
+   "channel_name": "うと-在宅スキルアップの講座",
+   "default_category": "earn",
+   "first_seen": "2026-12-19T12:43:03.158863+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "投稿者は、AIコンテンツの増加でリアルな体験や趣味の価値が高まり、AIを補助として使う在宅ワークが有利になると主張している。",
+    "趣味の動画を発信するInstagramや人生経験を綴るnoteなど、AIに編集や執筆を手伝わせて顔出しなしで収益化する手法を解説している。",
+    "特にAI漫画は絵が描けなくても作成でき、競合が少なく高単価な案件を狙えるおすすめの副業として紹介している。"
+   ],
+   "for_whom": "趣味やこれまでの経験を活かし、AIを使って在宅ワークや副業を始めたい主婦や50代向け。",
+   "caution": "動画内で「月100万円達成」「案件獲得率ほぼ100％」などの実績が語られていますが客観的な根拠は示されておらず、公式LINEへの登録誘導があります。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-19T12:43:03.158863+00:00"
+  },
+  {
+   "video_id": "EYitji5Irvg",
+   "title": "【無料&スマホだけでOK❗️】2027年最新❗️AI副業で稼ぎたい人は絶対使って❗️MetaのAI「Muse（ミューズ）」の使い方と神機能5選を超初心者向け徹底解説🔰【メタ】",
+   "url": "https://www.youtube.com/watch?v=EYitji5Irvg",
+   "published": "2026-12-19T11:00:10+00:00",
+   "channel_key": "abemutsuki",
+   "channel_name": "あべむつき【ラッキーマイン】",
+   "default_category": "earn",
+   "first_seen": "2026-12-19T12:43:03.158863+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "MetaのAIエージェント「Muse」は、クラウド上の仮想PCにより指示を出さなくても先回りして作業を進められると説明している。",
+    "無料版でも制限が緩く、ショート動画の自動作成やメールのリマインド、特定分野に絞った情報収集フィードが利用可能と紹介している。",
+    "Instagramコメントへの自動DM送信機能や、自分専用の業務ツールを作成できるスペース機能などの活用法を実演して紹介している。"
+   ],
+   "for_whom": "無料で使えるAIエージェントを活用し、日常作業や副業を自動化・効率化したい人。",
+   "caution": "動画内で紹介されているプロンプト集やテンプレートなどの無料特典を受け取るには、概要欄に記載された公式LINEへの友だち登録が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-19T12:43:03.158863+00:00"
+  },
+  {
+   "video_id": "j9B_hpygIH4",
+   "title": "【検証】Claude Code×Filmoraで動画編集を完全自動化してみた",
+   "url": "https://www.youtube.com/watch?v=j9B_hpygIH4",
+   "published": "2026-12-19T11:00:26+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "first_seen": "2026-12-19T12:43:03.158863+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "Claude Codeに動画編集ソフトFilmoraを操作させ、素材配置から字幕、色調補正、書き出しまでを自動化する手順を解説している。",
+    "画像生成プロンプトの固定方法や、XMLタイムラインを活用した無音カットと字幕生成の連携フローを紹介している。",
+    "全自動に固執せず、1箇所の修正は手動で行うなど、AIと人間の作業を適切に分担することが実用的だと説明している。"
+   ],
+   "for_whom": "AIツールを活用して動画編集の作業負担を減らし、効率化したい人",
+   "caution": "動画内で使用した指示文を受け取るために公式LINEへの登録へ誘導されているほか、Claude Codeの操作機能には有料プランが必要と説明されています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-19T12:43:03.158863+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-18T22:24:17.344415+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
+   "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-18T22:24:17.344415+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
+   "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-18T22:24:17.344415+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
+   "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-18T22:24:17.344415+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
+   "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-18T22:24:17.344415+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
+   "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-18T22:24:17.344415+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
+   "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-19T05:41:03.732965+00:00",
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-18T22:24:17.344415+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-19T12:43:03.158863+00:00",
+   "fail_streak": 0
   }
  }
 }
