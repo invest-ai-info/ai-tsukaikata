@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T06:20:47.072036+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-19T04:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
+      "title": "AI時代に必要なのは“スクショ力”だった　横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "uid": "8708340f267b2c69",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-19T06:20:47.072036+00:00",
+      "importance": "major",
+      "label": "CNET Japan",
+      "published": "2026-12-19T03:50:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Googleは12月18日（現地時間）、複数の手順を伴う作業を高速化した新AIモデル「Gemini Helium」（ヘリウム）を発表した。同日から世界各地で順次提供を始め、無料版の「Gemini」アプリにも導入した。",
+      "title": "Google、新AIモデル「Gemini Helium」を発表　処理を高速化、無料版にも導入",
+      "uid": "84fcf95230f5cff2",
+      "url": "https://japan.cnet.com/article/35256644/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-19T06:20:47.072036+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-19T02:30:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米OpenAIは12月17日（現地時間）、Apple WatchでChatGPTのAIアシスタント「dot」と音声通話やメッセージのやり取りができるようになったと発表した。iPhoneを使ってサインインした後は、Apple WatchがWi-Fiか携帯電話回線につながっていれば、iPhoneを家に置いたままでも使える。",
+      "title": "Apple WatchでChatGPTの「dot」と音声で対話　iPhoneを家に置いたままでOK",
+      "uid": "e5488cd023ee5c3e",
+      "url": "https://japan.cnet.com/article/35256633/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-19T06:20:47.072036+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-19T02:05:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米OpenAIは12月18日（現地時間）、「ChatGPT」のデスクトップアプリと「Codex」の開発ツールについて、インテル製プロセッサーを搭載したMac（Intel Mac）での公式サポートを2027年1月15日に終了すると発表した。インストール済みのアプリやツールを無効にする予定はないが、終了後は更新版を提供しても互換性や不具合の修正を保証しない。",
+      "title": "OpenAI、Intel Mac向けChatGPTアプリとCodex開発ツールのサポート終了　2027年1月15日で",
+      "uid": "ad65dc95aadedb8e",
+      "url": "https://japan.cnet.com/article/35256634/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-19T06:20:47.072036+00:00",
+      "importance": "major",
+      "label": "CNET Japan",
+      "published": "2026-12-19T01:40:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Anthropicは12月17日（現地時間）、AIモデルのすり替えを見抜く手掛かりとなる研究用ソフト「FlashProve」の改良版を公開した。利用者は、受け取った回答がAI事業者の約束したモデルの出力に十分近いかどうかを確かめられる。今回の改良で、事業者はモデルの詳しい設計を利用者に明かさずに済むようになった。",
+      "title": "AstraやFableの新版、発表直後は凄いけど時間が経つと…　的な疑いも解消？ Anthropicが「本当にそのモデルか」を検証する技術",
+      "uid": "88b659e8c2f558bd",
+      "url": "https://japan.cnet.com/article/35256637/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-19T06:20:47.072036+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-19T01:20:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米OpenAIは12月18日（現地時間）、音声や文字の指示でパソコンの操作を代行する「Skydive」が、Windows版のChatGPTデスクトップアプリでも使えるようになったと発表した。14日にMac版で提供を始めた際は、Windows版への対応を「近日中」としていた。",
+      "title": "ChatGPTの爆速パソコン操作「Skydive」、Windowsにも対応　Plusは期間限定で週最大1時間無料",
+      "uid": "492827c37491ab18",
+      "url": "https://japan.cnet.com/article/35256638/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-19T06:20:47.072036+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-19T01:15:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Anthropicは12月18日（現地時間）、AI「Claude」がメールなどから2段階認証のコードを探し、利用者の承認を得てウェブサイトに入力する機能を「Team」プランで正式に提供し始めたと発表した。",
+      "title": "Claudeがメールから2段階認証コードを探し、承認後に入力　正式提供",
+      "uid": "0305f212bd8091e7",
+      "url": "https://japan.cnet.com/article/35256635/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-19T06:20:47.072036+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-19T01:05:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "対話型AI「Claude」を開発する米Anthropicの時価総額が12月18日（現地時間）、終値ベースで初めて2兆ドルを超えた。米ナスダック市場での終値は前日比12.8％高の155.07ドル。これに新規株式公開（IPO）後の発行済み株式数約133億7000万株を掛けると、時価総額は約2兆700億ドルとなる。",
+      "title": "Anthropicの時価総額、終値ベースで初の2兆ドル超え　株価は公開価格比87％高",
+      "uid": "6623fe50af8228be",
+      "url": "https://japan.cnet.com/article/35256632/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-19T00:35:03.014499+00:00",
       "importance": "major",
       "label": "ITmedia AI+",
@@ -2303,102 +2399,6 @@
       "uid": "18d622d4f6356f52",
       "url": "https://ai.watch.impress.co.jp/docs/news/2164860.html",
       "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-15T03:22:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "東京大学発のベンチャー企業であるParakeetが文字起こしAI「Kanaria v1.0」を公開しました。比較的小型なモデルで、高性能GPUを搭載していないPCでもCPUだけで高速な文字起こしが可能です。 続きを読む...",
-      "title": "CPUだけで文字起こしできるAIモデル「Kanaria v1.0」を東大発ベンチャーのParakeetが公開したので使ってみた",
-      "uid": "08634e7ee0fdd9f1",
-      "url": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-15T03:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "アナログな不動産業界にも、AI活用による生産性向上の波が来つつある。アナログだったからこそ、ハイテクの活用は業界の生産性を飛躍的に向上させる可能性もある。アナログな不動産業界のフシギとAIをテーマに、その可能性をひも解く。",
-      "title": "倒産は過去最多の水準　「街の不動産屋」をAIはどう変えるのか",
-      "uid": "831e6f745128cfb3",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-15T02:57:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AI企業がAIのトレーニングのために海賊版書籍をダウンロードしたことで提訴されたり、数百万冊の紙の本を裁断してスキャンした上で原本を廃棄していたことで批判を集めたりしています。そんな中、MetaがAIトレーニング用の書籍スキャンのためにスキャナーを買いまくっていたことが社内記録から判明しました。 続きを読む...",
-      "title": "MetaがAIの学習に書籍を使うため一時的に世界中のスキャナーを買い占めていたことが明らかに",
-      "uid": "ece0231388435f7d",
-      "url": "https://gigazine.net/news/20261215-meta-book-scanning/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "major",
-      "label": "GIGAZINE",
-      "published": "2026-12-15T02:45:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "OpenAIは2026年12月14日、音声やテキストで指示するだけでPCをリアルタイムに操作できるChatGPTの新機能「Skydive」を発表しました。従来のコンピューター操作機能と比較して最大26倍の応答速度を実現しており、ユーザーはAIと同じ画面を見ながら共同で作業を進めることができます。一方で、ChatGPTやCodexの利用枠を大量に消費するという難点もあります。 続きを読む...",
-      "title": "OpenAIが音声でPCをリアルタイムに操作できるAI機能「Skydive」を発表、従来より最大26倍の応答速度を実現",
-      "uid": "35efe3d749ee4b1a",
-      "url": "https://gigazine.net/news/20261215-openai-skydive/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-15T02:42:40+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "Claudeを使えば、ユーザー個々のニーズに応じたウィジェットを素早く作成可能だ。",
-      "title": "Claudeで「自分用スマホウィジェット」すぐ作れる　iPhone、Android対応",
-      "uid": "9ed90793e3388f80",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-15T02:40:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AndroidとiPhone用の「ウィジェット」を作成できる機能をClaudeで利用できるようになりました。Claudeに作成を依頼するだけでいいそうです。 続きを読む...",
-      "title": "スマホのウィジェットを作れる機能がClaudeに追加される",
-      "uid": "e38a0c704ae11e50",
-      "url": "https://gigazine.net/news/20261215-claude-widget/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "major",
-      "label": "Impress AI Watch",
-      "published": "2026-12-15T02:38:18+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "Red Hatは、エンタープライズAIプラットフォームの最新バージョン「Red Hat AI 3.6」を発表した。12月下旬に一般提供予定。",
-      "title": "Red Hat、自律型エージェント対応を強化したエンタープライズAI基盤「Red Hat AI 3.6」を発表",
-      "uid": "c7627ee5b9a87895",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164785.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "major",
-      "label": "GIGAZINE",
-      "published": "2026-12-15T02:25:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AppleがApple Watch向けの新機能として用意してきた、周囲の音を聞き取って会話の内容を大まかに要約してもらうことができる「Siri Recap」と、最大15秒前までの会話内容を文字起こしすることができる「Live Rewind」のリリースを延期したことが明らかになりました。 続きを読む...",
-      "title": "AppleがApple Watch向けの新AI機能であるSiri RecapとLive Rewindのリリースを延期",
-      "uid": "257f257d7fb75e50",
-      "url": "https://gigazine.net/news/20261215-apple-watch-delays-siri-recap-live-rewind/",
-      "vendor": "GIGAZINE"
     }
   ]
 }
