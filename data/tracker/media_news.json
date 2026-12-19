@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-19T22:13:40.472199+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-19T21:05:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米SpaceX Super Intelligence（SpaceXSI）は12月17日（現地時間）、ソフトウェア開発支援ツール「Grok Build」で、手元にMacがなくてもiPhoneアプリの開発やテストをAIに任せられるようになったと発表した。AIはクラウド上の仮想Macを使って作業する。ウェブで開発環境を設定しておけば、スマートフォンからアプリの修正を指示し、修正後の動きを動画で確認でき…",
+      "title": "「Grok Build」に仮想Mac　手元にMacがなくてもiPhoneアプリを開発・テスト",
+      "uid": "759d035d42b3a0df",
+      "url": "https://japan.cnet.com/article/35256651/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-19T13:17:54.282939+00:00",
       "importance": "major",
       "label": "CNET Japan",
@@ -2387,18 +2399,6 @@
       "uid": "d1d8e2c381114ccd",
       "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
       "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-15T03:47:48+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "NTTドコモ・フィナンシャルグループ（以下、ドコモFG）はNTTドコモと協業し、「dカード」の不正利用調査業務の一部にAIを活用した新たな仕組みを導入したことを12月15日に発表した。",
-      "title": "ドコモ、dカードの不正利用調査にAI導入。判定業務を簡素化し迅速な対応へ",
-      "uid": "6565f28e82b383d9",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164871.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }
