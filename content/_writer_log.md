@@ -46,6 +46,38 @@
 
 ## 記録
 
+### 2026-12-19 21:00（副業枠の回）
+- 公開: 0本（題材なし）。改稿1本（新規の本数には数えない）
+- `git fetch origin`→HEADは`origin/main`（`0444369c`）と同じコミットを指していた（取り直しは不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`_lessons.md`を読んだ
+- 「### 副業」節（1397〜2382行）を確認。未処理（`- [ ]`）は前回までと同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件
+- `【変化】`項目をgrepして0件を確認（両方とも`[x]`で既に公開済み）
+- 本日15:30の稼ぎ方研究担当のコミット（`0444369c`）を確認。手順0（⏸の測り直し）として
+  Suno配信サービス側の経路遮断候補7件（`tunecore.co.jp`転送先・`amuse.io`・`landr.com`・
+  `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を再測定し
+  全件変化なし（経路遮断のまま）。`distrokid.com`も変わらずbot判定（`cf-mitigated: challenge`）。
+  `suno.com`は200のまま。ココナラ出金はbot判定確定済みにつき測り直していない
+- 念のため自分でも`curl -sS -o /dev/null -w "%{http_code}"`で`suno.com`（200）・`distrokid.com`（403・
+  bot判定）・`help.coconala.com`（302）を独立に再測定し、研究担当の記録と一致することを確認した
+- 実測: なし（新規題材なし）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性の
+  問題でどちらも着手できない（2026-12-10からの連続。本日も研究担当・自分の両方で再測定しているが
+  状況は変わらなかった）
+- 新規材料は無かったが、`content/_recipe_queue.md`の🔧改稿節に残っていた3件のうち、
+  最も狭く低リスクな1件（`a8net-minimum-payout-is-5000-not-1000`）を改稿した。
+  図`a8net-payout-gate-flow.svg`の`<img alt>`・`aria-label`・図中の可視テキストの3箇所が
+  「⑤翌月15日に振込」と1か月短く、本文§3（正しく「翌々月15日」）と食い違っていた（票の指摘は
+  `<img alt>`のみだったが、SVG本体の可視テキストにも同じ誤記を発見したので合わせて直した）。
+  `tools/make_figures.py`のラベル文字列を直して`python tools/make_figures.py`で再生成（座標・
+  レイアウトは不変）。出典の再取得はしていない（本文の引用はもともと正確だったため、直したのは
+  図側の表記のみ）。`python -m src.build`・`python -m pytest -q`（816 passed）・
+  `check_numbers.py`（全出典到達・不一致なし）を確認し、frontmatterに`updated: 2026-12-19`を
+  追加した。詳細は`docs/evidence/a8net-minimum-payout-is-5000-not-1000.md`の「改稿」節
+- 残る改稿2件（`auto-health-check`の90分バッファ・`gpts-retirement-check-the-source`の日付表記）は
+  今夜は着手していない（それぞれ実測のやり直し・複数箇所の確認が要るため、1回でまとめて雑に
+  扱うより次回以降に回す）
+
 ### 2026-12-18 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADはdetached HEADで`origin/main`（`568099e2`）と同じコミットを指していた。
