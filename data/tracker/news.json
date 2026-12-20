@@ -6391,18 +6391,6 @@
       "uid": "7e8fdfd4fe62664f",
       "url": "https://openai.com/index/expanding-openai-academy-with-new-learning-paths",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-22T22:13:40.421152+00:00",
-      "importance": "major",
-      "label": "Qwen 新モデル",
-      "published": "2026-09-21T03:05:54+00:00",
-      "source_id": "openrouter-qwen",
-      "summary": "Qwen3.8 Omni Flash is an omni-modal reasoning model from Alibaba, the first Qwen model built around agentic capabilities with native audio-video understanding. It is suited for audio-video analysis a…",
-      "title": "qwen/qwen3.8-omni-flash",
-      "uid": "546db30f09f618d5",
-      "url": "https://openrouter.ai/qwen/qwen3.8-omni-flash",
-      "vendor": "Alibaba Qwen"
     }
   ]
 }
