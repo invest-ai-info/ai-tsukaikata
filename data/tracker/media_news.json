@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-20T22:29:02.904719+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-20T22:15:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Microsoftのサティア・ナデラ最高経営責任者（CEO）は12月20日付の論考で、サイバー攻撃を防ぐ側が攻撃者より先に最新のAIを使えるようにすべきだと提言した。防御に使うAIの利用料を、計算にかかる実費に抑える仕組みも提案した。",
+      "title": "防御用AI「原価で提供を」--マイクロソフトのナデラCEOが緊急提言　人類史の「火の利用」に例え",
+      "uid": "eb133192b37d119d",
+      "url": "https://japan.cnet.com/article/35256679/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-20T22:29:02.904719+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-20T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "「Google Workspace」の開発AI統合やOpenAI「GPT-6.3 Astra」「Skydive」の発表、「Microsoft 365 Copilot」の拡張機能など、情シスやIT担当者が押さえるべき12月11?17日のニュースをピックアップ。重要度順に要点を整理する。",
+      "title": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "uid": "8a24f00408ef1aaa",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-20T22:29:02.904719+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-20T21:45:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "Google DeepMindでAIの判断の仕組みを研究するチームを率いていたニール・ナンダ氏が、Googleを退社し、各国政府にAI開発のペースを落とすよう求めた。12月18日付の英紙ガーディアンへの寄稿で、開発が速すぎて、AIが不正を働く兆候を見抜く技術の研究が追いつかないとの見方を示した。",
+      "title": "AIの不正、ヒトが見抜けるのは「あと半年〜1年」--Google DeepMind研究チーム責任者が退社　開発減速求める",
+      "uid": "1842b07accd7dd05",
+      "url": "https://japan.cnet.com/article/35256672/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-20T18:29:30.632482+00:00",
       "importance": "major",
       "label": "Publickey",
@@ -2363,42 +2399,6 @@
       "uid": "1c0ee20e1d23fc96",
       "url": "https://japan.cnet.com/article/35256377/",
       "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-15T07:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "NVIDIAのBlackwell UltraフラッグシップモデルであるB300は、規制によりアメリカから中国への輸出が制限されています。それにもかかわらず、中国のテクノロジー大手であるBaidu(百度)がGitHubに公開したバグ報告でB300を使用している痕跡が見つかっているほか、TencentとAlibabaのAIモデルにもNVIDIA製Blackwell GPUの特徴的な計算パターンが残っ…",
-      "title": "Baidu・Tencent・Alibabaの新型AIモデルにNVIDIAの輸出規制対象であるBlackwell GPUの痕跡が見つかる、中国本土に規制対象のGPUを配備したAI研究所が6か所存在か",
-      "uid": "71d5379f3521037d",
-      "url": "https://gigazine.net/news/20261215-tencent-alibaba-nvidia/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "major",
-      "label": "Impress AI Watch",
-      "published": "2026-12-15T06:44:09+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "イーセットジャパンは、同社の専門家がサイバーセキュリティの主要分野ごとに今後の見通しを発表した。ESETは、欧州連合（EU）に本社を置くセキュリティ企業であり、ウイルス対策・総合セキュリティソフトなどを提供している。",
-      "title": "AIを悪用した脅威がインフラにまで及ぶ？ ESETが2027年の脅威予測を発表",
-      "uid": "aca2dfc09d3d54c5",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164958.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-15T06:38:10+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "Sakana AIは12月15日、コーディングエージェント「Sakana Code」と、オーケストレーションモデルの最新版「Fugu Max v2」を公開した。Sakana Codeは、「Sakana Fugu」の最新モデルFugu Max v2と組み合わせることで、コストパフォーマンスにおいて高性能と低コストを両立する。",
-      "title": "Sakana AI、「Fugu Max v2」を標準搭載する「Sakana Code」公開 コアとCLIをApache 2.0で公開、プラグインやWasmで拡張",
-      "uid": "d934dcfaef1cfa0a",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164954.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }
