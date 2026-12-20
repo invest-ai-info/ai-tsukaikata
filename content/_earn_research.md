@@ -1376,68 +1376,7 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
 
 - →保管: 2026-12-16 — 見張り: 3本照合・変化0件
 
-### 2026-12-17 — 見張り: 3本照合・変化0件
-
-**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
-
-1. **Suno配信サービス**＝行に書かれた候補8件（`tunecore.co.jp`→転送先`www.tunecore.co.jp`・
-   `amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・
-   `theorchard.com`・`distrokid.com`）を`curl`で再測定。`tunecore.co.jp`自体は301を返すが
-   転送先は変わらず`CONNECT tunnel failed, response 403`、残り6件（`distrokid.com`を除く）も
-   同じ経路遮断（agent-proxyログで`connect_rejected, HTTP 403`を確認）。`distrokid.com`はヘッダで
-   `cf-mitigated: challenge`を再確認＝bot判定のまま不変。`suno.com`は変わらず200。**「印を消す条件」は
-   未達**のため⏸は維持
-2. **ココナラ出金**（`help.coconala.com`）＝2026-11-26にbot判定へ切り分け済みのため、規則
-   （「bot判定は以後その項目は測り直さない」）に従い対照の`coconala.com`（200）だけ再確認し、
-   この項目自体は測り直さなかった
-
-**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い2本〈2026-12-10〉
-`skima-ai-illustration-not-allowed`・`udemy-97-or-37-who-brings-the-student`と、次に古い
-2026-12-11の3本タイの中で表の並び順が最も早い`x-pay-before-you-earn`を選んだ）:**
-
-| slug | 結果 |
-|---|---|
-| `skima-ai-illustration-not-allowed` | 変化なし（`check_numbers.py`＝出典4/4件取得・照合8/9個一致。
-  未照合「12%」は全角「％」で書かれているため機械は拾えない＝`curl`で`guide/payment`を再取得し
-  目で確認、基本の販売手数料「50,001円以上：12％」が原文に存在し記事と一致。
-  `landing/user/fee_change_notice`の受取額15,600円・16,800円・17,200円、`guide/payment`の
-  振込手数料385円も原文と照合し一致） |
-| `udemy-97-or-37-who-brings-the-student` | 開けず＝経路遮断（`check_numbers.py`＝出典3件のうち
-  `support.udemy.com`2件が`URLError`。`curl`で再確認すると`CONNECT tunnel failed, response 403`
-  「no rule or network setting allows this host」＝許可リスト外のまま。前回〈2026-12-10〉と
-  同じ状態。残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・
-  10.8%〉は記事の計算値で出典に無くて当然） |
-| `x-pay-before-you-earn` | 開けず＝bot判定（`check_numbers.py`＝出典5件のうち`help.x.com`4件が
-  `HTTPError`。`curl`で確認すると`cf-mitigated: challenge`付き403＝前回〈2026-12-11〉と同じ
-  状態。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
-
-🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、埋め込みJSONの
-`publishedAt`で本日公開ぶんを特定（h3見出しの一覧だけでは新旧の区別がつかないため）。
-本日〈12/17〉公開は2件＝「noteで今年を振り返ろう！抽選でAmazonギフトカードが当たる
-「年末年始 投稿キャンペーン」を開催します」「すてきな出会いがこれからも生まれる場所に。
-みんなの投稿が1億件を超えました」。どちらも読者向けキャンペーン・プラットフォームの
-節目告知で、クリエイターの手数料・入金条件・規約・収益化の条件には無関係と判断。
-「今年をふりかえる質問に答えて」「積水ハウス×note」「【予告】12/18から年末年始
-ポイントバックキャンペーン」「【期間限定】無料メンバーシップ」「新しい『好き』と
-出会える『2026年グッドレビュー50選』」は前回〈12/16〉と同じ項目で判断も不変。
-
-`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
-キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの
-型の題材は本日は見つからなかった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため
-補充はしない。
-
-詰まったところ＝前回までと変わらず、`pixta.jp`・`helpx.adobe.com`・`help-note.com`・
-`support.udemy.com`・`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・
-`tunecore.co.jp`（転送先）・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
-`artists.spotify.com`・`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・
-`distrokid.com`はbot判定のままで、いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・
-Suno配信サービス＝残り候補も経路遮断で条件未達）は規則どおり維持。
-
-- →保管: 2026-12-17 見張り3本照合・変化0件。`skima-ai-illustration-not-allowed`は全角％の
-  12%を目で確認し変化なし、`udemy-97-or-37-who-brings-the-student`は経路遮断で変化なし、
-  `x-pay-before-you-earn`はbot判定で変化なし。お知らせページ（note）も確認・本日公開2件は
-  いずれもキャンペーン/節目告知で無関係。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断
-  候補も不変で条件未達）は規則どおり維持
+- →保管: 2026-12-17 — 見張り: 3本照合・変化0件
 
 ### 2026-12-18 — 見張り: 3本照合・変化0件
 
