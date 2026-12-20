@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-20T18:29:30.632482+00:00",
+      "importance": "major",
+      "label": "Publickey",
+      "published": "2026-12-20T15:34:00+00:00",
+      "source_id": "media-publickey",
+      "summary": "JavaScriptに興味を持つ世界中のIT技術者約2627人が回答したアンケートの結果をまとめた「State of JavaScript 2026」が公開されました。 State of JavaScriptは、JavaScriptに関する...",
+      "title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "uid": "8c9c578ef165b25e",
+      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "vendor": "Publickey"
+    },
+    {
       "first_seen": "2026-12-20T13:26:57.408441+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2386,18 +2398,6 @@
       "title": "Sakana AI、「Fugu Max v2」を標準搭載する「Sakana Code」公開 コアとCLIをApache 2.0で公開、プラグインやWasmで拡張",
       "uid": "d934dcfaef1cfa0a",
       "url": "https://ai.watch.impress.co.jp/docs/news/2164954.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "major",
-      "label": "Impress AI Watch",
-      "published": "2026-12-15T06:16:33+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "ソフトバンクは12月15日、AIプラットフォーマーとして培ってきた技術やソリューションを世界の通信事業者に本格展開するにあたり、新たなブランドコンセプト「AI INNOVENDOR」（エーアイ・イノベンダー）を策定したと発表した。",
-      "title": "ソフトバンク、AI事業の新ブランド「AI INNOVENDOR」を発表",
-      "uid": "81eada031ea81360",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164944.html",
       "vendor": "Impress AI Watch"
     }
   ]

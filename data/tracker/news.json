@@ -6311,30 +6311,6 @@
       "uid": "eb1cbeaccd8fcaed",
       "url": "https://www.anthropic.com/features/ebola-response",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-21T19:33:20.574647+00:00",
-      "importance": "major",
-      "label": "Grok 新モデル",
-      "published": "2026-09-21T16:19:01+00:00",
-      "source_id": "openrouter-xai",
-      "summary": "Grok 4.7 is SpaceXAI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6. It is particularly strong at long-running software engineering tasks, verifying its own work,…",
-      "title": "x-ai/grok-4.7",
-      "uid": "e1a43342eb8fde28",
-      "url": "https://openrouter.ai/x-ai/grok-4.7",
-      "vendor": "xAI"
-    },
-    {
-      "first_seen": "2026-11-03T21:04:29.813658+00:00",
-      "importance": "minor",
-      "label": "Grok 新モデル",
-      "published": "2026-09-21T16:19:01+00:00",
-      "source_id": "openrouter-xai",
-      "summary": "Grok 4.7 is SpaceXAI's flagship model for coding, agentic tasks, and knowledge work, succeeding Grok 4.6. It is particularly strong at long-running software engineering tasks, verifying its own work,…",
-      "title": "x-ai/grok-4.7:batch",
-      "uid": "ce0212d89d537ac1",
-      "url": "https://openrouter.ai/x-ai/grok-4.7:batch",
-      "vendor": "xAI"
     }
   ]
 }
