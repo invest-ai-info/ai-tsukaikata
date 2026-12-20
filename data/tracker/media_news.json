@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-20T01:04:36.077796+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-20T00:01:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Anthropicは12月17日（現地時間）、対話型AI「Claude」の表計算機能「Claude Sheets」の正式提供を始め、無料版を含む全プランに順次展開すると発表した。11月に公開したベータ版は有料プラン向けだった。チャットで作りたい表を伝えると、Claudeが数式を組み込んだ表を作成する。編集権限を持つ利用者は、Claudeと一緒に同じ表を同時に編集できる。",
+      "title": "「Claude」の表計算、無料版にも　関数は「やりたいこと」を言葉で伝えればOK",
+      "uid": "35dd8f27e1d44f67",
+      "url": "https://japan.cnet.com/article/35256656/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-20T01:04:36.077796+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-19T23:45:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Anthropicは12月18日（現地時間）、対話型AI「Claude」を使ってさらに高性能なAIを開発する研究に、新たな制限を設けると発表した。次期「Claude Opus」に、より少ない半導体で言語モデルを一から学習させる方法を考えるよう頼むと、アプリでは旧モデルに切り替わる場合がある。同社の研究用AIは制限の対象外だ。",
+      "title": "「AIがより賢いAIを作る」連鎖を警戒　Anthropic、Claudeの能力を意図的に制限",
+      "uid": "3368b253060655bd",
+      "url": "https://japan.cnet.com/article/35256655/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-20T01:04:36.077796+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-19T23:17:45+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "uid": "031f71912609501b",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-20T01:04:36.077796+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-19T22:32:15+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
+      "uid": "6a6502795aec2fa3",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2026-12-19T22:13:40.472199+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2350,54 +2398,6 @@
       "title": "動画生成AI「Kling 4.5 Preview」で作った“日本風アニメ”に驚き　「カメラワークやばい」「AIアニメもここまで来たか」",
       "uid": "61d8644afb6cf92e",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-15T04:43:58+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "Sakana AIは、オープンソースのコーディングエージェント「Sakana Code」を発表した。",
-      "title": "Sakana AI、エージェントハーネス「Sakana Code」　オープンソースで公開、先着でクレジット10ドル分も無料提供",
-      "uid": "3d1efb866652adec",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "major",
-      "label": "GIGAZINE",
-      "published": "2026-12-15T04:25:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "GoogleがAIモデル・Geminiとの継続的な会話を通じてタスクを完了させる「Geminiエージェント」を無料でグローバル展開することを発表しました。 続きを読む...",
-      "title": "連続した会話で動作する新しい「Geminiエージェント」登場、音声で会話できるGemini Liveもリアルタイムでエージェントがタスクを処理できるアップデートを提供開始",
-      "uid": "c256367e4fad871d",
-      "url": "https://gigazine.net/news/20261215-gemini-agent/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-15T04:18:23+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "Googleは、Geminiの新たな機能「Gemini agent」を米国、カナダ、オーストラリア、韓国から順次提供を開始した。来年初頭にはさらに多くの国へ拡大する予定。",
-      "title": "会話の中から能動的にさまざまな用事をこなしてくれる「Gemini agent」 Gemini Liveにもエージェント機能を追加！",
-      "uid": "43f6e64472615ad3",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2164882.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-15T12:44:28.262770+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-15T04:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "丸紅情報システムズは、AI自動3Dデータ変換サービス「theia」のサブスクリプション販売を開始すると発表した。AIが2D図面の投影図や寸法を自動認識し、最短1時間で製造に活用できる3Dモデルを生成する。STEP形式に加え、各種パラメトリック3D CADのネイティブファイル形式でのデータ取得にも対応する。",
-      "title": "蓄積された2D図面をAIで3Dモデル化",
-      "uid": "d1d8e2c381114ccd",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
       "vendor": "ITmedia AI+"
     }
   ]

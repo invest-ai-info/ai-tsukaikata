@@ -6403,20 +6403,6 @@
       "uid": "546db30f09f618d5",
       "url": "https://openrouter.ai/qwen/qwen3.8-omni-flash",
       "vendor": "Alibaba Qwen"
-    },
-    {
-      "first_seen": "2026-09-21T14:14:39.880727+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-21T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Using GPT-5.6, V7 turns scattered company files into context agents can use to complete complex, source-linked work.",
-      "summary_ja": "V7がAIに社内の情報を活用させる新技術を提供しました\nGPT-5.6を使い、散らばった社内文書をAIが利用できる情報に変換\nAIは情報源をたどれる複雑な仕事をこなせるようになります",
-      "summary_source": "gemini",
-      "title": "How V7 gives AI agents institutional memory",
-      "uid": "889d69a37f19e277",
-      "url": "https://openai.com/index/v7",
-      "vendor": "OpenAI"
     }
   ]
 }
