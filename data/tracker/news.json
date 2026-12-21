@@ -6269,48 +6269,6 @@
       "uid": "049caec63a8d7eed",
       "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-22T18:57:17.477656+00:00",
-      "importance": "major",
-      "label": "Anthropic 公式ニュース",
-      "published": "2026-09-22T00:00:00+00:00",
-      "source_id": "anthropic-news",
-      "summary": "Opus 5.5 performs at the level of Claude Fable 5.1 on most work and costs 40% less to run than Opus 5.",
-      "summary_ja": "新しいAIモデル「Claude Opus 5.5」が出た\n多くの作業で「Fable 5.1」と同等の性能を持つ\n旧モデル「Opus 5」より利用費用が40%安い",
-      "summary_source": "gemini",
-      "title": "Introducing Claude Opus 5.5",
-      "uid": "b662ab45e4f3a11f",
-      "url": "https://www.anthropic.com/claude-opus-5-5",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-22T18:57:17.477656+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-22T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI outlines priorities and principles for rigorous, secure, and independent third-party AI safety assessments of frontier models and safeguards.",
-      "summary_ja": "OpenAIがAIの安全評価に関する指針を発表\n第三者機関による評価の優先事項と原則を示した\n最先端AIモデルとその安全対策が対象となる",
-      "summary_source": "gemini",
-      "title": "Priorities and principles for effective third party assessments",
-      "uid": "0bfaede3fcf1448f",
-      "url": "https://openai.com/index/priorities-principles-third-party-assessments",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-23T17:07:31.530680+00:00",
-      "importance": "minor",
-      "label": "Anthropic 公式ニュース",
-      "published": "2026-09-22T00:00:00+00:00",
-      "source_id": "anthropic-news",
-      "summary": "A rare strain of Ebola, with no confirmed vaccine, is spreading through the east of the Democratic Republic of Congo. World health organizations are using Claude to move as fast as possible to combat…",
-      "summary_ja": "エボラ出血熱の対策にAI「Claude」が使われている\nコンゴ東部でワクチン未確認のエボラが拡大\n世界保健機関が早期対応でAIを活用",
-      "summary_source": "gemini",
-      "title": "The Situation Report",
-      "uid": "eb1cbeaccd8fcaed",
-      "url": "https://www.anthropic.com/features/ebola-response",
-      "vendor": "Anthropic"
     }
   ]
 }
