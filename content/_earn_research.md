@@ -1596,3 +1596,82 @@ Suno配信サービス＝残り候補も経路遮断で条件未達）は規則�
   オーナー操作待ち）、`ai-novel-narou-vs-kakuyomu-disclosure`は原文と全文照合し一致。お知らせ
   ページ（note）も確認・新規2件はいずれも無関係。⏸2件（ココナラ＝bot判定・Suno配信サービス＝
   経路遮断候補も不変で条件未達）は規則どおり維持
+
+### 2026-12-21 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`distrokid.com`はヘッダで`cf-mitigated: challenge`を再確認＝
+   bot判定のまま不変。`suno.com`は変わらず200。**「印を消す条件」は未達**のため⏸は維持
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定へ切り分け済みのため規則に従い測り直さず
+   （対照の`coconala.com`は200のまま）
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-13〉2本タイ
+〈`gpts-creation-deadline-moved-to-october`・`a8net-minimum-payout-is-5000-not-1000`〉と、
+次に古い〈2026-12-14〉3本タイの中で表の並び順が最も早い`gpts-retirement-check-the-source`を
+選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `gpts-creation-deadline-moved-to-october` | 変化なし（`check_numbers.py`で出典3/3件取得・
+  照合できる数字0個〈AIの実測記事のため〉。`curl`で`help.openai.com/en/articles/8554397`・
+  `.../20001519`を再取得し「New GPT creation and publishing are not available on personal
+  ChatGPT accounts, including Free, Go, Plus, and Pro.」「Oct 26, 2026」「Dec 11, 2026」
+  「Feb 28, 2027」を原文と全文照合し一致） |
+| `a8net-minimum-payout-is-5000-not-1000` | 変化なし（出典6/6件取得・`check_numbers.py`は
+  照合できる数字0個〈AIの実測記事のため〉。`curl`で3ページを再取得し、支払方式3種類〈5,000円
+  支払方式・1,000円支払方式・キャリーオーバー方式〉、振込日「翌々月15日（金融機関休日は
+  翌営業日）」、振込手数料〈ゆうちょ銀行一律66円・他行3万円未満495円/3万円以上660円〉、
+  入会審査「A8.netによる入会時の審査はございません」（提携の審査は別枠）を原文と全文照合し
+  一致。12/13発見の図alt不整合（改稿キュー済み）の再発なし） |
+| `gpts-retirement-check-the-source` | 変化なし（`check_numbers.py`で出典5/5件取得・照合
+  できる数字0個〈AIの実測記事のため〉。`curl`で4ページを再取得し、`20001519`の3日付と
+  「Voice with custom GPTs ended on December 11, 2026」「Admin plugin until February 28,
+  2027」、`8554397`の個人プラン不可の文言、`sharing-and-publishing-gpts`の
+  revenue・monetiz・earn・payout 0件を原文と照合し一致。⚠️ **自分の確認手順の誤検知に気づいた**
+  ＝キーワード`earn`を`str.count()`で数えたら5件ヒットしたが、全部`learn`／`learning`の部分
+  一致だった。単語境界（`\bearn\w*`）で数え直すと0件＝記事の記述どおりで変化なし。**次にこの
+  語を機械で数える担当は、部分一致で数えないこと**（`check_numbers.py`は数字しか見ないので
+  この罠を踏まないが、担当が目視の補助にスクリプトを書くときは要注意）。
+  `developers.openai.com/apps-sdk/build/monetization`は`/plugins/build/monetization`へ301
+  転送されていたが、本文（Plugin developers are responsible…／physical goods purchases／
+  payment sheet is limited to select marketplaces）は不変 |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、本日〈12/21〉新しく
+出た記事を確認。新規2件（「Manusとnoteで開催した、「#自動化したいこと」投稿コンテストの
+審査結果を発表します！」2時間前・「あなたにとって、理想の働き方とは？お題企画「#いい働き方
+ってなんだろう」で募集します。」4時間前）はいずれもコンテスト・お題企画の告知で、手数料・
+料率・収益化の条件には触れていない。「年末年始ポイントバックキャンペーン」開始の記事は前回と
+同じ記事のまま。料率・収益化の変更告知は見当たらず。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの
+型の題材は本日は見つからなかった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため
+補充はしない。
+
+🚨 **12/19〜12/20に見つかった許可リストの退行は、今日も`get_environment`で確認したところ
+不変（改善も悪化もせず）。**退行3本（`tiktok-shop-affiliate-reality`・`ai-video-client-work-reality`・
+`threads-rakuten-affiliate-reality`）の出典ドメイン13件（`www.tiktok.com`・`newsroom.tiktok.com`・
+`commercepick.com`・`tatap.jp`・`stock-sun.com`・`ppc.land`・`higgsfield.ai`・`kling.ai`・
+`prtimes.jp`・`affiliate.rakuten.co.jp`・`www.watch.impress.co.jp`・`developers.facebook.com`・
+`www.dreamnews.jp`）は、現在の許可リスト（`allowed_hosts`）にいずれも無いことを今日も確認した
+（今日の3本の見張り対象には含まれていないため新規照合はしていない。次回の見張りの番でこの3本が
+再び回ってきたときに改めて照合すること）。オーナー操作待ちのまま。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`tunecore.co.jp`（転送先）・
+`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・
+`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定の
+ままに加えて、12/19・12/20発見の退行13件（上記）も不変。いずれもオーナー操作が要る。⏸2件
+（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-21 見張り3本照合・変化0件。`gpts-creation-deadline-moved-to-october`・
+  `a8net-minimum-payout-is-5000-not-1000`・`gpts-retirement-check-the-source`はいずれも原文と
+  全文照合し一致（うち`gpts-retirement-check-the-source`の確認で`earn`検索の部分一致誤検知に
+  気づき単語境界で訂正）。お知らせページ（note）も確認・新規2件はいずれも無関係。🆕
+  12/19〜20発見の許可リスト退行13件は今日も`get_environment`で不変を確認（改善なし・
+  オーナー操作待ち）。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で
+  条件未達）は規則どおり維持
