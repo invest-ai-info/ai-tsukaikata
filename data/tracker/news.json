@@ -1,6 +1,48 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-21T19:05:16.746886+00:00",
+      "importance": "major",
+      "label": "OpenAI News",
+      "published": "2026-12-21T14:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summary_ja": "企業や研究者向けのOpenAI Voyagerを発表した。\nこれまでにない成果の実現や未解決問題の解決を可能にする。\nAIの新しい進化を体験できるプログラム。",
+      "summary_source": "gemini",
+      "title": "Introducing OpenAI Voyager",
+      "uid": "8c0aa87d8f3b004a",
+      "url": "https://openai.com/index/voyager",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-21T19:05:16.746886+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-21T06:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summary_ja": "GPT-Adaが物理学者の長年の問題解決を支援した。\n加速する宇宙のモデル化に成功した。\n素粒子物理学の標準理論のリアルタイムなシミュレーションに近づいた。",
+      "summary_source": "gemini",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "uid": "90db510cd3f32578",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-21T19:05:16.746886+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-21T05:44:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summary_ja": "OpenAIがGPT-Adaを用いて2つのゲームを2週間で作成した。\n映画制作者らと「CRITTERZ」を適応させて作り上げた。\nゼロから「Bite Size Town」を構築した。",
+      "summary_source": "gemini",
+      "title": "The next generation of game development",
+      "uid": "07bc15a2a10b8b32",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-18T21:10:47.152863+00:00",
       "importance": "minor",
       "label": "Claude Code",
@@ -4125,6 +4167,18 @@
       "vendor": "Moonshot AI"
     },
     {
+      "first_seen": "2026-12-21T19:05:16.746886+00:00",
+      "importance": "minor",
+      "label": "Kimi 新モデル",
+      "published": "2026-10-23T17:56:28+00:00",
+      "source_id": "openrouter-moonshot",
+      "summary": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
+      "title": "moonshotai/kimi-k3.1-pro:tee",
+      "uid": "7c53fb6157577300",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
+      "vendor": "Moonshot AI"
+    },
+    {
       "first_seen": "2026-10-23T18:24:10.345145+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -6216,58 +6270,6 @@
       "title": "Better prompt caching for GPT-6",
       "uid": "d33202d7da1c5d55",
       "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-22T22:13:40.421152+00:00",
-      "importance": "major",
-      "label": "OpenAI News",
-      "published": "2026-09-22T18:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Meet GPT-6 Sol and Luna, two models that bring frontier intelligence to everyday work with different balances of capability and cost.",
-      "summary_ja": "新しいAIモデル「GPT-6 SolとLuna」が登場\n日常業務向けの最先端AIとして提供される\n性能と利用コストの異なる2種類から選べる",
-      "summary_source": "gemini",
-      "title": "Introducing GPT-6 Sol and Luna",
-      "uid": "b33a9dcb89ea4706",
-      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-22T18:57:17.477656+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-22T16:38:14+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added Claude Opus 5.5 ( claude-opus-5-5 ), now the default Opus model — 1M context, $4/$20 per Mtok with $0.20/Mtok cache reads Added mouse support to more lists in fullscreen mode: th…",
-      "title": "v2.1.280",
-      "uid": "a05a5f1807b572a5",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.280",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-22T18:57:17.477656+00:00",
-      "importance": "major",
-      "label": "Anthropic SDK (Python)",
-      "published": "2026-09-22T16:25:23+00:00",
-      "source_id": "anthropic-sdk",
-      "summary": "1.8.0 (2026-09-22) Full Changelog: v1.7.0...v1.8.0 Features api: add support for claude-opus-5-5, inline tool definitions and MCP tool-list pinning (beta) ( b5cc700 ) Bug Fixes api: share one evaluat…",
-      "title": "v1.8.0",
-      "uid": "85a7fa0aa1cb0b7c",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.8.0",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-23T00:39:33.442023+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-22T12:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "GPT‑6 Astra allowed Parallel’s agents to research and synthesize labor-market data in half the time and at half the cost vs. prior models.",
-      "summary_ja": "Parallel社が調査の効率を大幅に改善\n新AI「GPT-6 Astra」を導入し、\n労働市場データの調査・整理で時間と費用を半減",
-      "summary_source": "gemini",
-      "title": "Parallel cut research time and cost in half with GPT‑6 Astra",
-      "uid": "049caec63a8d7eed",
-      "url": "https://openai.com/index/parallel-cuts-time-and-cost-with-astra",
       "vendor": "OpenAI"
     }
   ]
