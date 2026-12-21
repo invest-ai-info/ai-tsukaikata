@@ -46,6 +46,27 @@
 
 ## 記録
 
+### 2026-12-21 21:00（副業枠の回）
+- 公開: 0本（題材なし）
+- `git fetch origin`→HEADはdetached HEADで`origin/main`（`71460242`）と同じコミットを指していた。
+  取り直しは不要だった（作業ブランチへのcheckoutもしていない）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`_lessons.md`を読んだ
+- 「### 副業」節（1407〜2392行）を`awk`+`grep`で確認。未処理（`- [ ]`）は前回までと同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件:
+  - Suno（配信サービス）: 2026-12-20の再測定でも`tunecore.co.jp`・`amuse.io`・`landr.com`・
+    `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`の7件とも経路遮断のまま
+    （`distrokid.com`はbot判定確定済みにつき測り直していない）。`suno.com`は200のまま
+  - ココナラ出金: bot判定確定済み（`cf-mitigated: challenge`）で以後測り直さない運用のため⏸継続
+- `【変化】`項目をgrepして0件を確認（両方とも`[x]`で既に公開済み＝OpenAI GPTs終了日・note AI参照対価）
+- `content/_money_watch.md`の「見張る記事」表を確認。本日（2026-12-21）照合済みの
+  `gpts-creation-deadline-moved-to-october`・`gpts-retirement-check-the-source`・
+  `a8net-minimum-payout-is-5000-not-1000`はいずれも「変化なし」。「見張るお知らせページ」
+  （note公式ブログ）も本日確認済みで、新着2件はコンテスト・お題企画の告知のみ＝料率・収益化の
+  変更告知は無し
+- 実測: なし（新規題材なし）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性
+  （経路遮断・bot判定）の問題で書き手側では解消できない（2026-12-10からの連続）
+
 ### 2026-12-20 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADが`origin/main`と同じコミット（`c5459747`）を指していることを確認
