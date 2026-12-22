@@ -94,74 +94,7 @@
     "openrouter-xai": "2026-09-21T16:19:01+00:00",
     "sakana-blog": "2026-12-14T15:00:00+00:00"
   },
-  "pending_minor": [
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-21T06:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "uid": "90db510cd3f32578",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-21T05:44:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-      "title": "The next generation of game development",
-      "uid": "07bc15a2a10b8b32",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "Kimi 新モデル",
-      "published": "2026-10-23T17:56:28+00:00",
-      "source_id": "openrouter-moonshot",
-      "summary": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D...",
-      "title": "moonshotai/kimi-k3.1-pro:tee",
-      "uid": "7c53fb6157577300",
-      "url": "https://openrouter.ai/moonshotai/kimi-k3.1-pro:tee",
-      "vendor": "Moonshot AI"
-    },
-    {
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-12-21T19:35:06+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the d…",
-      "title": "v2.1.354",
-      "uid": "704dfc908140b603",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
-      "vendor": "Anthropic"
-    },
-    {
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-12-21T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "uid": "db27b4aae5483b9b",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "vendor": "OpenAI"
-    },
-    {
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-12-21T16:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "uid": "62b9491ddb04a4ca",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "vendor": "Google"
-    }
-  ],
+  "pending_minor": [],
   "uids": {
     "000097b83b5ee3bf": "2026-11-13T09:36:48.865953+00:00",
     "002073b13fb7eeeb": "2026-12-09T12:51:29.454321+00:00",
