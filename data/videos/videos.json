@@ -3563,71 +3563,94 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-21T16:06:55.762327+00:00"
+  },
+  {
+   "video_id": "JUw0z5xuh14",
+   "title": "Most Valuable Skill of 2027: Using GitHub + AI Agents",
+   "url": "https://www.youtube.com/watch?v=JUw0z5xuh14",
+   "published": "2026-12-21T21:21:04+00:00",
+   "channel_key": "greg-isenberg",
+   "channel_name": "Greg Isenberg",
+   "default_category": "earn",
+   "first_seen": "2026-12-22T00:58:30.671481+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "GitHubはエンジニア専用ではなく、AIエージェントに機能を追加して強化するための重要な基盤になっていると説明している。",
+    "非エンジニアでもリポジトリのURLをClaude等のAIに渡せば、必要なツールの導入や実行手順を指示してくれると紹介している。",
+    "利用前にはスター数やIssueの対応状況、有料APIの必要性を確認して安全なリポジトリを見極めるべきと注意を促している。"
+   ],
+   "for_whom": "AIエージェントに機能を追加したい非エンジニアやマーケター",
+   "caution": "",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-22T00:58:30.671481+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-21T16:06:55.762327+00:00",
+   "last_ok": "2026-12-22T00:58:30.671481+00:00",
    "fail_streak": 0
   }
  }
