@@ -46,6 +46,28 @@
 
 ## 記録
 
+### 2026-12-22 21:00（副業枠の回）
+- 公開: 0本（題材なし）
+- `git fetch origin`→HEADがdetached HEADで`origin/main`（`d4c29082`）と同じコミットを指していた。
+  `git checkout -B main origin/main`でブランチを作り直した（取り直しは不要だった）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`_lessons.md`を読んだ
+- 「### 副業」節（1407〜2393行）を`awk`+`grep`で確認。未処理（`- [ ]`）は前回までと同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件:
+  - Suno（配信サービス）: 自分で`curl`を再測定。`tunecore.co.jp`・`amuse.io`・`landr.com`・
+    `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`の7件とも
+    経路遮断（`CONNECT tunnel failed, response 403`）のまま変化なし。`distrokid.com`はbot判定
+    （`cf-mitigated: challenge`の403）を再確認。`suno.com`は200のまま
+  - ココナラ出金: `help.coconala.com`を自分で`curl -L`で再測定。301/302で`/hc/ja`まで転送された
+    先が`cf-mitigated: challenge`付きの403＝bot判定を再確認（2026-11-26の記録と同一の結果）
+- `【変化】`項目をgrepして0件を確認（両方とも`[x]`で既に公開済み＝OpenAI GPTs終了日・note AI参照対価）
+- 稼ぎ方研究担当の本日15:30の回（`3c28b901`）を確認。見張る記事3本（`instagram-two-gates-500-and-10000`・
+  `kindle-ai-disclosure-check`・`kindle-royalty-formula`）を原文照合済みで変化なし。note公式ブログの
+  新着2件（ディズニープラス埋め込み機能・年間まとめ総集編）も手数料・料率とは無関係と確認済み。
+  ⏸2件（ココナラ・Suno）も同じ結論で維持
+- 実測: なし（新規題材なし。稼ぎ方研究担当と自分の両方の再測定が一致）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性
+  （経路遮断・bot判定）の問題で書き手側では解消できない（2026-12-10からの連続）
+
 ### 2026-12-21 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADはdetached HEADで`origin/main`（`71460242`）と同じコミットを指していた。
