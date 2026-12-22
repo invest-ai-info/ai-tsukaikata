@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-22T22:02:55.665056+00:00",
+      "importance": "major",
+      "label": "GIGAZINE",
+      "published": "2026-12-22T21:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "Pi Roamは場所や参加者を問わずあらゆるものを共同で開発できる共有型開発環境です。従来のコーディング環境の枠を超え、個人のワークフローに合わせてコーディングエージェントを調整する、パートナーとエージェント型メール・カレンダーワークステーションを共有する、子どもたちと一緒にコンピュータゲームを構築する、といった多様なアプリケーション作成を可能にします。 続きを読む...",
+      "title": "無料でAIエージェントを使ってアプリ作成だけでなくメールなどの自動処理やゲーム制作まで複数人で同時・安全にできる「Pi Roam」リリース",
+      "uid": "22973641d3592f40",
+      "url": "https://gigazine.net/news/20261223-pi-roam/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-22T16:52:32.162807+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2387,18 +2399,6 @@
       "uid": "f1226e67d8e0cd54",
       "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
       "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-17T22:50:36.577716+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-17T22:00:00+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。",
-      "title": "日沼諭史の「AI活用入門塾」 Claudeの「探索」がWebサイトやアプリのヒントに。トークンも節約できそう",
-      "uid": "42f541847fe0eae9",
-      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2164432.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }

@@ -1,6 +1,58 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-22T22:02:55.665056+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-22T19:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summary_ja": "金融向けChatGPTが「GPT-6.3 Astra」に刷新された\n数字や情報を探す機能や企業の選定ツールが強化された\n利用できる金融データの範囲が広がった",
+      "summary_source": "gemini",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "uid": "0d46206059b93d21",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-22T22:02:55.665056+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-22T18:45:18+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "title": "v2.1.356",
+      "uid": "b14f74ea1b3d79ad",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.356",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-22T22:02:55.665056+00:00",
+      "importance": "major",
+      "label": "Anthropic SDK (Python)",
+      "published": "2026-12-22T18:33:11+00:00",
+      "source_id": "anthropic-sdk",
+      "summary": "Features api: add schema_enforcement_failed to the beta stop_details types api: add support for Claude Tag Bundle credentials and domains api: add support for creating and renaming Claude Tag Bundles…",
+      "title": "v2.25.0",
+      "uid": "52bd3b7705553815",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.25.0",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-22T22:02:55.665056+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-22T12:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "summary_ja": "AIの安全性評価に関する OpenAI の方針が更新された\nAIの学習を開始または中断する判断に安全性の検証が使われる\nAIの制御や監視、目標の一致をチームが評価する方法を説明している",
+      "summary_source": "gemini",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "uid": "93405ec10ebb97ad",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-22T09:00:16.982775+00:00",
       "importance": "minor",
       "label": "Claude Code",
@@ -6133,44 +6185,6 @@
       "uid": "84aa162decd3d22d",
       "url": "https://openai.com/index/ringg",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-23T20:26:05.479613+00:00",
-      "importance": "major",
-      "label": "Qwen 新モデル",
-      "published": "2026-09-23T19:20:28+00:00",
-      "source_id": "openrouter-qwen",
-      "summary": "Qwen3.8 Max Prime is a higher-throughput variant of Qwen3.8 Max from Alibaba's Qwen team, served as a separate SKU at a higher price point. It accepts text, image, and video...",
-      "title": "qwen/qwen3.8-max-prime",
-      "uid": "1f090a5b558c670f",
-      "url": "https://openrouter.ai/qwen/qwen3.8-max-prime",
-      "vendor": "Alibaba Qwen"
-    },
-    {
-      "first_seen": "2026-09-23T20:26:05.479613+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-23T19:19:15+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added Claude apps gateway support for newer Claude Desktop keys in desktop policy blocks, including blockReadsOutsideWorkingDirectories and disableBypassPermissionsMode Added assume_ro…",
-      "title": "v2.1.281",
-      "uid": "26885010cdfad5bc",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.281",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-23T20:26:05.479613+00:00",
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-09-23T18:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Google Beam promotional animation",
-      "summary_ja": "Google Beamの事業が拡大した",
-      "summary_source": "gemini",
-      "title": "Google Beam expands with new regions, partners, and customers",
-      "uid": "9c00caa0a173d98f",
-      "url": "https://blog.google/innovation-and-ai/technology/research/google-beam-expansion/",
-      "vendor": "Google"
     }
   ]
 }
