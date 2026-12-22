@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-22T01:30:28.228724+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-21T19:35:06+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Added Claude Opus 5.6 ( claude-opus-5-6 ), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 ( claude-sonnet-5-6 ), now the d…",
+      "title": "v2.1.354",
+      "uid": "704dfc908140b603",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-22T01:30:28.228724+00:00",
+      "importance": "major",
+      "label": "Anthropic SDK (Python)",
+      "published": "2026-12-21T19:31:37+00:00",
+      "source_id": "anthropic-sdk",
+      "summary": "Features api: add claude-opus-5-6, claude-sonnet-5-6, the schema_enforcement_failed stop reason, and thinking titles (beta) api: add resource-named ID fields to more delete responses and deprecate id…",
+      "title": "v2.24.0",
+      "uid": "2096a197e3975757",
+      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.24.0",
+      "vendor": "Anthropic"
+    },
+    {
+      "first_seen": "2026-12-22T01:30:28.228724+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-21T16:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "summary_ja": "2026年の役立つ裏技や指示文を70件まとめた特集を公開した\n9つの話題について日常の3D物体の画像と共に紹介している",
+      "summary_source": "gemini",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "uid": "62b9491ddb04a4ca",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "vendor": "Google"
+    },
+    {
       "first_seen": "2026-12-21T19:05:16.746886+00:00",
       "importance": "major",
       "label": "OpenAI News",
@@ -40,6 +78,34 @@
       "title": "The next generation of game development",
       "uid": "07bc15a2a10b8b32",
       "url": "https://openai.com/index/next-generation-game-development",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-22T01:30:28.228724+00:00",
+      "importance": "major",
+      "label": "OpenAI News",
+      "published": "2026-12-21T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "summary_ja": "新しいサイバーセキュリティモデル「GPT-6.2 Cyber」を発表した\n脆弱性の調査やバイアスの逆解析を行うための機能を持つ\nDaybreak Redを通じて早期アクセスを提供する",
+      "summary_source": "gemini",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "uid": "382b70215838c7fd",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "vendor": "OpenAI"
+    },
+    {
+      "first_seen": "2026-12-22T01:30:28.228724+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-21T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summary_ja": "「GPT-6.3 Astra」を活用し40%少ない手順で正解を導き出した\n数値の集計にかける時間を減らし意味の検討に時間を使えるようにする",
+      "summary_source": "gemini",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "uid": "db27b4aae5483b9b",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "vendor": "OpenAI"
     },
     {
@@ -6228,48 +6294,6 @@
       "title": "ChatGPT Ads expands to Southeast Asia and Taiwan",
       "uid": "a11b143fcc6f8ba3",
       "url": "https://openai.com/index/chatgpt-ads-expands-southeast-asia-taiwan",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-23T23:44:44.256252+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-23T01:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Learn how Airbnb is expanding access to GPT-6 Astra and OpenAI frontier models to help engineering teams solve bugs, design systems, and ship faster.",
-      "summary_ja": "Airbnbが最新AIモデルの利用を拡大\n「GPT-6 Astra」などを技術担当チームに提供\n不具合解決や開発期間短縮に活用へ",
-      "summary_source": "gemini",
-      "title": "Airbnb widens access to GPT-6 Astra and OpenAI frontier models",
-      "uid": "5d4a51ed374d1be7",
-      "url": "https://openai.com/index/airbnb-gpt-6-astra",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-23T11:43:30.934941+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-23T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI and Grab launch GO Forward with AI, a regional programme helping 30,000 partners build practical AI skills across Southeast Asia.",
-      "summary_ja": "GrabとOpenAIがAIスキル習得プログラムを開始。\n「GO Forward with AI」の名称で展開し、\n東南アジアで3万人のパートナーに実用的なAIスキルを提供。",
-      "summary_source": "gemini",
-      "title": "Grab and OpenAI bring practical AI skills to Southeast Asia",
-      "uid": "3982e23c18f66afa",
-      "url": "https://openai.com/index/grab-openai-ai-skills-southeast-asia",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-22T22:13:40.421152+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-22T21:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Learn how GPT-6 improves prompt caching with higher cache hit rates, new diagnostics, explicit breakpoints, and controls that reduce latency and costs.",
-      "summary_ja": "GPT-6のAIへの指示処理機能が向上\n指示を再利用しやすくなり、新しい診断機能を追加\n処理の遅延と利用コストを削減できるようになる",
-      "summary_source": "gemini",
-      "title": "Better prompt caching for GPT-6",
-      "uid": "d33202d7da1c5d55",
-      "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
       "vendor": "OpenAI"
     }
   ]
