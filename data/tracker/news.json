@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-23T10:14:26.601778+00:00",
+      "importance": "minor",
+      "label": "Claude Code",
+      "published": "2026-12-23T03:05:04+00:00",
+      "source_id": "claude-code",
+      "summary": "What's changed Bug fixes and reliability improvements",
+      "title": "v2.1.357",
+      "uid": "0fee4aab1b6a75e9",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.357",
+      "vendor": "Anthropic"
+    },
+    {
       "first_seen": "2026-12-22T22:02:55.665056+00:00",
       "importance": "minor",
       "label": "OpenAI News",
