@@ -6211,18 +6211,6 @@
       "uid": "1e2f7f82ac897ed0",
       "url": "https://openai.com/index/wayfair",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-24T19:13:34.436880+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-24T18:38:05+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added a maxProseWidth setting that caps the width of Claude's prose in wide terminals while tables and code blocks keep the full width Added a startup notice, and /status and claude do…",
-      "title": "v2.1.282",
-      "uid": "65f884d18679601b",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.282",
-      "vendor": "Anthropic"
     }
   ]
 }

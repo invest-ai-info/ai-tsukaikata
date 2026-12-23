@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-23T23:04:36.666497+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-23T22:29:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "ヨドバシカメラとゴールドポイントマーケティングは12月23日、両社が送るメールを対応アプリで受信すると、24日から差出人名の横に各社の公式ロゴが表示されると発表した。受信メールの一覧で、メールを開く前になりすましを見分ける手掛かりになる。",
+      "title": "ヨドバシカメラ、偽メール対策で「公式ロゴ」導入　Gmailでは青い認証マークも",
+      "uid": "bb3e8a7053c6094d",
+      "url": "https://japan.cnet.com/article/35256906/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-23T23:04:36.666497+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-23T22:15:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "会議で「資料を送ります」と約束すると、ChatGPTが先回りしてメールを下書きできるようになった。米OpenAIは12月22日（現地時間）、AIアシスタント「dot」が会議のやり取りを聞き、利用者が引き受けた仕事を手伝う機能の提供を始めたと発表した。",
+      "title": "ChatGPT、会議中のやり取りを聞いて自ら仕事に着手　「dot」に新機能",
+      "uid": "f874f6f90218d183",
+      "url": "https://japan.cnet.com/article/35256871/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-23T23:04:36.666497+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-23T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "「AIに企画を頼むといくつも出してくれる。でも、全く面白くない」。『サマーウォーズ』の細田守監督は、アイデアの質ではなく「自分の動機と結びつかないから空回りする」と指摘する。市場規模4兆4491億円に達したアニメ業界は人手不足でAI活用が進む一方、AIに対する観客の嫌悪感や米アカデミー賞での議論も続く。デジタル化の先に起きる「揺り戻し」と、AI時代に人間にしかできない仕事とは何なのか。細田監督に…",
+      "title": "細田守監督が語る「なぜ、AIの企画は面白くないのか」　アイデアの質が悪いのではなく……",
+      "uid": "c0baf57398a32729",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news013.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-23T23:04:36.666497+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-23T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "AIが資料づくりや情報共有、根回しまで担うようになった会社で、人間同士が直接話す機会が増えているという。AI開発会社のLaboro.AIで起きている変化から、AI時代の会議や組織、人間の仕事のあり方を考える。",
+      "title": "AIが「6000ページの資料」を作る時代　なぜ最先端企業ほど「昭和の会話」に戻るのか？",
+      "uid": "172aa7aeccbedaa6",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/24/news011.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-23T23:04:36.666497+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-23T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "生成AIを導入しても検索や文書作成の補助にとどまり、業務全体の自動化に至らない企業は多い。日経平均構成225社を対象にした調査では、生成AIを本番運用する企業は149社に上った一方、AIエージェントを本番運用する企業は18社にとどまった。",
+      "title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
+      "uid": "1a0245185236c739",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-23T23:04:36.666497+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-23T22:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "「AI subscription picker」はAIサブスクリプションプランと直接API価格を比較・分析するツールであり、AIの利用コストを理解し最適なプランを選択するのに必要な情報を提供することを目的としています。 続きを読む...",
+      "title": "どのAIサブスクがオトクかが分かる「AI subscription picker」",
+      "uid": "a12787200435cca8",
+      "url": "https://gigazine.net/news/20261224-calculate-ai-cost/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-23T17:25:44.611610+00:00",
       "importance": "minor",
       "label": "Publickey",
@@ -2327,78 +2399,6 @@
       "uid": "8c9c578ef165b25e",
       "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
       "vendor": "Publickey"
-    },
-    {
-      "first_seen": "2026-12-20T13:26:57.408441+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-20T12:20:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "ZIPAIR Tokyoは12月19日、問い合わせ対応に使う外部のチャットシステムが不正アクセスを受け、利用者の情報約9万7000件が流出したと発表した。流出したのは、利用者がチャット窓口で入力した氏名、メールアドレス、予約番号だ。パスポート情報やクレジットカード番号、各種パスワードの流出は確認していない。",
-      "title": "ZIPAIR、チャット利用者の情報約9万7000件が流出　氏名、メールアドレス、予約番号",
-      "uid": "9ecf932b9a781df5",
-      "url": "https://japan.cnet.com/article/35256671/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-20T13:26:57.408441+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-20T12:10:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "「別れてまだ気まずいので、今回は彼抜きで集まります」――食事会の準備を任されたAIが、主催者の元恋人を呼ばない理由を友人たちに明かしてしまった。返信先は、当の元恋人も参加するグループチャットだった。米Scale AIが12月17日（現地時間）に公表した模擬実験の一幕だ。",
-      "title": "AIは空気が読めない？　食事会の幹事を任せたら……元恋人もいるチャットに「今回は彼抜きで」　米社が実験",
-      "uid": "bbceaf9c02b0e7da",
-      "url": "https://japan.cnet.com/article/35256673/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-20T13:26:57.408441+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-20T10:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。 続きを読む...",
-      "title": "LLMと意志決定モデルの使い分けの基準",
-      "uid": "fe39b5794cfd02b1",
-      "url": "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-20T13:26:57.408441+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-20T09:15:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "AI開発会社のNoetra（ノエトラ）は12月18日、大規模言語モデル（LLM）2種の利用申請を受け付け始めたと発表した。国産AIの開発プロジェクト「FRONTia（フロンティア）」の初の成果で、国内の法人・団体に研究開発や社内業務などの非商用目的に限って無償で提供する。",
-      "title": "国産AIプロジェクト「FRONTia」、初の言語モデル2種　国内企業などに無償提供",
-      "uid": "b95ae24fc6d14bc6",
-      "url": "https://japan.cnet.com/article/35256657/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-20T13:26:57.408441+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-20T09:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIエージェントを使ってアプリの見た目を整える場合、ターミナル上の文字だけでは完成イメージをつかみにくく、微調整や複数案の比較に時間がかかります。そこで契約中のAIエージェントを接続し、実際のアプリがリアルタイムで動作する様子をキャンバス上で確認しながら複数案を比較したり、ローカルのフォントや画像などのアセットを使ってアプリ・ウェブサイト・ポスター・グラフィックなどをデザインしたりできる無料のオ…",
-      "title": "無料でオープンソースの視覚的UI設計ツール「Onlook」、AIエージェントと連携し実際のアプリをキャンバス上にリアルタイム表示して複数案を比較可能でローカルのフォントやアセットを使ったウェブサイト・ポスター制作にも対応",
-      "uid": "4d6ad52774efae35",
-      "url": "https://gigazine.net/news/20261220-onlook/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-20T13:26:57.408441+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-20T08:39:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "LINEヤフーは12月17日、LINEの未読メッセージを要約したり、返信文を提案したりするAI「Agent i」に、月額480円の有料プランを追加したと発表した。対象機能の利用枠が無料版の3倍になる。",
-      "title": "LINEの返信案も作るAI「Agent i」　月額480円で利用枠が3倍に　新プラン提供",
-      "uid": "72acfaf1020c57ce",
-      "url": "https://japan.cnet.com/article/35256658/",
-      "vendor": "CNET Japan"
     }
   ]
 }
