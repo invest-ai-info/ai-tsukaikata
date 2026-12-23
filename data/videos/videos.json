@@ -945,18 +945,6 @@
    "summarized_at": "2026-11-08T06:39:09.761110+00:00"
   },
   {
-   "video_id": "6yV7IqddLV4",
-   "title": "【稼げないは思い込みでした】同じシール貼り内職で時給17倍｜差がつく理由と在宅内職の探し方",
-   "url": "https://www.youtube.com/watch?v=6yV7IqddLV4",
-   "published": "2026-11-08T11:00:40+00:00",
-   "channel_key": "yuimama",
-   "channel_name": "飽き性主婦ゆいママの人気副業チャレンジ日記",
-   "default_category": "earn",
-   "first_seen": "2026-11-08T13:50:28.112666+00:00",
-   "status": "skipped",
-   "attempts": 0
-  },
-  {
    "video_id": "X2T92MVx7xs",
    "title": "I made $1M from 30 different apps",
    "url": "https://www.youtube.com/watch?v=X2T92MVx7xs",
@@ -3632,71 +3620,94 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-22T14:33:38.799257+00:00"
+  },
+  {
+   "video_id": "5j30NW80EAE",
+   "title": "【AI副業】YouTubeでゆっくり解説を収益化させて18万円を稼いだ方法【在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=5j30NW80EAE",
+   "published": "2026-12-23T11:06:39+00:00",
+   "channel_key": "ai-youtube-michi",
+   "channel_name": "AIを使ってYouTubeで稼ぐ道",
+   "default_category": "earn",
+   "first_seen": "2026-12-23T14:16:22.771850+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "動画編集の副業からYouTube運営へ進出し、ゆっくり解説動画で初月18万円を稼いだ受講生の事例を紹介している。",
+    "リサーチにPerplexity、台本作成にGPTsを活用し、AIの出力を手作業で3〜4割修正して制作時間を短縮していると説明している。",
+    "再生数が伸びたテーマに合わせてネタを絞り込み、不要な動画を非公開にする施策などが収益化に繋がったと述べている。"
+   ],
+   "for_whom": "AIツールを活用してゆっくり解説系YouTubeチャンネルを運営・収益化したい人",
+   "caution": "初月18万円の収益は出演者の口頭での主張であり、管理画面の明細等は提示されていない。また、動画末尾や概要欄で公式LINEへの登録誘導が行われている。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-23T14:16:22.771850+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-22T23:30:39.134417+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-22T23:30:39.134417+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-23T06:29:16.055328+00:00",
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-22T23:30:39.134417+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-22T23:30:39.134417+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-22T23:30:39.134417+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-22T23:30:39.134417+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-23T06:29:16.055328+00:00",
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-23T06:29:16.055328+00:00",
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-22T23:30:39.134417+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-23T06:29:16.055328+00:00",
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-23T06:29:16.055328+00:00",
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-23T06:29:16.055328+00:00",
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-23T06:29:16.055328+00:00",
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-22T23:30:39.134417+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-23T06:29:16.055328+00:00",
+   "last_ok": "2026-12-23T14:16:22.771850+00:00",
    "fail_streak": 0
   }
  }
