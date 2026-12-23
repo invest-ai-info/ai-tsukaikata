@@ -13,6 +13,20 @@
       "vendor": "Anthropic"
     },
     {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "summary_ja": "クリエイター向けのAIアニメーション作成機能が公開された\nアーティストがすべて編集可能なアニメーションを作れる\nAIを使って動画を詳細に調整できる機能のプレビュー",
+      "summary_source": "gemini",
+      "title": "Animating worlds",
+      "uid": "94d2270b31fa6e69",
+      "url": "https://openai.com/index/animating-worlds",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-22T22:02:55.665056+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -61,6 +75,20 @@
       "uid": "023455e57cf3ebfd",
       "url": "https://sakana.ai/dena-marlin/",
       "vendor": "Sakana AI"
+    },
+    {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "minor",
+      "label": "DeepMind Blog",
+      "published": "2026-12-22T14:02:46+00:00",
+      "source_id": "deepmind-blog",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "summary_ja": "Google DeepMindがAIの安全監視機能を発表した\nAIエージェント向けにリアルタイムの安全監視を行う\n組み込み型監視エージェントの初期評価版である",
+      "summary_source": "gemini",
+      "title": "Bringing real-time security oversight to AI agents",
+      "uid": "794f75dc4dd1feec",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "vendor": "Google DeepMind"
     },
     {
       "first_seen": "2026-12-22T22:02:55.665056+00:00",
@@ -1721,6 +1749,30 @@
       "uid": "c93d0a975f04d39d",
       "url": "https://sakana.ai/sakana-ai-app/",
       "vendor": "Sakana AI"
+    },
+    {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "major",
+      "label": "GLM 新モデル",
+      "published": "2026-12-01T12:45:26+00:00",
+      "source_id": "hf-zhipu",
+      "summary": "HuggingFace に新しいモデル zai-org/GLM-5.4-BF16 が公開されました。",
+      "title": "zai-org/GLM-5.4-BF16",
+      "uid": "599648ff511cae8e",
+      "url": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+      "vendor": "Zhipu AI"
+    },
+    {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "major",
+      "label": "GLM 新モデル",
+      "published": "2026-12-01T12:44:53+00:00",
+      "source_id": "hf-zhipu",
+      "summary": "HuggingFace に新しいモデル zai-org/GLM-5.4 が公開されました。",
+      "title": "zai-org/GLM-5.4",
+      "uid": "2f0c7793261550ca",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "vendor": "Zhipu AI"
     },
     {
       "first_seen": "2026-12-01T02:20:08.231068+00:00",
@@ -6171,44 +6223,6 @@
       "uid": "65f884d18679601b",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.282",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-24T19:13:34.436880+00:00",
-      "importance": "major",
-      "label": "DeepMind Blog",
-      "published": "2026-09-24T16:20:39+00:00",
-      "source_id": "deepmind-blog",
-      "summary": "",
-      "title": "Introducing Gemini 3.8 Live with Live Avatar",
-      "uid": "6225afd083971c41",
-      "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-      "vendor": "Google DeepMind"
-    },
-    {
-      "first_seen": "2026-09-26T07:47:01.421330+00:00",
-      "importance": "minor",
-      "label": "Sakana AI Blog",
-      "published": "2026-09-24T15:00:00+00:00",
-      "source_id": "sakana-blog",
-      "summary": "",
-      "title": "Sakana AI、「日本スタートアップ大賞2026」で総務大臣賞（情報通信分野）を受賞",
-      "uid": "3ef81c37a9e3a0b5",
-      "url": "https://sakana.ai/japan-startup-award-2026/",
-      "vendor": "Sakana AI"
-    },
-    {
-      "first_seen": "2026-09-23T17:07:31.530680+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-24T12:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Using GPT-5.6, Ringg powers multilingual agents across voice, chat, WhatsApp, and web for 90% less cost vs. GPT-4.1.",
-      "summary_ja": "RinggのAIが顧客からの電話の最大65%を解決\nGPT-5.6を使い以前より90%安いコストに\n音声、チャット、ウェブで多言語対応も可能",
-      "summary_source": "gemini",
-      "title": "Ringg’s AI agents resolve up to 65% of customer calls with OpenAI",
-      "uid": "84aa162decd3d22d",
-      "url": "https://openai.com/index/ringg",
-      "vendor": "OpenAI"
     }
   ]
 }

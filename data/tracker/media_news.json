@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "minor",
+      "label": "Publickey",
+      "published": "2026-12-23T15:37:03+00:00",
+      "source_id": "media-publickey",
+      "summary": "調査会社の矢野経済研究所は国内の生成AIおよびAIエージェントの利用実態に関する法人アンケート調査結果を発表しました。 調査結果によると、2026年における生成AIの利用状況は、全社的に利用しているとの回答が30.4％、一部の部署で活用して...",
+      "title": "国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所",
+      "uid": "b06af7791fbcaf17",
+      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+      "vendor": "Publickey"
+    },
+    {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-23T14:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "開発したツールやAIに作業手順を伝えるSkillをAIコーディングエージェントに正しく使わせるには、実行時の挙動を確認し続ける作業が欠かせません。そこでローカルの仮想環境Dockerと手元のエージェントを組み合わせ、コマンドラインからアカウント不要でテスト・分析・再テストのループを回せるオープンソースCLIが「Gauge」です。 続きを読む...",
+      "title": "無料でAIコーディングエージェントの動作を検証・分析し問題点を特定できるオープンソースCLI「Gauge」",
+      "uid": "db24aff044de6e28",
+      "url": "https://gigazine.net/news/20261223-gauge/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-23T12:49:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Anthropicの社内監視システムを使った模擬テストで、監視役のAIが不審と判断した事例の94％が社員に伝わらなかった。報告書の作成もAIが担っており、社員に知らせる事例を絞り込む過程で大半が抜け落ちた。",
+      "title": "Anthropic、すでに社内AIの制御が難しくなっている恐れ　METRが指摘",
+      "uid": "0a4833a8ed17554b",
+      "url": "https://japan.cnet.com/article/35256899/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-23T12:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問題にも対応できるとのことです。 続きを読む...",
+      "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
+      "uid": "a4f863dedf671ed4",
+      "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-23T11:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "NVIDIAのジェンスン・フアンCEOがポッドキャスト番組「No Priors」に出演し、「不倫騒動についての後悔や教訓」「NVIDIAと国家安全保障」「なぜオープンソースがAIサイバーセキュリティにおいて重要なのか」などについて語りました。 続きを読む...",
+      "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も",
+      "uid": "9259037bf7d29d79",
+      "url": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-23T17:25:44.611610+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-23T10:50:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "中東地域にあるアメリカ軍施設の攻撃に用いられたイラン製ドローンの残骸を調査したところ、NVIDIA製AIチップファミリーの「Jetson Orin」や「Jetson Thor」が搭載されていたことがわかりました。 続きを読む...",
+      "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
+      "uid": "b1a5632b3442f40b",
+      "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-23T10:14:26.601778+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2326,78 +2398,6 @@
       "title": "LINEの返信案も作るAI「Agent i」　月額480円で利用枠が3倍に　新プラン提供",
       "uid": "72acfaf1020c57ce",
       "url": "https://japan.cnet.com/article/35256658/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-20T01:04:36.077796+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-20T00:01:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米Anthropicは12月17日（現地時間）、対話型AI「Claude」の表計算機能「Claude Sheets」の正式提供を始め、無料版を含む全プランに順次展開すると発表した。11月に公開したベータ版は有料プラン向けだった。チャットで作りたい表を伝えると、Claudeが数式を組み込んだ表を作成する。編集権限を持つ利用者は、Claudeと一緒に同じ表を同時に編集できる。",
-      "title": "「Claude」の表計算、無料版にも　関数は「やりたいこと」を言葉で伝えればOK",
-      "uid": "35dd8f27e1d44f67",
-      "url": "https://japan.cnet.com/article/35256656/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-20T01:04:36.077796+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-19T23:45:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米Anthropicは12月18日（現地時間）、対話型AI「Claude」を使ってさらに高性能なAIを開発する研究に、新たな制限を設けると発表した。次期「Claude Opus」に、より少ない半導体で言語モデルを一から学習させる方法を考えるよう頼むと、アプリでは旧モデルに切り替わる場合がある。同社の研究用AIは制限の対象外だ。",
-      "title": "「AIがより賢いAIを作る」連鎖を警戒　Anthropic、Claudeの能力を意図的に制限",
-      "uid": "3368b253060655bd",
-      "url": "https://japan.cnet.com/article/35256655/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-20T01:04:36.077796+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-19T23:17:45+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
-      "title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
-      "uid": "031f71912609501b",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-20T01:04:36.077796+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-19T22:32:15+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
-      "title": "Anthropic、「Claude」によるLLM研究を制限へ　「安全対策」を巡り競争阻害との批判も",
-      "uid": "6a6502795aec2fa3",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-19T22:13:40.472199+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-19T21:05:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米SpaceX Super Intelligence（SpaceXSI）は12月17日（現地時間）、ソフトウェア開発支援ツール「Grok Build」で、手元にMacがなくてもiPhoneアプリの開発やテストをAIに任せられるようになったと発表した。AIはクラウド上の仮想Macを使って作業する。ウェブで開発環境を設定しておけば、スマートフォンからアプリの修正を指示し、修正後の動きを動画で確認でき…",
-      "title": "「Grok Build」に仮想Mac　手元にMacがなくてもiPhoneアプリを開発・テスト",
-      "uid": "759d035d42b3a0df",
-      "url": "https://japan.cnet.com/article/35256651/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-19T13:17:54.282939+00:00",
-      "importance": "major",
-      "label": "CNET Japan",
-      "published": "2026-12-19T12:30:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米Googleは12月16日（現地時間）、人が話している途中でも、間違いに気付けばその場で指摘できる音声対話AI「Gemini Live Duplex 1」を発表した。相手の話を聞きながら相づちを打つこともできる。主に英語向けに調整したモデルで、日本でも開発者向けの「Google AI Studio」で試せる。対象は18歳以上で、無料枠でも利用できる。",
-      "title": "Google、新音声AI「Gemini Live Duplex 1」発表　人間のように「話しながら聞く」が可能に",
-      "uid": "c6a961eab1acfbf3",
-      "url": "https://japan.cnet.com/article/35256650/",
       "vendor": "CNET Japan"
     }
   ]
