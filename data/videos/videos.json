@@ -3643,71 +3643,117 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-23T14:16:22.771850+00:00"
+  },
+  {
+   "video_id": "WvUO9rmTiw8",
+   "title": "How I Built It: $600K/Month AI App",
+   "url": "https://www.youtube.com/watch?v=WvUO9rmTiw8",
+   "published": "2026-12-23T18:00:28+00:00",
+   "channel_key": "starter-story",
+   "channel_name": "Starter Story",
+   "default_category": "earn",
+   "first_seen": "2026-12-23T23:28:35.709674+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "19歳の創業者Keoni氏が、自身の動画編集の負担を減らすためAI動画編集アプリ「CutAI」を立ち上げたと説明している。",
+    "管理画面を示しながら、TikTok動画作成者に特化した戦略によりMRR約60万ドルに達したと述べている。",
+    "Claudeを用いた開発スタックや、SNS発信とTikTok広告を組み合わせた急成長の戦略を紹介している。"
+   ],
+   "for_whom": "AIを活用したアプリ開発や、ニッチ特化型SaaSでの収益化に関心がある人。",
+   "caution": "出演者が語る月商約60万ドルの実績は個別の成功事例であり、同様の成果を保証するものではありません。また概要欄では関連レポートのダウンロードへ誘導しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-23T23:28:35.709674+00:00"
+  },
+  {
+   "video_id": "UWYktifEeEc",
+   "title": "Get dangerously good at AI Agents in 2027",
+   "url": "https://www.youtube.com/watch?v=UWYktifEeEc",
+   "published": "2026-12-23T21:00:07+00:00",
+   "channel_key": "greg-isenberg",
+   "channel_name": "Greg Isenberg",
+   "default_category": "earn",
+   "first_seen": "2026-12-23T23:28:35.709674+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "AIエージェントへの指示は「目標・文脈・完了の定義・避けること・確認方法」の5行で明確に伝えるべきだと説明している。",
+    "自社情報や執筆トーンはテキストファイルにまとめ、指示ファイルが肥大化して精度が落ちないよう管理すべきと述べている。",
+    "繰り返す業務は1度実行して修正した後にスキルファイル化し、テスト（評価）を設けて自動検証すべきと解説している。"
+   ],
+   "for_whom": "AIエージェントを導入して日々の業務を効率化・自動化したいビジネスパーソンや開発者。",
+   "caution": "外部で公開されているスキルファイルにはセキュリティ上の欠陥や悪意あるコードが含まれる場合があるため、信頼できる出所のみ利用するよう注意を促している。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-23T23:28:35.709674+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-23T14:16:22.771850+00:00",
+   "last_ok": "2026-12-23T23:28:35.709674+00:00",
    "fail_streak": 0
   }
  }
