@@ -2250,7 +2250,7 @@ response 403`（経路遮断）が解消し200で到達できた。ついでに`
     許可リスト外（`CONNECT tunnel failed, response 403`）。実測の芯が「配信代行サービスの規約」を
     必須にしているため、Sunoの規約だけでは記事の設計を満たせず今夜は見送った。**印を消す条件**＝
     上記14サービスのうち1つでも許可リストに入るか、bot判定を回避できる一次情報が見つかった場合
-    （次の担当は`curl`での再測定からでよい）（2026-12-20 再測定も経路遮断＝`www.tunecore.co.jp`・
+    （次の担当は`curl`での再測定からでよい）（2026-12-23 再測定も経路遮断＝`www.tunecore.co.jp`・
     `amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・
     `theorchard.com`の7件はすべて`CONNECT tunnel failed, response 403`のまま。`distrokid.com`は
     bot判定と確認済みのため測り直していない。`suno.com`は前回確認済みのまま。「印を消す条件」は未達のため⏸を維持）

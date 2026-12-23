@@ -1609,3 +1609,77 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   全文照合し一致。お知らせページ（note）も確認・新規2件はいずれも無関係。12/19〜20発見の許可
   リスト退行13件は今日も`get_environment`で不変を確認（改善なし・オーナー操作待ち）。⏸2件
   （ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
+
+### 2026-12-23 — 見張り: 3本照合・変化0件（Creemaで先方の緊急メンテナンスを発見）
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`suno.com`は変わらず200。`distrokid.com`はbot判定確定済み
+   のため測り直していない。**「印を消す条件」は未達**のため⏸は維持（行の日付のみ更新）
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
+   のため、今日は測定していない
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-15〉2本
+〈`capcut-commercial-sounds-tiktok-only`・`note-fee-before-you-sell`〉と、次に古い
+〈2026-12-16〉3本タイの中で表の並び順が最も早い`creema-minne-fee-rate-ai-gets-wrong`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `capcut-commercial-sounds-tiktok-only` | 変化なし（`check_numbers.py`で出典3/3件取得・照合
+  できる数字0個〈AIの実測記事のため〉。`curl`で`www.capcut.com/clause/material-license-agreement`・
+  `filmora.wondershare.com/filmora-commercial-use-license.html`を再取得し、
+  「Commercial Users may show or share their video that includes a Commercial Sound within
+  CapCut, TikTok and TikTok for Business ("Permitted Plaforms")」「Brand sponsorship: Videos
+  produced in cooperation with brands for product placement, brand promotion, or direct
+  sponsorship」の各文を原文と全文照合し一致） |
+| `note-fee-before-you-sell` | 開けず＝経路遮断（`check_numbers.py`で出典1/1件が`URLError`。
+  `curl`で`help-note.com`・`www.help-note.com`とも再確認し`CONNECT tunnel failed,
+  response 403`、agent-proxyログも`connect_rejected, HTTP 403`＝許可リスト外。
+  前回〈2026-12-15〉と同じ状態） |
+| `creema-minne-fee-rate-ai-gets-wrong` | 🆕 一部開けず＝**先方の緊急メンテナンス**（新しい
+  遮断理由。経路遮断でもbot判定でもない）。`check_numbers.py`で`www.creema.jp/page/legal/trading`
+  が`HTTPError`（`curl`で503）。本文に「外部からの不正アクセスを検知したことを受け、緊急
+  メンテナンスを実施しております」「メンテナンス実施期間 2026年12月21日（月）19:00 ～ 12月23日
+  （水）15:00（予定）」「（12/23送付）【重要】サービス再開予定時刻の延期とお詫び」とあり、
+  今日時点でも延期中＝**Creema側のセキュリティインシデントによる一時停止**であって手数料率の
+  変更ではない。`minne.com/trading`は200で取得でき、「10.659%」「220円」を原文と照合し一致
+  （変化なし）。Creema側「10.67%」「200円」は本日は確認不能＝再開後に再照合が要る |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、本日〈12/23〉新しく
+出た記事を確認。新規2件（「サントリーとnoteで開催した『#お酒で伝えるありがとう』投稿コンテスト
+の審査結果を発表します！」4時間前・「今年いちばん読まれたあなたの記事は？2026年の創作の記録を
+お届けします #noteまとめ」22時間前）はいずれもコンテスト結果・年間まとめの告知で、手数料・料率・
+収益化の条件には触れていない。「年末年始ポイントバックキャンペーン」開始の記事は前回と同じ
+記事のまま（表示「5日前」）。料率・収益化の変更告知は見当たらず。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の**手数料・規約の**
+変化は見つからず、キューの「### 副業」節への追加は無し。Creemaの緊急メンテナンスは規約変更では
+ないため【変化】項目にはしていないが、再開後の再照合が必要な旨を表の行に書き残した。
+手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの型の題材は本日は見つからなかった
+（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため補充はしない。
+
+🚨 **12/19〜12/20に見つかった許可リストの退行は、今日`get_environment`で確認したところ
+不変（改善も悪化もせず）。**退行3本（`tiktok-shop-affiliate-reality`・`ai-video-client-work-reality`・
+`threads-rakuten-affiliate-reality`）の出典ドメイン13件（`www.tiktok.com`・`newsroom.tiktok.com`・
+`commercepick.com`・`tatap.jp`・`stock-sun.com`・`ppc.land`・`higgsfield.ai`・`kling.ai`・
+`prtimes.jp`・`affiliate.rakuten.co.jp`・`www.watch.impress.co.jp`・`developers.facebook.com`・
+`www.dreamnews.jp`）は、現在の許可リスト（`allowed_hosts`）にいずれも無いことを今日も確認した
+（今日の3本の見張り対象には含まれていないため新規照合はしていない）。オーナー操作待ちのまま。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`tunecore.co.jp`（転送先）・
+`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・
+`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定の
+ままに加えて、12/19・12/20発見の退行13件（上記）も不変。いずれもオーナー操作が要る。
+🆕 `www.creema.jp`は新種の遮断（先方の自主メンテナンス・一時的）として今回初めて記録した。
+⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-23 見張り3本照合・変化0件。`capcut-commercial-sounds-tiktok-only`は原文と
+  全文照合し一致、`note-fee-before-you-sell`は経路遮断で変化なし（前回と同じ状態）、
+  `creema-minne-fee-rate-ai-gets-wrong`はCreema側が緊急メンテナンス中で一部確認不能（minne側は
+  一致・再開後に再照合要）。お知らせページ（note）も確認・新規2件はいずれも無関係。12/19〜20
+  発見の許可リスト退行13件は今日も`get_environment`で不変を確認（改善なし・オーナー操作待ち）。
+  ⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
