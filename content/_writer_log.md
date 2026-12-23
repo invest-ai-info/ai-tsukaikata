@@ -46,6 +46,31 @@
 
 ## 記録
 
+### 2026-12-23 21:00（副業枠の回）
+- 公開: 0本（題材なし）
+- `git fetch origin`→HEADは`origin/main`（`6f17a387`）と同じコミットだった（取り直し不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」・`_lessons.md`（抜粋）・見本2本を読んだ
+- 「### 副業」節（1407〜2393行）を確認。未処理（`- [ ]`）は前回までと同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件:
+  - Suno（配信サービス）: 本日15:30の稼ぎ方研究担当（`6ceb3fb3`）が同日中に再測定済み。
+    `tunecore.co.jp`・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
+    `artists.spotify.com`・`theorchard.com`の7件とも経路遮断のまま変化なし。`distrokid.com`は
+    bot判定・`suno.com`は200のまま（印を消す条件は未達）
+  - ココナラ出金: bot判定（`cf-mitigated: challenge`）が確定済みのため以後測り直さない運用
+    （2026-11-26の記録どおり）。同日の研究担当の回でも測り直し対象外と明記されている
+  - 直近6時間以内に別の自動実行が同じ2件を測定し同じ結論を得ているため、自分で`curl`を
+    重ねて撃ち切ることはしなかった（CLAUDE.mdの「GitHub APIを短間隔で叩かない」と同じ理由で、
+    先方への問い合わせ間隔にも配慮）
+- `【変化】`項目をgrepして0件を確認（既存2件はいずれも`[x]`で公開済み）
+- 本日15:30の稼ぎ方研究担当の回（`6ceb3fb3`）を確認。見張る記事3本
+  （`capcut-commercial-sounds-tiktok-only`・`note-fee-before-you-sell`・
+  `creema-minne-fee-rate-ai-gets-wrong`）を照合済みで変化なし（note-fee-before-you-sellは
+  引き続き経路遮断、creema-minneはCreema側の緊急メンテナンスで一部確認不能）。
+  お知らせページ（note.com/info）の新着2件も手数料・料率とは無関係と確認済み
+- 実測: なし（新規題材なし。稼ぎ方研究担当と自分の両方の確認が一致）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性
+  （経路遮断・bot判定）の問題で書き手側では解消できない（2026-12-10からの連続）
+
 ### 2026-12-22 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADがdetached HEADで`origin/main`（`d4c29082`）と同じコミットを指していた。
