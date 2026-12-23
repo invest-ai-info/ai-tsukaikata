@@ -5921,3 +5921,84 @@ Suno配信サービス＝残り候補も経路遮断で条件未達）は規則�
   `tiktok-shop-affiliate-reality`は🆕公開後に出典6ドメインが新たに経路遮断となり確認不能
   （許可リストの退行。オーナー操作待ち）。お知らせページ（note）も確認・新規なし。⏸2件
   （ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
+
+## 2026-12-24 回転
+
+### 2026-12-20 — 見張り: 3本照合・変化0件（経路の退行がさらに2本に拡大）
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`distrokid.com`はbot判定と確認済みのため規則どおり測り
+   直さなかった。`suno.com`は前回確認済みのまま。**「印を消す条件」は未達**のため⏸は維持
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定へ切り分け済みのため規則に従い測り直さず
+   （対照の`coconala.com`は200のまま）
+
+**手順1〜4（見張る記事3本の照合。2026-12-19の申し送りどおり、残っていた2本
+〈`ai-video-client-work-reality`・`threads-rakuten-affiliate-reality`〉と、次に古い
+〈2026-12-13・3本タイの中で表の並び順が最も早い〉`ai-novel-narou-vs-kakuyomu-disclosure`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `ai-video-client-work-reality` | 🆕 一部開けず＝経路遮断＋bot判定（退行）。`check_numbers.py`
+  で出典7/12件取得（公開当日〈12/12〉は11/12件）。新たに到達不能になった5件＝`higgsfield.ai`×2・
+  `kling.ai`・`prtimes.jp`（`curl`で`CONNECT tunnel failed, response 403`。`get_environment`の
+  現在の許可リストにこの3ドメインは元々無い）・`help.coconala.com`（`cf-mitigated: challenge`＝
+  bot判定）。取得できた7件は照合できる数字19個すべて一致（公開時と同じ）＝**内容の変化は無い。**
+  到達性の悪化のみ |
+| `threads-rakuten-affiliate-reality` | 🆕 開けず＝経路遮断（新規・公開後に退行）。公開当日
+  〈12/12〉は出典8/8件取得できていたが、本日は7件〈`affiliate.rakuten.co.jp`×4・
+  `www.watch.impress.co.jp`・`developers.facebook.com`・`www.dreamnews.jp`〉が
+  `CONNECT tunnel failed, response 403`で新たに到達不能。`get_environment`で確認するとこの
+  7ドメインは許可リストに無い＝`tiktok-shop-affiliate-reality`〈12/19発見〉と同じ「公開後に
+  許可リストが狭まった」症状がこの記事にも及んでいた。残る1件〈GitHubのエビデンスミラー〉のみ
+  取得・照合できる数字0個（全部全角「％」で機械照合対象外）。楽天の料率表・Threads APIの条件が
+  今も同じかは**今回は確認できず** |
+| `ai-novel-narou-vs-kakuyomu-disclosure` | 変化なし（`check_numbers.py`で出典2/2件取得・照合
+  1個一致。`curl`で両原文を再取得し、なろうの4区分定義文・「AI利用状況を設定しない新規作品の
+  投稿は行えない」「虚偽の設定は禁止」の条文、カクヨムの3タグ名・「不利になることはありません」
+  をそれぞれ目で原文と照合し一致） |
+
+🚨 **今日の発見＝公開後の許可リスト退行が、`tiktok-shop-affiliate-reality`だけでなく
+`ai-video-client-work-reality`・`threads-rakuten-affiliate-reality`の2本にも及んでいた。**
+`get_environment`で現在の許可リスト（`allowed_hosts`、61件）を確認したところ、
+`higgsfield.ai`・`kling.ai`・`prtimes.jp`・`affiliate.rakuten.co.jp`・
+`www.watch.impress.co.jp`・`developers.facebook.com`・`www.dreamnews.jp`のいずれも載っていない。
+これで**退行が確認された記事は3本**（`tiktok-shop-affiliate-reality`・
+`ai-video-client-work-reality`・`threads-rakuten-affiliate-reality`）、退行ドメインは
+あわせて13件に拡大。いずれも公開当日の照合ログでは到達できていたので、**公開後にこの環境の
+許可リストが繰り返し狭まっている**（CLAUDE.mdの「クラウドルーティンは既定では各社の発表
+ページを読めない」節の裏側＝広がった許可リストが後で縮む動きが続いている）。研究担当が直せる
+範囲の外（オーナー操作）。幸い`ai-video-client-work-reality`は残り7件の数字がすべて一致した
+ので内容面では変化なしと言えたが、`threads-rakuten-affiliate-reality`は7/8件が読めず
+中身の変化の有無を確認できていない。
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、本日〈12/20〉新しく
+出た記事を確認。新規2件（「みんなの投稿が1億件を超えました」・「年末年始 投稿キャンペーン」）は
+いずれも節目・コンテストの告知で、手数料・料率・収益化の条件には触れていない。最新の
+「年末年始ポイントバックキャンペーン」記事は前回と同じ記事のまま。料率・収益化の変更告知は
+見当たらず。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの
+型の題材は本日は見つからなかった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため
+補充はしない。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`tunecore.co.jp`（転送先）・
+`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・
+`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定の
+ままに加えて、🆕 本日新たに経路遮断と確認した`higgsfield.ai`・`kling.ai`・`prtimes.jp`・
+`affiliate.rakuten.co.jp`・`www.watch.impress.co.jp`・`developers.facebook.com`・
+`www.dreamnews.jp`の7ドメイン（12/19分の`www.tiktok.com`等6ドメインと合わせて退行は計13件）。
+いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で
+条件未達）は規則どおり維持。
+
+- →保管: 2026-12-20 見張り3本照合・変化0件。`ai-video-client-work-reality`は出典5件が新たに
+  経路遮断/bot判定になったが残り7件の数字は一致し内容面は変化なし、`threads-rakuten-affiliate-reality`
+  は出典7件が新たに経路遮断となり中身の変化は確認不能（🆕 許可リストの退行が3本目の記事に拡大。
+  オーナー操作待ち）、`ai-novel-narou-vs-kakuyomu-disclosure`は原文と全文照合し一致。お知らせ
+  ページ（note）も確認・新規2件はいずれも無関係。⏸2件（ココナラ＝bot判定・Suno配信サービス＝
+  経路遮断候補も不変で条件未達）は規則どおり維持
