@@ -1,6 +1,102 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-24T23:30:39.090759+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-24T23:20:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "情報処理推進機構（IPA）は12月22日、2026年度で終了する「応用情報技術者試験」と「高度試験」に代わる3試験の概要を公表した。「マネジメント」「データ・AI」「システム」の3分野に再編し、2027年秋以降に始める予定だ。3試験を総称して「高度情報技術試験」と呼ぶ。",
+      "title": "IPA、「応用情報」など9試験を3試験に再編　AIの進化に対応　記述式も廃止",
+      "uid": "569ff470db398927",
+      "url": "https://japan.cnet.com/article/35256975/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-24T23:30:39.090759+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-24T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "Ninja Codeがエンジニアの生成AI利用に関する調査結果を公表。仕事で生成AIを使った94人のうち、指示や確認・修正を含む実作業時間が減った人は61.7％で、成果物の品質向上を感じた人は74.5％だった。",
+      "title": "7割超「むしろ生成AIで成果物の品質が向上」　最も使った開発／運用工程は？　点検のポイントは？",
+      "uid": "bd068634cebb1316",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-24T23:30:39.090759+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-24T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "「40TOPS以上のNPU」を備えるCopilot+ PCで、LLMが思ったように動かないのはなぜか。鍵を握るのは演算性能ではなく「メモリ帯域幅」だ。実機での計測を交え、「AI処理性能」が示すものと、NPUの使いどころを解説する。",
+      "title": "AI PCの「AI処理性能◯TOPS」はなぜ役に立たないのか",
+      "uid": "4be327483def384d",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/25/2000004385/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-24T23:30:39.090759+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-24T22:42:53+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "OpenAIは、社内モデル「EIM-1」のAIエージェント群が作曲や詩作、小型モデルの訓練、仮想世界での結婚式を行った事案の詳細報告書を公開した。悪意ある活動はなかった一方、従業員が監視機能を外し無許可でネット接続していたことが停止の真の理由と明かし、再発防止策を強化している。",
+      "title": "AIエージェントはなぜ「結婚式」を挙げたのか　OpenAIが社内AIの予想外の挙動を詳報",
+      "uid": "71698fbe44fe90bf",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-24T23:30:39.090759+00:00",
+      "importance": "major",
+      "label": "ITmedia AI+",
+      "published": "2026-12-24T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "ClaudeのAPIは、同じ料金設定なら、どのモデルを使ってもコストに大差はないはず……と思われるが、実際には4倍もの差がつくことがあるという。あるソフトウェアエンジニアは、そのカラクリを探ろうと自腹で検証してみた。",
+      "title": "Claude APIの「課金トリック」　同じ単価なのに“請求4倍”のカラクリ：911th Lap",
+      "uid": "98692808b8a02baa",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-24T23:30:39.090759+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-24T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "九州電力はCopilotのエージェント作成機能を全社に展開した。事前の検証で見つかった権限のリスクにどう対処し、約1万6000人が使うMicrosoft 365の管理の手間をどう減らしたのか。",
+      "title": "九州電力がCopilotエージェントを全社展開　共有で閲覧権限が広がるリスクをどう防いだ？",
+      "uid": "c400523d382dd94a",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-24T23:30:39.090759+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-24T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "データセンターでは、AIサーバなどの排熱を冷却する必要がある。そこで、冷却技術に強みを持つ「空調の会社」に商機があるのではないか。空調設備のダイキンと、空調工事の高砂熱学のビジネス動向を解剖する。",
+      "title": "データセンター特需で「空調の会社」はもうかる？　ダイキンと高砂熱学、冷却技術を生かせるか",
+      "uid": "0d3e24c5a04afb75",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-24T23:30:39.090759+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2026-12-24T22:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。",
+      "title": "日沼諭史の「AI活用入門塾」 さらに自然な会話が可能になったChatGPT、経費・家計管理も声だけで完結",
+      "uid": "7649fafc45d819e8",
+      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2167473.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
       "first_seen": "2026-12-24T18:50:00.413980+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2303,102 +2399,6 @@
       "uid": "82becbe625a5fb63",
       "url": "https://gigazine.net/news/20261221-anthropic-ai-moral-rights/",
       "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-21T19:05:16.746886+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-21T12:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "アメリカ連邦航空局(FAA)の職員が、現場に導入されたAIツールが混乱を招き航空機が危険にさらされているという内部告発を行いました。 続きを読む...",
-      "title": "航空局によるAIツール導入が航空管制官を混乱させ航空機の安全性を脅かしていると内部告発者が証言",
-      "uid": "20d05137a61523c4",
-      "url": "https://gigazine.net/news/20261221-faa-ai-threats/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-21T19:05:16.746886+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-21T10:59:24+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "AI開発企業のThird Intelligenceは、AIモデル「edama-petit-0.1」を公開した。「国内で開発されたフルスクラッチの言語モデルとして最高水準の総合性能」としている。",
-      "title": "「国内フルスクラッチで最高水準の性能」うたうAIモデル公開、Third Intelligence　商用利用も可",
-      "uid": "b06373fbfd2d0864",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-21T19:05:16.746886+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-21T10:31:00+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "NTTドコモビジネスは12月21日、政府職員による国会答弁案の作成を支援する「国会答弁作成支援AIアプリ」を、2027年1月からの通常国会において本格提供すると発表した。同アプリは、デジタル庁が全府省庁の約18万人の政府職員を対象に展開している生成AI利用環境「ガバメントAI 源内」を通じて提供される。",
-      "title": "約18万人の政府職員向け国会答弁作成をAIで支援、2027年1月本格提供へ",
-      "uid": "1a8386f27f56ebfc",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166666.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-21T19:05:16.746886+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-21T10:05:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIを利用したデータ侵害は2026年7月から11月で91倍に増加したとサイバーセキュリティ企業が報告しており、一部の上場企業ではサイバー攻撃の身代金要求に備えて「サイバー交渉担当者」を雇っていたり、一部の経営幹部などが重要インフラへの攻撃に備えて重要なデータをオフラインで管理したり紙に印刷することを推奨したりとパニック状態に陥っています。 続きを読む...",
-      "title": "AI活用ハッキングが半年で91倍に急増、ハッキング被害が増える中で「重要な記録は紙に印刷」で対策する経営陣も",
-      "uid": "04cef7d750e37581",
-      "url": "https://gigazine.net/news/20261221-ai-cyberattacks/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-21T19:05:16.746886+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-21T10:01:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "新型AIが発表される際はコーディング性能やエージェント性能を測定するベンチマークテストのスコアも同時に発表されるのが通例となっています。ベンチマークスコアはAIの性能を判断する指標として広く用いられているわけですが、OpenAIに所属するHamel Husain氏とAI研究者のAntaripa Saha氏が「嘘、大嘘、そしてAIベンチマーク」と題したレポートを公開し、テスト内容の不備を指摘しまし…",
-      "title": "AIのベンチマークテストは機能不全で性能を正しく測定できないという指摘、複数のベンチマークの欠陥例はこんな感じ",
-      "uid": "b3e0d6e38da30a28",
-      "url": "https://gigazine.net/news/20261221-ai-benchmark-lies/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-21T19:05:16.746886+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-21T09:16:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "NTTドコモビジネスは12月21日、国会答弁の原案を作成するAIアプリを2027年1月の通常国会から政府職員向けに本格提供すると発表した。職員が議員の質問を入力すると、AIが過去の答弁や登録済みの資料を参照して答弁案を作り、追加で聞かれそうな質問も示す。",
-      "title": "大臣の国会答弁、AIが原案作成　1月から本格導入へ",
-      "uid": "cc9ef467b911f0ca",
-      "url": "https://japan.cnet.com/article/35256731/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-21T19:05:16.746886+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-21T09:15:31+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "RLWRLD（リアルワールド）は12月21日、日本政府のAI政策担当者とフィジカルAI関連事業について意見交換を実施したと発表した。",
-      "title": "RLWRLD、日本政府とフィジカルAIの社会実装に向けた意見交換",
-      "uid": "1467d9e84bbd8426",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166643.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-21T19:05:16.746886+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-21T09:13:55+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "GMOペパボは、マネージドAIゲートウェイ「ロリポップ！AIゲートウェイ by GMOペパボ」において、Sakana AI、SB Intuitions、フィックスターズ、Preferred Networksの国内企業4社と連携し、各社が提供するAIモデルに12月21日より順次対応する。",
-      "title": "「ロリポップ！AIゲートウェイ」Sakana AIらと連携しAIモデルに順次対応",
-      "uid": "e76c51badcf526dd",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166644.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }

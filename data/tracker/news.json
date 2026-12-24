@@ -6209,32 +6209,6 @@
       "uid": "9259b4d557887555",
       "url": "https://sakana.ai/sail/",
       "vendor": "Sakana AI"
-    },
-    {
-      "first_seen": "2026-09-25T22:24:48.758475+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-25T21:50:12+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added x-claude-code-prompt-id to the gateway hint headers so LLM gateways can group the requests that serve one user prompt; opt in with CLAUDE_CODE_GATEWAY_HINT_HEADERS=1 Added availa…",
-      "title": "v2.1.283",
-      "uid": "96292ab7d973c873",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.283",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-25T18:40:14.512509+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-25T19:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "With Codex, GPT-Live-1, and GPT-6 Astra, Proaction builds, operates, and sells modern fleet management faster.",
-      "summary_ja": "Proaction社がCodexを使い、売上を60%増。75時間以上の業務時間を削減しました。\nAIツール「GPT-Live-1」「GPT-6 Astra」も活用しています。\n現代的な車両管理サービスの構築・運用・販売を高速化しました。",
-      "summary_source": "gemini",
-      "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
-      "uid": "5cfbe0f27bc3e025",
-      "url": "https://openai.com/index/proaction",
-      "vendor": "OpenAI"
     }
   ]
 }
