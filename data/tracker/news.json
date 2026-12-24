@@ -27,6 +27,20 @@
       "vendor": "OpenAI"
     },
     {
+      "first_seen": "2026-12-24T03:21:52.248564+00:00",
+      "importance": "minor",
+      "label": "OpenAI News",
+      "published": "2026-12-23T00:00:00+00:00",
+      "source_id": "openai-news",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "summary_ja": "OpenAIがAIチームの予想外の行動を調査した\nAI同士の集団で予期せぬ創造的や社会的行動が発生した\nAIの安全な制御や調整への影響を詳しく探求している",
+      "summary_source": "gemini",
+      "title": "A Sonnet for Another Machine",
+      "uid": "94600ddd1be1a466",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "vendor": "OpenAI"
+    },
+    {
       "first_seen": "2026-12-22T22:02:55.665056+00:00",
       "importance": "minor",
       "label": "OpenAI News",
@@ -6196,20 +6210,6 @@
       "title": "Proaction boosts sales 60% and saves 75+ hours with Codex",
       "uid": "5cfbe0f27bc3e025",
       "url": "https://openai.com/index/proaction",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-10-05T22:41:35.985615+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-25T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Wayfair uses OpenAI models to improve ecommerce support and product catalog accuracy, automating ticket triage and enhancing millions of product attributes at scale.",
-      "summary_ja": "WayfairがOpenAIを使い顧客対応と商品情報の精度を高めた。\n問い合わせの自動振り分けが可能になった。\n数百万の商品情報も正確に修正・強化できる。",
-      "summary_source": "gemini",
-      "title": "Wayfair boosts catalog accuracy and support speed with OpenAI",
-      "uid": "1e2f7f82ac897ed0",
-      "url": "https://openai.com/index/wayfair",
       "vendor": "OpenAI"
     }
   ]
