@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-24T18:50:00.413980+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-24T14:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AIにコーディング作業を任せても操作のたびに承認を求められて処理が止まり、席を外している間に作業が進まないことがあります。そこで設定ファイルで制御ルールと予算上限を定め、画面を見張っていなくても裏側で常駐するデーモンや自動テストを担うCI上で作業を続けられる無料のオープンソースAIコーディングエージェント「Octomind」を実際に使ってみました。 続きを読む...",
+      "title": "席を外しても作業を続けられるAIコーディングエージェント「Octomind」、設定ファイル制御で承認待ちを解消",
+      "uid": "03c70977b768d021",
+      "url": "https://gigazine.net/news/20261224-octomind/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-24T18:50:00.413980+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-24T13:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AIモデルのClaudeを開発するAnthropicは、AI業界をけん引する企業のひとつとしてAI規制や監視に向けた取り組みにも関与しています。シリコンバレーの起業家であるダン・クラーク氏が、2026年の夏以降にAnthropicが発表したが発表した内容を調べた結果見えてきた「Anthropicが目指すAI規制の形」についてブログでまとめています。 続きを読む...",
+      "title": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
+      "uid": "c1a615c96017626f",
+      "url": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-24T18:50:00.413980+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-24T12:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "Claudeのバージョン5.6以降(Claude Opus 5.6など)では、5.5までとは異なり、JSONデータの構造を定義する「JSON Schema」を渡しても従わない場合があることがわかりました。 続きを読む...",
+      "title": "AnthropicがClaude 5.6でJSON出力の保証を廃止し失敗時にも課金へ",
+      "uid": "1eeed6a44e17e19a",
+      "url": "https://gigazine.net/news/20261224-claude-json-structured-outputs/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-24T11:35:40.497083+00:00",
       "importance": "minor",
       "label": "ITmedia AI+",
@@ -2363,42 +2399,6 @@
       "uid": "e76c51badcf526dd",
       "url": "https://ai.watch.impress.co.jp/docs/news/2166644.html",
       "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-21T09:04:54.039212+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-21T08:30:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "くるみバディは、不動産仲介・賃貸管理会社の国内外32社によるAI導入事例をまとめた資料の無料提供を始めた。利用ツールや効果の測定条件、AIと担当者の役割分担まで分かるという。その中身とは。",
-      "title": "レオパレス21など不動産32社のAI活用事例集　「使ったツール」「効果の測定条件」も分かる",
-      "uid": "89fe0e420c5fe856",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-21T09:04:54.039212+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-21T08:15:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "企業のネットワークに潜むセキュリティ上の問題を発見するために開発された中国製のAIハッキングツール「Artex」が世界中のハッカーによって悪用されています。金融機関や政府機関、テクノロジー企業などを標的としたサイバー攻撃にArtexが用いられるようになった経緯について、経済紙のウォール・ストリート・ジャーナルが報じています。 続きを読む...",
-      "title": "日本企業へのサイバー攻撃にも悪用される中国製AIハッキングツール「Artex」はなぜ世界中のハッカーに広まったのか？",
-      "uid": "8b0329a48e16c41e",
-      "url": "https://gigazine.net/news/20261221-artex-weapon-for-global-hacker/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-21T09:04:54.039212+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-21T08:10:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米Metaは12月18日（現地時間）、手元のMacやPCで動くAIモデル「Muse Glimmer 1.5」を公開した。M4やM5を搭載したメモリー32GBのMacなら、軽量版の「INT4」で100万トークン分の情報を一度に扱えるという。",
-      "title": "Meta「Muse」のローカルAI　メモリ32GBのMacで100万トークン処理　Glimmer 1.5公開",
-      "uid": "84dcc57b3c82f817",
-      "url": "https://japan.cnet.com/article/35256709/",
-      "vendor": "CNET Japan"
     }
   ]
 }
