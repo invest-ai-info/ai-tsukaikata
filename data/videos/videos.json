@@ -3735,71 +3735,167 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-24T14:20:50.844959+00:00"
+  },
+  {
+   "video_id": "tWS2VFyCUJ8",
+   "title": "【雑談#5】副業検証Youtuberまったりトーク",
+   "url": "https://www.youtube.com/watch?v=tWS2VFyCUJ8",
+   "published": "2026-12-25T11:41:11+00:00",
+   "channel_key": "shizuma",
+   "channel_name": "ガチ検証｜シズマ",
+   "default_category": "earn",
+   "description": "１２月は毎週金曜日21:00~22:00雑談配信となっております。\nアーカイブ全て残す予定です\n\nマシュマロ作りました\n※配信や動画内で使用させていただく場合がございます。\nhttps://marshmallow-qa.com/ez343gds1mz8715?t=iewzLF&utm_medium=url_text&utm_source=promotion",
+   "first_seen": "2026-12-25T18:58:03.325425+00:00",
+   "status": "pending",
+   "attempts": 1,
+   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact"
+  },
+  {
+   "video_id": "yCJaaGxUt4c",
+   "title": "【実演】AI社員6人を雇って、ひとり起業で月100万を狙う方法！Claude Codeで作った僕のAI社員を全部見せます",
+   "url": "https://www.youtube.com/watch?v=yCJaaGxUt4c",
+   "published": "2026-12-25T09:00:20+00:00",
+   "channel_key": "muttyo",
+   "channel_name": "むっちょの副業月5万攻略",
+   "default_category": "earn",
+   "first_seen": "2026-12-25T18:58:03.325425+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "投稿者は、Claude上で事業計画・市場調査・コンテンツ作成・発信・資料作成・秘書業務をそれぞれ担当する6人の「AI社員」を構築・運用する手順を実演している。",
+    "経営企画担当のAIと相談して事業を決め、情報収集担当のリサーチを経て、コンテンツ担当が記事を書き、資料担当が営業用スライドを作成する連携フローを解説している。",
+    "投稿者は、Claudeの活用で自身の売上が5倍になり労働時間が半減したと述べ、設定用マニュアルファイルの配布先として公式LINEへの登録を案内している。"
+   ],
+   "for_whom": "Claudeを活用して個人ビジネスや副業の企画・コンテンツ作成を効率化したい人",
+   "caution": "売上5倍や月100万円達成に関する客観的な売上明細などの根拠は動画内で示されていません。また、AI社員の設定マニュアルを受け取るには公式LINEへの登録が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-25T18:58:03.325425+00:00"
+  },
+  {
+   "video_id": "82DEJrd-V80",
+   "title": "【AIは徹夜、私は爆睡】コピペだけで月100万！？人生が変わるズルすぎるゲーム開発副業の全てを徹底解説【副業 AI おすすめ 在宅ワーク ChatGPT】",
+   "url": "https://www.youtube.com/watch?v=82DEJrd-V80",
+   "published": "2026-12-25T09:00:12+00:00",
+   "channel_key": "haruto",
+   "channel_name": "Haruto｜AI自動化副業ラボ",
+   "default_category": "earn",
+   "description": "🎁動画で分からない部分があれば、いつでも聞きに来てね！\n公式LINE：https://ialoop.net/lineadd?ap=mocrPRkPJA\n※もしLINE登録が上手く行かない方は「@619cytzl」とLINEID検索をかけていただき、適当にスタンプメッセージをお願いします←なにかメッセージをいただけないと僕からメッセージを送ることが出来ないためです。\n\n※LINEの理由は、スクショ等画像でもやり取りできるのでリスナーの疑問が解消しやすいためです。\n\nこれさえあれば、あなたが明日から「ラク」して「効率的」に行動するための『具体的な武器』が手に入ります。\n\n--------------------------\n\n視聴者からの成果報告が最も多かった副業動画はこちら！\nhttps://www.youtube.com/playlist?list=PLBpnvpd4j5mI\n\n--------------------------\n\n🎮【ゲーム・遊びを売る 関連動画】\n今回は、Astra 6.3（Codex）に11個のプロンプトを順に貼り、500円のパズルゲームを市場調査からBOOTHの出品準備まで作る話です。\n同じチャンネルの、ゲーム・パズル・遊びを売る回と、コードなしで作る回、BOOTHの回を近い順に↓\n\n▼同じBOOTHに500円で置く、放置ゲームの回。GrokでXの流行を拾い、留守の間に増えた分を見せる“お帰りなさい”をClaudeに組ませる。HTMLはZIPにしないと出品できない\nhttps://youtu.be/jnHE45z1l2E\n\n▼同じAstra 6.3に、配る5つのプロンプトを貼る塗り絵の回。3人のAIの案から企画を決め、Recraftの線画を遊べるシミュレーターにして破綻を探し、海外のEtsyで売る準備まで\nhttps://youtu.be/sA-SqVJ5ZW0\n\n▼同じ“パズルを売る”回。アメリカで認知症の親に贈るジグソーを買うのは家族。AIの“いい絵”のままだと親の手が止まる所を潰す。絵を描いたことのない4人のうち2人が最後の月に手取り46万超え\nhttps://youtu.be/vyYsdD1DRVE\n\n▼遊びを本で売る、昭和の間違い探しの回。レビューから、買うのは遊ぶ親でなく親に渡す子の世代と読み、目の弱った親を気持ちよく正解させる“接待”の本にする\nhttps://youtu.be/UVzVVRf2yUo\n\n▼遊ぶ子どもでなく“買う親”を狙う、知育ドリルの回。夕飯を作る30分、5歳児が静かに集中できる迷路となぞり書きをAIに組ませ、海外のAmazonで本にする\nhttps://youtu.be/aX48UKzgfQw\n\n▼遊びの“形”だけを借りる、クイズの本の回。アメリカで売れる“100人に聞いた答えを当てる”遊びを、日本の集まりや介護のレク向けに作り直し、Claudeに作らせて紙の本にする\nhttps://youtu.be/jJIDO0DoBWI\n\n▼テレビに飾る間違い探しの回。毎朝1枚替えると茶の間が1か所だけ動く31枚を、“1か月分の遊び”としてEtsyで売る。作った本人には見つけやすさを判定できない、という落とし穴も\nhttps://youtu.be/U2GSSJGrpoQ\n\n▼名画の中に猫が紛れた、パズル寄りの塗り絵の回。ペン1本で記号どおりにマスを塗ると名画が出る。マス目で細部が溶けないようAIの絵を4色に絞り、まずお試し版として売る\nhttps://youtu.be/vd-HRExj5l8\n\n▼同",
+   "first_seen": "2026-12-25T18:58:03.325425+00:00",
+   "status": "pending",
+   "attempts": 0
+  },
+  {
+   "video_id": "6rFoMTX98RM",
+   "title": "【絵心不要】AI塗り絵絵本の無在庫出版で月20万！？67歳が1冊も売れなかった絵本を変えた7歳の孫の\"たった一言\"とは？初心者向けに完全解説【おすすめ 副業】【Amazon】【ChatGPT】",
+   "url": "https://www.youtube.com/watch?v=6rFoMTX98RM",
+   "published": "2026-12-25T10:00:32+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "first_seen": "2026-12-25T18:58:03.325425+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "ChatGPTを使って子ども向けのストーリーを作成し、キャラクターの見た目を固定した塗り絵イラストを生成する手順を説明している。",
+    "生成したイラストと英文をCanvaでレイアウトし、子どもが塗りやすい工夫を入れた印刷用PDFデータを作成する方法を解説している。",
+    "Amazon KDPのオンデマンド印刷を利用し、無在庫で米Amazon向けにストーリー塗り絵絵本を出版・価格設定する流れを紹介している。"
+   ],
+   "for_whom": "AIを使って絵本や塗り絵を制作し、Amazonで出版・副業販売してみたい人",
+   "caution": "半年で月20万円の印税を得たという事例は投稿者の主張であり成果を保証するものではありません。また、テンプレートやプロンプト配布を理由に公式LINEへの登録へ誘導しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-25T18:58:03.325425+00:00"
+  },
+  {
+   "video_id": "N5HqW0HEy5o",
+   "title": "【2027年】AI動画の質を最大化！アメリカで学んだプロンプトの最適解【AI×YouTube・在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=N5HqW0HEy5o",
+   "published": "2026-12-25T11:06:01+00:00",
+   "channel_key": "ai-youtube-michi",
+   "channel_name": "AIを使ってYouTubeで稼ぐ道",
+   "default_category": "earn",
+   "first_seen": "2026-12-25T18:58:03.325425+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "画面上の位置や大きさを座標（X・Y）で指定し、AIに意図したレイアウトを正確に伝える「XYボックス法」を紹介している。",
+    "参考となる動画や画像をAI自身に分析させ、複数パターンの編集案を出力させる「サンプリング法」の指示出しを説明している。",
+    "他のAIツールでも再現できるよう記号で指示文を構造化し、作業手順をスキルとしてまとめて活用する方法を解説している。"
+   ],
+   "for_whom": "生成AIへの指示がうまく伝わらず、サムネイルや動画編集の精度を高めたい人。",
+   "caution": "動画終盤や概要欄で公式LINE登録や無料コンサルへの誘導が行われており、有料企画へ繋がる可能性があります。また、紹介されている月収実績は出演者側の主張であり、同様の成果を保証するものではありません。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-25T18:58:03.325425+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-24T23:13:17.546949+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
+   "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-24T23:13:17.546949+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
+   "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-25T06:54:56.941725+00:00",
+   "last_ok": "2026-12-25T18:58:03.325425+00:00",
    "fail_streak": 0
   }
  }
