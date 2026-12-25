@@ -13,6 +13,18 @@
       "vendor": "Sakana AI"
     },
     {
+      "first_seen": "2026-12-25T19:54:25.181907+00:00",
+      "importance": "major",
+      "label": "Kimi 新モデル",
+      "published": "2026-12-25T13:57:46+00:00",
+      "source_id": "openrouter-moonshot",
+      "summary": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+      "title": "moonshotai/kimi-k3.2-flash",
+      "uid": "ca2f82d631533baa",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "vendor": "Moonshot AI"
+    },
+    {
       "first_seen": "2026-12-25T06:13:47.192951+00:00",
       "importance": "minor",
       "label": "Sakana AI Blog",
