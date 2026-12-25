@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-25T06:13:47.192951+00:00",
+      "importance": "minor",
+      "label": "Sakana AI Blog",
+      "published": "2026-12-27T15:00:00+00:00",
+      "source_id": "sakana-blog",
+      "summary": "",
+      "title": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
+      "uid": "0ed81ed20341128f",
+      "url": "https://sakana.ai/defense-are-interview-2026/",
+      "vendor": "Sakana AI"
+    },
+    {
+      "first_seen": "2026-12-25T06:13:47.192951+00:00",
+      "importance": "minor",
+      "label": "Sakana AI Blog",
+      "published": "2026-12-24T15:00:00+00:00",
+      "source_id": "sakana-blog",
+      "summary": "",
+      "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+      "uid": "eb4ba366daf14fc0",
+      "url": "https://sakana.ai/nedo-sawara/",
+      "vendor": "Sakana AI"
+    },
+    {
+      "first_seen": "2026-12-25T06:13:47.192951+00:00",
+      "importance": "minor",
+      "label": "Sakana AI Blog",
+      "published": "2026-12-24T15:00:00+00:00",
+      "source_id": "sakana-blog",
+      "summary": "",
+      "title": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
+      "uid": "ec9e5756007ccaf7",
+      "url": "https://sakana.ai/nii-press-release/",
+      "vendor": "Sakana AI"
+    },
+    {
       "first_seen": "2026-12-24T11:35:40.497083+00:00",
       "importance": "minor",
       "label": "Claude Code",
