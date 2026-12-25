@@ -1601,3 +1601,69 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   遮断で変化なし（前回と同じ状態）。お知らせページ（note）も確認・新規1件は無関係。12/19〜20
   発見の許可リスト退行13件は今日の見張り対象外のため再確認せず。⏸2件（ココナラ＝bot判定・
   Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持
+
+### 2026-12-25 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`distrokid.com`は`HTTP:403`のまま（bot判定のため詳細は
+   測り直していない）。`suno.com`は変わらず200。**「印を消す条件」は未達**のため⏸は維持
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
+   のため、今日は測定していない
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-17〉2本タイ
+〈`x-pay-before-you-earn`・`skima-ai-illustration-not-allowed`〉と、次に古い〈2026-12-18〉
+3本タイの中で表の並び順が最も早い`ai-stock-images-adobe-vs-pixta`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `x-pay-before-you-earn` | 開けず＝bot判定（`check_numbers.py`で出典5件のうち`help.x.com`
+  4件が`HTTPError`。`curl`のヘッダで`cf-mitigated: challenge`付き403を再確認＝前回
+  〈2026-12-17〉と同じ状態。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個
+  一致、67.8%は記事の計算値） |
+| `skima-ai-illustration-not-allowed` | 変化なし（`check_numbers.py`で出典4/4件取得・照合
+  8/9個一致。未照合「12%」は全角「％」のため機械は拾えない＝`curl`で`guide/payment`を
+  再取得し目で確認、基本の販売手数料「50,001円以上：12％」が原文に存在し記事と一致。
+  ⚠️ **原文に「2026年12月1日のメンテナンス終了後以降に開始した取引に適用」との注意書き**が
+  あり、その下に旧料率〈50,001円以上11%等〉が別掲されていることを今回初めて確認した。記事の
+  確認日〈2026-12-10公開〉は改定後なので対象外＝記事の12%は現行料率のまま変化なし。
+  `landing/user/fee_change_notice`の受取額15,600円・16,800円・17,200円、`guide/payment`の
+  振込手数料385円も原文と照合し一致） |
+| `ai-stock-images-adobe-vs-pixta` | 開けず＝経路遮断（`check_numbers.py`で出典4件のうち
+  pixta.jp・helpx.adobe.com（3件）が`URLError`、agent-proxyログも`connect_rejected,
+  HTTP 403`＝許可リスト外。前回〈2026-12-18〉と同じ状態。GitHubのエビデンスミラー1件のみ
+  取得・照合できる数字13個は一致、未照合2個〈$119・$356〉は記事の計算値で出典に無くて当然） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、前回〈12/24〉以降に
+新しく出た記事を確認。新規2件（「【2027年上半期】記事のテーマ探しや、公開タイミングの参考に！
+クリエイターのための創作カレンダーを公開」・「今月のおすすめnote10選！38歳で人生を立て直した
+/ AIでアプリを自作して2週間で宅建合格 など」）はいずれも創作カレンダー・おすすめ記事紹介の
+告知で、手数料・料率・収益化の条件には触れていない。「年末年始ポイントバックキャンペーン」
+開始の記事も前回と同じ記事のまま。料率・収益化の変更告知は見当たらず。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝需要語の裏取りがある新しい調べもの
+型の題材は本日は見つからなかった（新規の源探索はせず、見張りに専念した）。在庫の目標は無いため
+補充はしない。
+
+🚨 **12/19〜12/20に見つかった許可リストの退行は、今日は見張り対象3本に含まれていないため
+再確認していない。**退行3本（`tiktok-shop-affiliate-reality`・`ai-video-client-work-reality`・
+`threads-rakuten-affiliate-reality`）はオーナー操作待ちのまま不変と見込まれる（前回12/24時点）。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`tunecore.co.jp`（転送先）・
+`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・
+`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定の
+ままで不変。12/19・12/20発見の退行13件、`www.creema.jp`（先方の緊急メンテナンス）は今日の
+見張り対象外のため再確認せず。いずれもオーナー操作またはCreema側の再開が要る。⏸2件
+（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-25 見張り3本照合・変化0件。`x-pay-before-you-earn`はbot判定で変化なし
+  （前回と同じ状態）、`skima-ai-illustration-not-allowed`は原文の料率改定の注意書きを今回
+  初めて確認したが記事の確認日は改定後のため対象外＝変化なし、`ai-stock-images-adobe-vs-pixta`
+  は経路遮断で変化なし（前回と同じ状態）。お知らせページ（note）も確認・新規2件はいずれも
+  無関係。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則
+  どおり維持
