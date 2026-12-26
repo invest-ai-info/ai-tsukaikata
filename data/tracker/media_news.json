@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-26T00:07:26.129246+00:00",
+      "importance": "major",
+      "label": "GIGAZINE",
+      "published": "2026-12-26T00:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...",
+      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+      "uid": "fae3c7a0eefcebd2",
+      "url": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-26T00:07:26.129246+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-25T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "title": "人間の「逐次承認」がボトルネックに？　AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "uid": "ff93248722e99f98",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-26T00:07:26.129246+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-25T22:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+      "uid": "a754dc1e9cc6e403",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-26T00:07:26.129246+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-25T21:42:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米OpenAIは12月23日、ChatGPTとCodex向けに音の生成機能「Sound」の提供を始めたと発表した。作りたい音を文章で指示すれば、動画やゲームに使う効果音やBGM、環境音、セリフ、ナレーションなどを生成できる。複数の音を重ねることも可能だ。",
+      "title": "ChatGPTとCodex、文章で効果音やBGMを生成　動画などに追加",
+      "uid": "3451786ab9ab9357",
+      "url": "https://japan.cnet.com/article/35257039/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-25T13:59:27.344619+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2351,54 +2399,6 @@
       "uid": "6f414ec7a582c64f",
       "url": "https://gigazine.net/news/20261222-microsoft-ceo-blasts-ai-labs-cybersecurity-cashing/",
       "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-22T02:40:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "「フォートナイト」などを手がけるEpic Gamesが、2027年1月21日にサービス利用規約を改定する。自社のゲーム開発でAI活用を推進する一方、ゲームコンテンツの生成AIの学習への利用を禁じていることに批判が集まり、同社のCEOがその理由を説明した。",
-      "title": "「フォートナイト」のAI学習禁止に「偽善」と批判　Epic GamesのCEOが弁明",
-      "uid": "40e08147fc4226e2",
-      "url": "https://japan.cnet.com/article/35256768/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-22T02:31:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIでソフトウェアの開発を行うためのプラットフォーム「Google Antigravity」のモバイル向けアプリが登場しました。 続きを読む...",
-      "title": "AIエージェントプラットフォーム「Google Antigravity」のスマホアプリがAndroidとiOS向けに登場",
-      "uid": "2166291f750db990",
-      "url": "https://gigazine.net/news/20261222-google-antigravity-mobile/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-22T02:28:52+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "米Anthropicが、AIサービス「Claude」の利用枠を2倍にする期間限定キャンペーンを開催中だ。",
-      "title": "年末年始は「Claude」の利用枠が2倍に　「Opus 5.6を楽しんで」　有料ユーザー向け",
-      "uid": "5216cd2bf8ef0328",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-22T02:28:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "エージェンティックAIへの支出が過去12カ月間で予算を超過した組織は72％に上ることを、IDCが明らかにした。推論コストは支出の一部にとどまり、品質評価やレッドチーミング、人材の確保にかかる費用を予算計画に計上していない組織が多いという。",
-      "title": "エージェンティックAIで72％が予算超過　見落とされがちな「推論以外」のコストとは",
-      "uid": "c65ae7b68c7c6623",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
-      "vendor": "ITmedia AI+"
     }
   ]
 }
