@@ -1599,3 +1599,69 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   は経路遮断で変化なし（前回と同じ状態）。お知らせページ（note）も確認・新規2件はいずれも
   無関係。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則
   どおり維持
+
+### 2026-12-26 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`get_environment`で許可リストも確認し、この7ドメインが
+   今日も載っていないことを確認。`suno.com`は変わらず200。**「印を消す条件」は未達**のため⏸は維持。
+   行の日付だけ2026-12-26に更新（決まりどおり前日の書き足しは消して1つに保つ）
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
+   のため、今日は測定していない
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-18〉2本タイ
+〈`youtube-payout-thresholds`・`coconala-ai-automation-634-listings`〉と、次に古い
+〈2026-12-19〉3本タイの中で表の並び順が最も早い`ai-writing-rate-below-the-rule-of-thumb`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `youtube-payout-thresholds` | 変化なし（`check_numbers.py`で出典4/4件取得・照合3個すべて
+  一致。3ページとも実体はJS描画の埋め込みJSONで、生HTMLをraw検索しただけでは見つからない
+  （`8,000円`は実際は`¥8,000`と表記され、`45%`はCSSの`@keyframes`に大量に出て紛れる）ため
+  丁寧に該当ブロックを抜き出して確認＝`support.google.com/adsense/answer/1709871`の「日本円
+  （JPY）」行〈税務情報なし・認証$0/$10相当額・お支払い方法選択¥1,000・お支払い¥8,000・
+  キャンセル¥1,000〉、`youtube/answer/72902`の「ショート動画収益化モジュール…収益の45%が
+  YouTubeからパートナーに支払われます」および動画再生ページ広告55%・課金型製品70%、
+  `youtube/answer/72851`の参加条件〈登録者1,000人以上＋直近12か月の総再生時間4,000時間以上〉
+  を原文と照合し一致。「2027年2月1日よりYPP更新を導入」の予告は前回〈12/11〉同様に残るが
+  具体的な変更内容はまだ書かれていない） |
+| `coconala-ai-automation-634-listings` | 開けず＝bot判定（`check_numbers.py`で手数料ページ
+  `help.coconala.com`が`HTTPError`。`curl`のヘッダで`cf-mitigated: challenge`付き403を再確認
+  ＝前回〈12/18〉と同じ状態。残る3件は取得できた・照合できる数字22個は一致） |
+| `ai-writing-rate-below-the-rule-of-thumb` | 変化なし（`check_numbers.py`で出典6/6件取得・
+  照合3個すべて一致。`crowdworks.jp/pages/guides/employee/fee`のシステム利用料率表
+  〈10万円以下の部分20%・10万円超20万円以下の部分10%・20万円超の部分5%・タスク形式20%〉を
+  `curl`で再取得し記事と一致。出典に挙げた求人ページ4件（A〜D、いずれも募集終了済み）も
+  全件`curl`で200を確認＝「募集終了後もページは閲覧できる」という記事の前提が今も成り立つ） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、JS描画のRSCペイロードから
+記事一覧19件のtitle/publishedAtを抽出。最新は前回〈12/25〉と同じ「【2027年上半期】クリエイターの
+ための創作カレンダーを公開」（2026-12-25公開）で、それ以降に新しい記事は出ていない。一覧19件を
+全件確認したが、キャンペーン・コンテスト・振り返り企画の告知のみで手数料・料率・収益化の条件に
+触れるものは無し。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝本日は見張りに専念し、新規の源探索は
+していない。在庫の目標は無いため補充はしない。
+
+🚨 **12/19〜12/20に見つかった許可リストの退行は、今日は見張り対象3本に含まれていないため
+再確認していない。**退行3本（`tiktok-shop-affiliate-reality`・`ai-video-client-work-reality`・
+`threads-rakuten-affiliate-reality`）、Creemaの緊急メンテナンス（`creema-minne-fee-rate-ai-gets-wrong`・
+12/23確認）もオーナー操作・先方の復旧待ちのままと見込まれる（今日は再確認せず）。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`tunecore.co.jp`(www付き転送先)・
+`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・
+`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定の
+ままで不変。いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も
+不変で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-26 見張り3本照合・変化0件。`youtube-payout-thresholds`はJS描画のためraw検索では
+  見つからない数字を手作業で抜き出して照合し変化なし、`coconala-ai-automation-634-listings`は
+  bot判定で変化なし（前回と同じ状態）、`ai-writing-rate-below-the-rule-of-thumb`は料率表と出典
+  求人ページ4件とも変化なし。お知らせページ（note）も確認・新規記事なし。⏸2件（ココナラ＝
+  bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
