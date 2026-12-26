@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-26T06:01:33.234566+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-26T01:53:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米OpenAIでプログラミング支援AI「Codex」を率いるTibo氏は日本時間12月26日、利用枠を2日連続でリセットするとXへの投稿で明らかにした。1回目はおおむね反映され、2回目は27日午前9時までに実施するという。",
+      "title": "ChatGPTとCodex、2日連続で利用枠リセットに--高速PC操作「Skydive」も年末年始に週1時間無料",
+      "uid": "d3939a0f26febe58",
+      "url": "https://japan.cnet.com/article/35257047/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-26T00:07:26.129246+00:00",
       "importance": "major",
       "label": "GIGAZINE",
@@ -2387,18 +2399,6 @@
       "uid": "06ef36e4558c90d5",
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
       "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-22T02:52:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIの急速な進化に伴い、サイバー攻撃による被害が急増しています。これを受け、AI企業のトップからも「AI開発を減速させるべき」という意見が上がっていますが、Microsoftのサティア・ナデラCEOはAI研究所がサイバーセキュリティの危機を引き起こすことで、金儲けをしていると非難しました。 続きを読む...",
-      "title": "Microsoftのサティア・ナデラCEOが「AI研究所がサイバーセキュリティ危機を引き起こし金儲けに利用している」と非難",
-      "uid": "6f414ec7a582c64f",
-      "url": "https://gigazine.net/news/20261222-microsoft-ceo-blasts-ai-labs-cybersecurity-cashing/",
-      "vendor": "GIGAZINE"
     }
   ]
 }
