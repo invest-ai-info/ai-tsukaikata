@@ -3744,11 +3744,21 @@
    "channel_key": "shizuma",
    "channel_name": "ガチ検証｜シズマ",
    "default_category": "earn",
-   "description": "１２月は毎週金曜日21:00~22:00雑談配信となっております。\nアーカイブ全て残す予定です\n\nマシュマロ作りました\n※配信や動画内で使用させていただく場合がございます。\nhttps://marshmallow-qa.com/ez343gds1mz8715?t=iewzLF&utm_medium=url_text&utm_source=promotion",
    "first_seen": "2026-12-25T18:58:03.325425+00:00",
-   "status": "pending",
+   "status": "done",
    "attempts": 1,
-   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact"
+   "last_error": "RuntimeError: Gemini が全部失敗: gemini-3.8-flash/generateContent: HTTPError 400 / gemini-3.8-flash/interactions: HTTPError 400 / gemini-3.7-flash/generateContent: HTTPError 400 / gemini-3.7-flash/interact",
+   "category": "earn",
+   "summary": [
+    "直近のAIツール「MUSE」を用いた副業検証動画の反響が大きく、人間が介入してAIと連携させた実践企画を検討していると説明している。",
+    "動画やアニメーション制作では状況に応じてClaude CodeやGeminiなどを使い分けていると話している。",
+    "今後の検証候補として、eBayなどの物販ビジネスとAIツールの組み合わせや、複数のAIを競わせる企画を検討していると語っている。"
+   ],
+   "for_whom": "AIを使った副業検証や動画制作の裏話、今後の検証企画に関心がある人",
+   "caution": "本配信は雑談を中心としたトークであり、副業の具体的な実践手順や収益化ノウハウの解説動画ではない点に留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-26T06:34:11.545352+00:00"
   },
   {
    "video_id": "yCJaaGxUt4c",
@@ -3781,10 +3791,20 @@
    "channel_key": "haruto",
    "channel_name": "Haruto｜AI自動化副業ラボ",
    "default_category": "earn",
-   "description": "🎁動画で分からない部分があれば、いつでも聞きに来てね！\n公式LINE：https://ialoop.net/lineadd?ap=mocrPRkPJA\n※もしLINE登録が上手く行かない方は「@619cytzl」とLINEID検索をかけていただき、適当にスタンプメッセージをお願いします←なにかメッセージをいただけないと僕からメッセージを送ることが出来ないためです。\n\n※LINEの理由は、スクショ等画像でもやり取りできるのでリスナーの疑問が解消しやすいためです。\n\nこれさえあれば、あなたが明日から「ラク」して「効率的」に行動するための『具体的な武器』が手に入ります。\n\n--------------------------\n\n視聴者からの成果報告が最も多かった副業動画はこちら！\nhttps://www.youtube.com/playlist?list=PLBpnvpd4j5mI\n\n--------------------------\n\n🎮【ゲーム・遊びを売る 関連動画】\n今回は、Astra 6.3（Codex）に11個のプロンプトを順に貼り、500円のパズルゲームを市場調査からBOOTHの出品準備まで作る話です。\n同じチャンネルの、ゲーム・パズル・遊びを売る回と、コードなしで作る回、BOOTHの回を近い順に↓\n\n▼同じBOOTHに500円で置く、放置ゲームの回。GrokでXの流行を拾い、留守の間に増えた分を見せる“お帰りなさい”をClaudeに組ませる。HTMLはZIPにしないと出品できない\nhttps://youtu.be/jnHE45z1l2E\n\n▼同じAstra 6.3に、配る5つのプロンプトを貼る塗り絵の回。3人のAIの案から企画を決め、Recraftの線画を遊べるシミュレーターにして破綻を探し、海外のEtsyで売る準備まで\nhttps://youtu.be/sA-SqVJ5ZW0\n\n▼同じ“パズルを売る”回。アメリカで認知症の親に贈るジグソーを買うのは家族。AIの“いい絵”のままだと親の手が止まる所を潰す。絵を描いたことのない4人のうち2人が最後の月に手取り46万超え\nhttps://youtu.be/vyYsdD1DRVE\n\n▼遊びを本で売る、昭和の間違い探しの回。レビューから、買うのは遊ぶ親でなく親に渡す子の世代と読み、目の弱った親を気持ちよく正解させる“接待”の本にする\nhttps://youtu.be/UVzVVRf2yUo\n\n▼遊ぶ子どもでなく“買う親”を狙う、知育ドリルの回。夕飯を作る30分、5歳児が静かに集中できる迷路となぞり書きをAIに組ませ、海外のAmazonで本にする\nhttps://youtu.be/aX48UKzgfQw\n\n▼遊びの“形”だけを借りる、クイズの本の回。アメリカで売れる“100人に聞いた答えを当てる”遊びを、日本の集まりや介護のレク向けに作り直し、Claudeに作らせて紙の本にする\nhttps://youtu.be/jJIDO0DoBWI\n\n▼テレビに飾る間違い探しの回。毎朝1枚替えると茶の間が1か所だけ動く31枚を、“1か月分の遊び”としてEtsyで売る。作った本人には見つけやすさを判定できない、という落とし穴も\nhttps://youtu.be/U2GSSJGrpoQ\n\n▼名画の中に猫が紛れた、パズル寄りの塗り絵の回。ペン1本で記号どおりにマスを塗ると名画が出る。マス目で細部が溶けないようAIの絵を4色に絞り、まずお試し版として売る\nhttps://youtu.be/vd-HRExj5l8\n\n▼同",
    "first_seen": "2026-12-25T18:58:03.325425+00:00",
-   "status": "pending",
-   "attempts": 0
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "投稿者は、AIモデルを活用することでコードや文章作成不要で500円前後のゲームを開発し、販売して収益化を狙う副業手法を解説している。",
+    "開発前に類似ゲームのレビューをAIに分析させ、実況動画を見た後でも自分で遊びたくなる要素を特定することが重要だと説明している。",
+    "プロンプトを用いてAIに複数のゲーム案を出させ、試作やテストプレイ、画面録画まで自動で行わせて比較選定する工程を実演している。"
+   ],
+   "for_whom": "プログラミング知識なしでAIを使ってゲームを制作・販売し、副収入を得たいと考えている人。",
+   "caution": "動画内では月100万円を狙えると謳われていますが確実な収益が保証されているわけではなく、特典配布を名目に公式LINEへの登録へ誘導している点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-26T06:34:11.545352+00:00"
   },
   {
    "video_id": "6rFoMTX98RM",
@@ -3836,67 +3856,67 @@
  "channels": {
   "shizuma": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "yuimama": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "honami": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "uto": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "muttyo": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "haruto": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "starter-story": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "greg-isenberg": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "abemutsuki": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "yura": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
+   "last_ok": "2026-12-26T06:34:11.545352+00:00",
    "fail_streak": 0
   },
   "maria": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "ai-youtube-michi": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "hiroki": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
+   "last_ok": "2026-12-26T06:34:11.545352+00:00",
    "fail_streak": 0
   },
   "mira": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   },
   "liam-ottley": {
    "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 0
+   "fail_streak": 1
   }
  }
 }
