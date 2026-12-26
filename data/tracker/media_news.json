@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-26T13:15:54.996318+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-26T12:11:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "台湾TSMCの半導体受託製造（ファウンドリー）の世界シェアが、2026年7〜9月期に売上高ベースで75％に達した。調査会社Counterpoint Researchが12月23日に公表した分析によると、AI関連の需要が供給を上回るなか、TSMCへの集中が一段と進んでいる。",
+      "title": "台湾TSMCの世界シェアが75%に拡大　半導体受託製造　AI需要で一極集中",
+      "uid": "daa9b401e438949f",
+      "url": "https://japan.cnet.com/article/35257057/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-26T13:15:54.996318+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-26T09:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AIエージェントと外部サービスをつなぐ共通規格としてMCPが使われていますが、多くのウェブサイトは公式APIやMCPサーバーを用意しておらず、従来のブラウザ操作型エージェントでは毎回AIが画面を判断するため速度やコストが課題です。そこでAPIのないウェブサイトを自然言語の指示をもとに解析し、毎回同じ手順で安定して動くAIエージェント向けのMCPサーバーへ自動変換できるオープンソースツールが「Po…",
+      "title": "APIのないウェブサイトを自然言語の指示でAIエージェント向けのMCPサーバーに変換できる「Pomerado」",
+      "uid": "49453ff23e41bec9",
+      "url": "https://gigazine.net/news/20261226-pomerado/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-26T13:15:54.996318+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-26T06:11:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "AIに作りたいアプリを音声で指示し、自分専用のアプリを作れる99ドルのスマートフォン「Violet Phone」が米国で登場した。AndroidやiOSではなく、オープンソースの独自OS「VioletOS」を搭載するのが特徴だ。",
+      "title": "AIでアプリを自作できる99ドルのスマホ「Violet Phone」　AndroidもiOSも搭載せず",
+      "uid": "4acee9909a3e3b53",
+      "url": "https://japan.cnet.com/article/35257053/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-26T13:15:54.996318+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-26T06:10:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米OpenAIがハードウェア製品の日本での発売準備などを担うマーケティング責任者を東京で募集している。iPhoneなどのデザインを手がけたジョニー・アイブ氏らと新たな製品の開発を進める同社が、日本での展開も視野に入れていることがうかがえる。",
+      "title": "OpenAI、日本でハードウェアの発売準備か　東京で担当者を募集",
+      "uid": "dde56e4df2cc8f01",
+      "url": "https://japan.cnet.com/article/35257052/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-26T06:01:33.234566+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2351,54 +2399,6 @@
       "uid": "8b3d3c89fbf40822",
       "url": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
       "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "major",
-      "label": "Impress AI Watch",
-      "published": "2026-12-22T03:06:00+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "Metaは12月21日（米国時間）、身近な人のMuseと連携する新機能「Museネットワーク」の提供を開始した。",
-      "title": "Muse同士が交流可能に！ 新機能「Museネットワーク」提供開始",
-      "uid": "eb6ddf67f8ebb8af",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166804.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "major",
-      "label": "GIGAZINE",
-      "published": "2026-12-22T03:04:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "Metaが個人向けAIエージェント「Muse」同士が直接やり取りできる「Muse Network」と、Museで作成したSpacesを他のユーザーと共有できる「Shared Spaces」を2026年12月21日に発表しました。家族や友人、同僚とのスケジュール調整や旅行計画、共同作業などをAIエージェントに任せることが可能になります。 続きを読む...",
-      "title": "MetaがAIエージェントのMuse同士が連携できる「Muse Network」と「Shared Spaces」を発表",
-      "uid": "d6fbb3a278c16f11",
-      "url": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-22T03:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "大手保険ブローカーのMarshに所属する社員らが発表した論文「Rebuilding an Enterprise Software Development Lifecycle Around Coding Agents: An Industrial Experience Report from the London Specialty Insurance Market」は、大規模言語モデル（LLM）…",
-      "title": "AI導入でシステム稼働1年前倒し、コスト約6割減──実録・米保険ブローカー大手Marshの開発プロセス刷新　チームの規模も半分に",
-      "uid": "3b89ba66968b4000",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-22T03:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "トグルHDの「全エンジニアにDGX Spark配布」から1年。費用対効果は……？",
-      "title": "「全エンジニアにDGX Spark配布」から1年……費用対効果は？　数千万投資の不動産テック企業に聞いた",
-      "uid": "06ef36e4558c90d5",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
-      "vendor": "ITmedia AI+"
     }
   ]
 }
