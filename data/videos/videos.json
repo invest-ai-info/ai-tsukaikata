@@ -3851,72 +3851,95 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-25T18:58:03.325425+00:00"
+  },
+  {
+   "video_id": "-EnvEpoWBSc",
+   "title": "【やめとけ】AIでYouTubeを量産する前に、この動画だけは見てください",
+   "url": "https://www.youtube.com/watch?v=-EnvEpoWBSc",
+   "published": "2026-12-26T11:00:32+00:00",
+   "channel_key": "hiroki",
+   "channel_name": "ヒロキ@AI副業の真実【45歳のリアル】",
+   "default_category": "earn",
+   "first_seen": "2026-12-26T13:40:02.308506+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "2026年にYouTubeの収益化が停止した400人のデータをAIで分析し、約7割が「同じ型の繰り返し」を理由に停止されていたと説明している。",
+    "再審査で収益化が復活した事例を分析し、台本作成や編集風景を自ら撮影した動画を提出して独自性を証明することが有効だったと解説している。",
+    "2027年2月から収益化条件が厳格化されるため、事前の規約同意や普段からの制作録画など、公式ガイドラインに沿った対策が必要だと紹介している。"
+   ],
+   "for_whom": "AIを活用してYouTube動画を投稿している人や、収益化停止のリスクと再審査対策を知りたい人向け。",
+   "caution": "動画内および概要欄から公式LINEへの友だち追加および特典配布へ誘導しているため留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-26T13:40:02.308506+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-26T06:34:11.545352+00:00",
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-26T06:34:11.545352+00:00",
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-25T18:58:03.325425+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-26T13:40:02.308506+00:00",
+   "fail_streak": 0
   }
  }
 }
