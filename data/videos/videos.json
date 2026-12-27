@@ -3920,71 +3920,106 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-27T13:55:09.403481+00:00"
+  },
+  {
+   "video_id": "62rs5mQlPoM",
+   "title": "I Started This Business In College. It's About To Hit $5M ARR",
+   "url": "https://www.youtube.com/watch?v=62rs5mQlPoM",
+   "published": "2026-12-27T18:00:09+00:00",
+   "channel_key": "starter-story",
+   "channel_name": "Starter Story",
+   "default_category": "earn",
+   "first_seen": "2026-12-27T22:37:54.681748+00:00",
+   "status": "skipped",
+   "attempts": 0
+  },
+  {
+   "video_id": "Y3W1Es5xiMo",
+   "title": "Claude 3D Builds Will Create 1,000 Millionaires",
+   "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo",
+   "published": "2026-12-27T15:00:05+00:00",
+   "channel_key": "greg-isenberg",
+   "channel_name": "Greg Isenberg",
+   "default_category": "earn",
+   "first_seen": "2026-12-27T22:37:54.681748+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "Claude 3D Buildsは指示文から3Dモデルの設計、物理シミュレーション、製造手順の作成までチャット内で完結できる機能だと解説している。",
+    "初回作成時は寸法や用途を具体的に伝え、リスクの高い部品から先に試作して実寸を測定・調整することが失敗を防ぐコツだとアドバイスしている。",
+    "廃番部品の代替品や特定コミュニティ向けの特注パーツ販売など、3D生成技術を活用した物販ビジネスのアイデアを提案している。"
+   ],
+   "for_whom": "3Dプリンターや生成AIを活用してオリジナル商品の開発・物販ビジネスを始めたい人",
+   "caution": "動画では億万長者を生む可能性が語られているものの具体的な収益実績は示されておらず、AIの強度テストは推定値のため実物での検証が必要であると出演者自身も注意を促しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-27T22:37:54.681748+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "last_ok": "2026-12-27T22:37:54.681748+00:00",
    "fail_streak": 0
   }
  }
