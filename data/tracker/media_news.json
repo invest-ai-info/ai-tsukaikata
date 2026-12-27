@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-27T01:36:17.051192+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-26T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "電通はAIで社内問い合わせ窓口を一本化した。ITサービスデスクだけで月約3000件の問い合わせがあり、既存ツールのライセンス費用と有人対応の人件費が増えていた。IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+      "title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "uid": "c8629ab1d6988dea",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-27T01:36:17.051192+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-26T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？ 阿部淳副社長にインタビューした。",
+      "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
+      "uid": "81ba7ccb53a11624",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-27T01:36:17.051192+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-26T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
+      "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
+      "uid": "5503178e80df02cf",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-27T01:36:17.051192+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-26T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
+      "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
+      "uid": "c5441a3a0579b01c",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2026-12-26T13:15:54.996318+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2351,54 +2399,6 @@
       "uid": "7216118654ed56f4",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
       "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-22T03:43:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "Googleが検索に「AIによる概要」や「AIモード」といったAI機能を統合するにつれ、ウェブサイトの運営者からはトラフィックの減少が報告されていますが、Googleの検索責任者は「AI機能の導入後も検索クリックの総量は安定している」と主張していました。新たに、GoogleのクラウドコンピューティングサービスであるGoogle Cloudの公式ブログに、AI検索機能により元記事へのクリック数が大…",
-      "title": "Googleが「AI検索により元記事のクリック数が大幅に減少」したことを認める記事を削除、理由は編集上のミス",
-      "uid": "c68a75db466e93b1",
-      "url": "https://gigazine.net/news/20261222-google-blames-editorial-lapse-deleted-blog-ai-search-traffic-declines/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-22T03:36:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "俳優のティモシー・シャラメさんが米人気番組「サタデー・ナイト・ライブ」で、台本にない発言をしてAIの安全保護を訴えた。専門家の警告に耳を傾けるよう求めた同氏の発言には、米国の有力政治家からも賛同の声が上がっている。",
-      "title": "米人気俳優、台本外の発言でAI規制を訴える　「みんな死にたくはない」",
-      "uid": "0b2f42099dae8d5d",
-      "url": "https://japan.cnet.com/article/35256771/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-22T03:27:01+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "ソフトバンクと大和ハウス工業は12月22日、建設業界に特化したフィジカルAIの社会実装に向けて協業を開始したと発表した。第一弾として同日より、施工業務の自動化に関する共同検証を開始する。",
-      "title": "建設業特化のフィジカルAI実装へ、ソフトバンクと大和ハウスが協業",
-      "uid": "0c809228c51e9f47",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166826.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-22T03:09:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "日本企業のThird IntelligenceがAIモデル「edama-petit-0.1-31b-a3b」をオープンウェイトモデルとして公開しました。既存モデルのファインチューニングではなく、事前学習も含めてフルスクラッチで開発された独自開発モデルです。 続きを読む...",
-      "title": "国産AIモデル「edama-petit-0.1」が無償公開される、日本でフルスクラッチ開発されたモデルでGGUF公開済みなので手軽に試せる",
-      "uid": "8b3d3c89fbf40822",
-      "url": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
-      "vendor": "GIGAZINE"
     }
   ]
 }

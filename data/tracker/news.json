@@ -6203,48 +6203,6 @@
       "uid": "384a4a13089fa9d5",
       "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-28T22:05:11.546634+00:00",
-      "importance": "major",
-      "label": "Anthropic 公式ニュース",
-      "published": "2026-09-28T00:00:00+00:00",
-      "source_id": "anthropic-news",
-      "summary": "A clear upgrade over Sonnet 5 that runs 30% faster and costs up to 30% less for most work.",
-      "summary_ja": "新AIモデル『Claude Sonnet 5.5』が登場。\n旧版より処理が30%高速化。\n利用料も最大30%安く。",
-      "summary_source": "gemini",
-      "title": "Introducing Claude Sonnet 5.5",
-      "uid": "ab2afb9bd25302de",
-      "url": "https://www.anthropic.com/claude-sonnet-5-5",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-28T22:05:11.546634+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-28T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "We’re collecting real stories of builders, tinkerers, researchers, and creators who are using Codex to do incredible things. If you want to be a part of the next chapter of the Codex Originals progra…",
-      "summary_ja": "AIツール『Codex』の活用事例を募集。\n『Codex Originalsプログラム』のため。\n開発者や研究者の実話を集める。",
-      "summary_source": "gemini",
-      "title": "Are you a Codex Original?",
-      "uid": "f0ebc73c28ad071f",
-      "url": "https://openai.com/form/codex-originals",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-28T22:05:11.546634+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-28T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "GPT-6 Astra completed a 50-tab tax workbook twice as fast as GPT-5.6 Sol, and its stronger understanding of user intent gives Basis more confidence in real-world use.",
-      "summary_ja": "新AIモデル『GPT-6 Astra』の業務利用で成果。\nBasis社が税務書類を2倍速く処理。\n旧版より意図理解が向上し信頼性も高く。",
-      "summary_source": "gemini",
-      "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
-      "uid": "59c994f246f31cf3",
-      "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-      "vendor": "OpenAI"
     }
   ]
 }
