@@ -64,21 +64,16 @@
   },
   "failures": {
     "anthropic-news": {
-      "count": 226,
+      "count": 227,
       "last_error": "ValueError: 埋め込みデータはあるが記事が0件（サイト構造の変更を疑う）",
       "since": "2026-10-20T18:29:14.936975+00:00"
-    },
-    "deepmind-blog": {
-      "count": 2,
-      "last_error": "0件",
-      "since": "2026-12-27T08:55:27.686234+00:00"
     }
   },
   "latest": {
     "anthropic-news": "2026-10-18T16:49:35.513000+00:00",
     "anthropic-sdk": "2026-12-22T18:33:11+00:00",
     "claude-code": "2026-12-24T03:55:01+00:00",
-    "deepmind-blog": "2026-12-22T14:02:46+00:00",
+    "deepmind-blog": "2026-12-27T14:50:31+00:00",
     "elyza-note": "2026-07-22T01:00:03+00:00",
     "google-ai-blog": "2026-12-21T16:00:00+00:00",
     "hf-deepseek": "2026-12-12T15:40:56+00:00",
@@ -94,7 +89,19 @@
     "openrouter-xai": "2026-09-21T16:19:01+00:00",
     "sakana-blog": "2026-12-27T15:00:00+00:00"
   },
-  "pending_minor": [],
+  "pending_minor": [
+    {
+      "importance": "minor",
+      "label": "DeepMind Blog",
+      "published": "2026-12-27T14:50:31+00:00",
+      "source_id": "deepmind-blog",
+      "summary": "",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "uid": "8b8579a4f471800d",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "vendor": "Google DeepMind"
+    }
+  ],
   "uids": {
     "000097b83b5ee3bf": "2026-11-13T09:36:48.865953+00:00",
     "002073b13fb7eeeb": "2026-12-09T12:51:29.454321+00:00",
@@ -3509,6 +3516,7 @@
     "8b743163e48af0f9": "2026-11-17T14:30:55.500596+00:00",
     "8b7b942bd698bc5b": "2026-11-19T13:18:48.120986+00:00",
     "8b810542410c5e33": "2026-11-05T15:31:45.618492+00:00",
+    "8b8579a4f471800d": "2026-12-27T20:48:14.232674+00:00",
     "8b858b7a14df531e": "2026-12-03T18:51:42.817708+00:00",
     "8b894473ed094825": "2026-10-08T09:03:14.950532+00:00",
     "8b9440fabaf874a5": "2026-11-20T03:23:59.635463+00:00",

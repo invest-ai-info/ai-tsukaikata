@@ -13,6 +13,18 @@
       "vendor": "Sakana AI"
     },
     {
+      "first_seen": "2026-12-27T20:48:14.232674+00:00",
+      "importance": "minor",
+      "label": "DeepMind Blog",
+      "published": "2026-12-27T14:50:31+00:00",
+      "source_id": "deepmind-blog",
+      "summary": "",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "uid": "8b8579a4f471800d",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "vendor": "Google DeepMind"
+    },
+    {
       "first_seen": "2026-12-25T19:54:25.181907+00:00",
       "importance": "major",
       "label": "Kimi 新モデル",
@@ -6123,72 +6135,6 @@
       "uid": "e16224e1ee18641c",
       "url": "https://openai.com/index/introducing-dots",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-28T22:05:11.546634+00:00",
-      "importance": "minor",
-      "label": "Google AI Blog",
-      "published": "2026-09-28T19:00:00+00:00",
-      "source_id": "google-ai-blog",
-      "summary": "Watch the winning trailer from the Future Vision XPRIZE, The Gifted.",
-      "summary_ja": "未来ビジョンコンテストの受賞トレーラーが公開。\n優勝作品は『The Gifted』。",
-      "summary_source": "gemini",
-      "title": "Watch the winning trailer from the Future Vision XPRIZE, The Gifted.",
-      "uid": "ba4a6bc70084ba52",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/winner-future-vision-xprize/",
-      "vendor": "Google"
-    },
-    {
-      "first_seen": "2026-09-29T08:36:30.590774+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-28T19:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI apologises for incidents involving Australian government websites and outlines stronger safeguards and support to strengthen Australia’s cyber defences.",
-      "summary_ja": "OpenAIが豪政府ウェブサイト関連の問題で謝罪\n豪州のサイバー防御を強化するため安全対策を強化",
-      "summary_source": "gemini",
-      "title": "How we will do better for Australia",
-      "uid": "1ddd161d6aab3df0",
-      "url": "https://openai.com/index/how-we-will-do-better-for-australia",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-29T08:36:30.590774+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-28T19:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Our early guidelines for safety cases in frontier AI training cover technical safeguards, operational practices, and investigating misalignment incidents",
-      "summary_ja": "最先端AI訓練の安全性確保のための初期指針を公開\n技術的な安全策、運用、不具合調査を含む",
-      "summary_source": "gemini",
-      "title": "Towards safety cases for frontier AI training",
-      "uid": "9580f3c584f53a77",
-      "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-28T22:05:11.546634+00:00",
-      "importance": "major",
-      "label": "Anthropic SDK (Python)",
-      "published": "2026-09-28T18:03:49+00:00",
-      "source_id": "anthropic-sdk",
-      "summary": "1.9.0 (2026-09-28) Full Changelog: v1.8.0...v1.9.0 Features api: add between_tools thinking type ( a9a577d ) api: add claude-sonnet-5-5 ( a5a25e9 ) api: add include_inherited and source to workspace …",
-      "title": "v1.9.0",
-      "uid": "76d733da473b1bc9",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.9.0",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-28T22:05:11.546634+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-28T18:02:03+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added Claude Sonnet 5.5 ( claude-sonnet-5-5 ), now the default Sonnet model on the Anthropic API — 1M context, $2/$10 per Mtok with $0.20/Mtok cache reads Added a \"Yes, but ask again n…",
-      "title": "v2.1.284",
-      "uid": "7d35199dad91893e",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.284",
-      "vendor": "Anthropic"
     }
   ]
 }
