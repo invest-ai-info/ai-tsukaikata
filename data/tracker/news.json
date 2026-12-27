@@ -6189,20 +6189,6 @@
       "uid": "7d35199dad91893e",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.284",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-28T22:05:11.546634+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-28T07:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI is expanding the Lenfest AI Collaborative and Fellowship Program with $5 million in funding and up to $5 million in software credits and engineering support.",
-      "summary_ja": "OpenAIがLenfest Instituteへの支援を拡大。\nAIプログラムへ資金500万ドルを提供。\nソフト利用料と技術支援も最大500万ドル。",
-      "summary_source": "gemini",
-      "title": "The Lenfest Institute grows landmark program with expanded OpenAI support",
-      "uid": "384a4a13089fa9d5",
-      "url": "https://openai.com/index/lenfest-ai-collaborative-expansion",
-      "vendor": "OpenAI"
     }
   ]
 }

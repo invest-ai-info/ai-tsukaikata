@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-27T08:55:27.686234+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-27T06:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "「Sculta」はAIエージェント向けに設計された軽量かつ高機能な純粋Rust製3D多面体モデリングエンジンです。ネイティブ版で約1.7MB、WASM版なら約0.8MBというコンパクトなサイズながら、ヘッドレスBlenderの代替として3Dメッシュモデリング・ブーリアン演算・スタジオプレビューワークフローを、宣言型のパイプ言語・セマンティックセレクター・厳格なマニフォールドCSGブーリアン・トラ…",
+      "title": "AIエージェント向けにヘッドレスBlenderを代替可能な「Sculta」、ネイティブ版で約1.7MB・WASM版で約0.8MBのRust製ヘッドレス3D多面体モデリングエンジン",
+      "uid": "a2de82fe324fba9e",
+      "url": "https://gigazine.net/news/20261227-sculta/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-27T08:55:27.686234+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-27T03:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就…",
+      "title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "uid": "29a2accf979c4711",
+      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2026-12-27T01:36:17.051192+00:00",
       "importance": "minor",
       "label": "ITmedia AI+",
@@ -2375,30 +2399,6 @@
       "uid": "adcc8623fbb358d4",
       "url": "https://ai.watch.impress.co.jp/docs/news/2166883.html",
       "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-22T04:32:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "中国企業のMoonshot AIがAIモデル「Kimi K3.2 Flash」を発表しました。Kimiシリーズで初のコスト効率を重視したFlashモデルです。 続きを読む...",
-      "title": "中国製AI「Kimi K3.2 Flash」が登場、コスパ重視モデルながらKimi K3.1 Proと同等の性能を発揮し近日中にオープンウェイトモデルとしても公開予定",
-      "uid": "efa87930629ff79c",
-      "url": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-22T04:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "AIで業務改善を進めたいという各部署の要望に、情報システム部門だけで応えるには限界がある。解決策になり得るのが、現業部門の従業員を“開発の担い手”に育てることだ。その進め方をまとめた資料の内容とは。",
-      "title": "「Claude Codeを使いこなす社内FDE」を育てるには？　具体策をまとめた無料資料",
-      "uid": "7216118654ed56f4",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
-      "vendor": "ITmedia AI+"
     }
   ]
 }
