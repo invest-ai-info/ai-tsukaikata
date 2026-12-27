@@ -3874,72 +3874,118 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-26T13:40:02.308506+00:00"
+  },
+  {
+   "video_id": "qCNTljq0R-A",
+   "title": "副業月5万の壁。ぶつかって心折れそうになってる人はこれを見て！2027年稼げる人と稼げない人の違いを教えるよ！【AI副業】",
+   "url": "https://www.youtube.com/watch?v=qCNTljq0R-A",
+   "published": "2026-12-27T11:00:19+00:00",
+   "channel_key": "yura",
+   "channel_name": "ゆら【在宅ワーク・AI副業でマイホームを目指す2児ママ】",
+   "default_category": "earn",
+   "first_seen": "2026-12-27T13:55:09.403481+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "AIの普及で手法の差がなくなりライバルが増えるため、成果が出るまでやり切る「実力」が不可欠だと説明している。",
+    "稼げない人の特徴として、新しいノウハウに目移りする、継続できない、失敗を受け入れられないの3点を挙げている。",
+    "他人と比べず昨日の自分を超える行動を積み重ね、1つの副業で結果を出す経験を積むことが大切だと主張している。"
+   ],
+   "for_whom": "AI副業やSNS運用に取り組んでいるが成果が出ず、挫折しそうな人",
+   "caution": "公式LINEへの登録や個別相談会への誘導がある点に注意が必要です。また、AI副業で月50万円を稼げるようになったという実績は投稿者の主張です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-27T13:55:09.403481+00:00"
+  },
+  {
+   "video_id": "8_vHbDnuUnQ",
+   "title": "【AI副業】ゲーム制作！アイテム販売で月20万！？初心者OKの\"日本の夏の景色\"が海外で遊ばれる仕組みを40・50代向けに作り方から収益化まで完全解説【おすすめ 副業】【Claude】【Roblox】",
+   "url": "https://www.youtube.com/watch?v=8_vHbDnuUnQ",
+   "published": "2026-12-27T10:00:33+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "first_seen": "2026-12-27T13:55:09.403481+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "ClaudeとRoblox StudioをMCPで連携させ、コードを書かずに日本語の指示でゲームを制作する手順を解説している。",
+    "日本の縁日を題材にしたゲームを公開し、ゲーム内アイテムの販売でRobuxを獲得して換金する副業の仕組みを紹介している。",
+    "作業効率化のためAIの有料プランを利用し、公開後はショート動画を使って海外ユーザーを集客する重要性を説明している。"
+   ],
+   "for_whom": "AIを使ったRobloxゲーム制作や副業に関心がある初心者",
+   "caution": "動画内で月20万円以上稼ぐ事例が主張されているが客観的な収益の証拠は示されていない。また、設計図や特典の受け取りを名目に公式LINEへの登録へ誘導している点に注意が必要。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-27T13:55:09.403481+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-27T06:27:39.221466+00:00",
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-26T22:22:32.595957+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-27T13:55:09.403481+00:00",
+   "fail_streak": 0
   }
  }
 }
