@@ -1593,3 +1593,71 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
   bot判定で変化なし（前回と同じ状態）、`ai-writing-rate-below-the-rule-of-thumb`は料率表と出典
   求人ページ4件とも変化なし。お知らせページ（note）も確認・新規記事なし。⏸2件（ココナラ＝
   bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
+
+### 2026-12-27 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`suno.com`は確認済みのまま測り直していない。
+   **「印を消す条件」は未達**のため⏸は維持。行の日付だけ2026-12-27に更新
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
+   のため、今日は測定していない
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-19〉2本タイ
+〈`mercor-ai-evaluation-job-anatomy`・`tiktok-shop-affiliate-reality`〉と、次に古い
+〈2026-12-20〉3本タイの中で表の並び順が最も早い`ai-novel-narou-vs-kakuyomu-disclosure`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `mercor-ai-evaluation-job-anatomy` | 開けず＝経路遮断（`check_numbers.py`で`work.mercor.com`・
+  `talent.docs.mercor.com`とも`URLError`。`curl`でも`CONNECT tunnel failed, response 403`
+  「no rule or network setting allows this host」＝前回〈12/19〉と同じ状態。残る3件は取得できた・
+  照合できる数字15個は一致、未照合14個〈$12.68等〉は記事の計算値で出典に無くて当然） |
+| `tiktok-shop-affiliate-reality` | 開けず＝経路遮断（`check_numbers.py`で出典12件中9件
+  〈`www.tiktok.com`・`newsroom.tiktok.com`×3・`commercepick.com`×2・`tatap.jp`・
+  `stock-sun.com`・`ppc.land`〉が`URLError`。`curl`でも`CONNECT tunnel failed, response 403`＝
+  前回〈12/19〉と同じ状態で、12/19の許可リスト退行から回復していない。残る3件
+  〈caa.go.jp×2・mhlw.go.jp〉は取得できた。照合できる数字6個〈7%・10%・12%・15%・70%・90%〉は
+  出典が読めず今回も確認できず） |
+| `ai-novel-narou-vs-kakuyomu-disclosure` | 変化なし（`check_numbers.py`で出典2/2件取得・照合
+  1個一致。`syosetu.com/site/ai/`を`curl`で再取得し「AI直接使用・AI間接利用・AI補助的利用・
+  AI不使用」4区分の定義文・「AI利用状況を設定しない新規作品の投稿は行えない」「虚偽」の条文が
+  原文に存在することを確認。`kakuyomu.jp/info/entry/geneai_tag`も再取得し、タグ推奨文言
+  （AI本文利用・AI本文一部利用・AI補助利用）・「不利になることはありません」が原文に存在する
+  ことを確認） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、記事一覧から
+タイトルと相対時刻を抽出。前回〈12/26〉確認した最新「【2027年上半期】クリエイターのための
+創作カレンダーを公開」より後に新しい記事が12件増えていたが、中身は書籍紹介・コンテスト結果
+発表・年末企画・Disney+埋め込み機能・「年末年始ポイントバックキャンペーン」のみ。このキャンペーン
+告知文に「ポイントバックはnoteが負担するため、売上や手数料は通常と変わりません」と明記あり＝
+むしろ**クリエイター手数料が不変であることを公式が確認した**形で、変化ではない。手数料・料率・
+収益化の条件に触れるものは他に無し。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝本日は見張りに専念し、新規の源探索は
+していない。在庫の目標は無いため補充はしない。
+
+🚨 **12/19〜12/20に見つかった許可リストの退行は、今日は見張り対象3本のうち`tiktok-shop-affiliate-reality`
+1本だけ再確認し、不変（まだ退行したまま）と分かった。**残る2本（`ai-video-client-work-reality`・
+`threads-rakuten-affiliate-reality`）、Creemaの緊急メンテナンス（`creema-minne-fee-rate-ai-gets-wrong`・
+12/23確認）は今日の見張り対象3本に含まれていないため再確認していない。オーナー操作・先方の復旧待ち
+のままと見込まれる。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`www.tiktok.com`・
+`newsroom.tiktok.com`・`commercepick.com`・`tatap.jp`・`stock-sun.com`・`ppc.land`・
+`tunecore.co.jp`(www付き転送先)・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
+`artists.spotify.com`・`theorchard.com`は経路遮断、`help.coconala.com`・`help.x.com`・
+`distrokid.com`はbot判定のままで不変。いずれもオーナー操作が要る。⏸2件（ココナラ＝bot判定・
+Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-27 見張り3本照合・変化0件。`mercor-ai-evaluation-job-anatomy`・
+  `tiktok-shop-affiliate-reality`は前回〈12/19〉と同じ経路遮断で変化なし、
+  `ai-novel-narou-vs-kakuyomu-disclosure`はなろう・カクヨムの原文とも再照合し変化なし。
+  お知らせページ（note）も確認・ポイントバックキャンペーン告知が手数料不変を明記しているのみで
+  新しい変化なし。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は
+  規則どおり維持
