@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-27T16:17:06.340564+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-27T13:10:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "アポロ8号はアメリカのアポロ計画における2度目の有人宇宙飛行で、1968年12月21日に発射され、地球周回軌道を離れて月を周回して再び安全に地球に戻ってきた初の宇宙船です。そんなアポロ8号が月から帰還する際に撮影した地球の写真をAIで分析した結果、中国で行われている核実験の閃光(せんこう)が写り込んでいたことが判明しました。 続きを読む...",
+      "title": "1968年のアポロ8号の写真に写る中国の核実験の閃光をAnthropicのOpus 5.6で検出することに成功、軌道上から撮影された同種の画像として唯一のもの",
+      "uid": "fe8b243c476db7e7",
+      "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-27T16:17:06.340564+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-27T09:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AIエージェントに外部のウェブサービスを操作させようとすると、ブラウザ画面の読み取りやドキュメント調査に時間がかかり、処理量に応じたトークン消費も膨らみやすいのが課題です。そこでサービス名・URL・API仕様書をもとに裏側の非公開APIも含めて解析し、コマンドで高速かつ低コストに扱える専用CLIや、AIと外部ツールをつなぐ共通規格MCPのサーバーを自動生成するツールが「CLI Printing …",
+      "title": "AIエージェント向けに秘密のAPIを見つけ出す「CLI Printing Press」",
+      "uid": "beae99f55cf2cc2f",
+      "url": "https://gigazine.net/news/20261227-cli-printing-press/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-27T08:55:27.686234+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2375,30 +2399,6 @@
       "uid": "5a470842772054a7",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
       "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-22T05:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIエージェントのClaudeを開発するAnthropicが2026年12月21日、Claudeの行動指針や価値観を定義した「Claude’s constitution(Claudeの憲法)」を改訂しました。内容およびアプローチは2026年1月に公開されたバージョンとおおむね一致しているものの、文書の内容がより洗練されてわかりやすくなっているほか、「他のAIエージェントとの共同作業」といった特定…",
-      "title": "「Anthropicを有利に扱わない」「他AIの不正行為を人間に報告する」などAnthropicがClaudeの「憲法」を改訂",
-      "uid": "be87f3596ea5a2c7",
-      "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-22T09:00:16.982775+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-22T04:34:49+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "メルカリは12月22日、パーソナルAIエージェント「Muse」から「メルカリ」上の商品の検索や、出品が可能になったことを発表した。",
-      "title": "Muse、メルカリに対応。話すだけで商品検索と出品が可能に",
-      "uid": "adcc8623fbb358d4",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166883.html",
-      "vendor": "Impress AI Watch"
     }
   ]
 }
