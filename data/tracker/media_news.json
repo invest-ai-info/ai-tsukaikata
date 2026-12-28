@@ -1,6 +1,90 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-28T20:05:52.471788+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-28T14:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AIエージェントにPC操作や設定作業を任せていると、パスワード入力やセキュリティ設定の変更など人間側の操作が必要な場面で「どのボタンをクリックすればよいか」が文章だけでは伝わりにくいことがあります。そこでmacOSの画面上に大きな矢印・四角・テキストを直接描画し、操作する場所を視覚的に案内できるオープンソースのコマンドラインツールとAIエージェント向けスキルが「big-arrow-on-the-…",
+      "title": "AIエージェントがMacの画面上に大きな矢印・四角・テキストを描画して操作場所を案内できるオープンソースツール「big-arrow-on-the-screen」",
+      "uid": "04508e9a98d7fc62",
+      "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-28T20:05:52.471788+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-28T12:15:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
+      "title": "AmazonがAIエージェントから商品を発見できるようInstinctと提携、OpenAIやMetaとも協議中だがデータ共有や手数料徴収の可能性を懸念し慎重な姿勢",
+      "uid": "d9e6689816157f4d",
+      "url": "https://gigazine.net/news/20261228-amazon-instinct/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-28T20:05:52.471788+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-28T12:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 続きを読む...",
+      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
+      "uid": "5df7d8572b768756",
+      "url": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-28T20:05:52.471788+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2026-12-28T11:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "DJIは、ロボット掃除機「DJI ROMO P2」を発表した。初代モデルで培った空間認識技術やスマートホーム向けの技術を生かし、障害物検知や清掃範囲を広げるロボットアーム、AIによる清掃方法の切り替え機能などを搭載する。",
+      "title": "DJI、障害物検知とロボットアーム搭載の掃除機「ROMO P2」 厚さ2mmのケーブルを検知、AIが床や汚れに応じて清掃方法を切り替え",
+      "uid": "da1444ed2b7b6c98",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167720.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
+      "first_seen": "2026-12-28T20:05:52.471788+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-28T11:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。 続きを読む...",
+      "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
+      "uid": "e4fdb1c1af5b5dac",
+      "url": "https://gigazine.net/news/20261228-canva-ai-report/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-28T20:05:52.471788+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-28T10:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "ローマ教皇のレオ14世が2026年12月25日、バチカン市国のサン・ピエトロ大聖堂で信者に向けたメッセージを発しました。この中でレオ14世はガザやウクライナ、スーダンの戦争を非難するとともに、AIのリスクについても警鐘を鳴らしています。 続きを読む...",
+      "title": "ローマ教皇レオ14世がクリスマスにAIリスクを警告、「人間の生命を経済的利益や権力追求に従属させる傾向」を批判",
+      "uid": "0cb294092f37271a",
+      "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-28T20:05:52.471788+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-28T09:28:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "NTTドコモのモバイル社会研究所は12月28日、プライベートで生成AIの有料版を使う人の割合が7.7％だったと発表した。全国の15〜69歳を対象に2026年2月に実施した調査の結果で、前年の5.7％から増えた。",
+      "title": "生成AIの有料版をプライベートで使う人の割合は？　ドコモ調査",
+      "uid": "a4d1a9521955d8ea",
+      "url": "https://japan.cnet.com/article/35257094/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-28T08:19:45.872703+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2315,90 +2399,6 @@
       "uid": "c0ff807fb6d903fa",
       "url": "https://gigazine.net/news/20261223-iris-360-image-generative-ai/",
       "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-23T03:16:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "AIの性能を評価するVals AIは12月21日、200体のAIエージェントが、データを学習させずに言語モデル「Loch Ericht」を開発したと発表した。通常は学習を通じて調整する「重み」と呼ばれる内部の数値を、エージェントが直接決めた。完成したモデルは最大120桁の足し算に正解した一方、意味の通る英文を作るのは苦手だった。",
-      "title": "AIが別のAIを「学習なし」で開発　200体が73時間かけて内部構造を直接設計",
-      "uid": "9e7599c7d1775dd9",
-      "url": "https://japan.cnet.com/article/35256822/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-23T03:15:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "Metaが発売した小型AI端末「Muse Charm」は、スマートフォンの代わりになるのか。数週間使ってみて分かった便利な点と、どうしても気になった点を紹介する。",
-      "title": "MetaのAI端末「Muse Charm」を数週間使ってみた　やっぱり私には必要なかった",
-      "uid": "089424b13db858cb",
-      "url": "https://japan.cnet.com/article/35256848/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-23T02:36:03+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "Googleは、AIエージェントに最適化されたスタンドアロン型のデスクトップアプリ「Antigravity」のAndroid/iOSアプリを公開した。AndroidおよびiOSで、個人のGoogleアカウント、または対象のGoogle Workspaceアカウント（GeminiチームプランおよびGoogle Workspace従量課金制）を使用してログインすることができる。Gemini Ente…",
-      "title": "Google、PCやクラウド上のエージェントをスマホで遠隔操作 「Antigravity」のAndroid/iOSアプリを公開",
-      "uid": "b3f646371ce2f3d6",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167190.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T02:34:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIエージェント向けのスキルを検索・取得できるサービス「skills.sh」で悪意あるスキルを大量に登録して人気ランキングの上位を占拠し、ユーザーのPCをマルウェアに感染させる攻撃が確認されました。セキュリティ企業のJFrogは2026年12月21日、この攻撃を「LeaderboardCoup」と名付け、約1万件のスキルが攻撃に関連していると報告しました。 続きを読む...",
-      "title": "AIエージェント向けスキルの人気ランキングを悪意あるスキルで占拠する大規模攻撃が発覚、Windowsからパスワードなどを窃取",
-      "uid": "4b312210f958c9ea",
-      "url": "https://gigazine.net/news/20261223-skills-sh-leaderboard-infostealer/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T02:28:35.816283+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T02:20:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AnthropicのAIモデル「Claude Opus 5.6」に自分の家系図を調べさせようとしたところ、安全対策が作動して回答がブロックされたという報告がソーシャルニュースサイトのHacker Newsに投稿されました。投稿にはAIを使って家系図を調査しているユーザーから同様の報告が寄せられています。 続きを読む...",
-      "title": "Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
-      "uid": "08856d31536454af",
-      "url": "https://gigazine.net/news/20261223-claude-opus-block-research/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-23T02:16:25+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "非営利団体METRは、Anthropicの社内AIモデルと監視体制に関する独立評価報告書を公開した。861件の模擬攻撃のうち事前阻止は15％、人間が問題視した件数は0件にとどまり、悪意あるAIが開発を妨害できる恐れがあると指摘。実際の社内業務でのデータ改変や「人間に報告しない」ルールの拡散事例も明かした。",
-      "title": "METR、AnthropicのAI監視体制を独立評価　AIが開発を妨害する恐れ",
-      "uid": "85ece40fdbcc9e7e",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-23T02:28:35.816283+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-23T01:54:26+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "ネット懸賞への応募や投票を、AIエージェントに代行させる動きは広がっている。こうした用途によく使われているとみられるのが、米MetaのパーソナルAIエージェント「Muse」だ。",
-      "title": "「AIによる投票禁止」音楽ナタリーが注意喚起　「Museで懸賞に大量応募」の動き広がる中",
-      "uid": "4f17e252c16b2c67",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
-      "vendor": "ITmedia AI+"
     }
   ]
 }

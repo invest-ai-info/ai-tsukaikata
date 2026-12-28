@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-28T20:05:52.471788+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-28T16:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "summary_ja": "検索機能を使った目標達成の6つの方法が発表された\n色が変わる背景と2027の文字のアニメーションがある\n文字の0の部分に様々な商品が1つずつ表示される",
+      "summary_source": "gemini",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "uid": "182c191e66ee36a3",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "vendor": "Google"
+    },
+    {
       "first_seen": "2026-12-25T06:13:47.192951+00:00",
       "importance": "minor",
       "label": "Sakana AI Blog",
@@ -6080,46 +6094,6 @@
       "title": "Helping small businesses put AI to work",
       "uid": "5d068456834d506b",
       "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-29T20:51:21.481663+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-29T19:27:30+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added CLAUDE_CODE_DISABLE_WEB_FETCH environment variable to turn off the WebFetch tool Added claude --desktop to open the Claude desktop app on the current directory, or on a session w…",
-      "title": "v2.1.285",
-      "uid": "b267ce995068e122",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.285",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-29T20:51:21.481663+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-29T10:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Explore more than 20 announcements from OpenAI DevDay 2026, including GPT-6 Astra, ChatGPT, Codex, APIs, security, and new tools for builders.",
-      "summary_ja": "OpenAIが開発者イベントで多数の新発表\n「DevDay 2026」で20以上の開発関連情報\nGPT-6 AstraやChatGPT、APIなどのツールを紹介",
-      "summary_source": "gemini",
-      "title": "DevDay 2026 Recap",
-      "uid": "374a685dc4c48b2c",
-      "url": "https://openai.com/index/devday-2026-recap",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-29T20:51:21.481663+00:00",
-      "importance": "major",
-      "label": "OpenAI News",
-      "published": "2026-09-29T10:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.",
-      "summary_ja": "新AIモデル「GPT-6.1 Sol」が登場\nAstraに近い賢さで、仕事やPC作業に活用可能\n利用料金はAstraの5分の1になる",
-      "summary_source": "gemini",
-      "title": "Introducing GPT-6.1 Sol",
-      "uid": "897be7a558057623",
-      "url": "https://openai.com/index/introducing-gpt-6-1-sol",
       "vendor": "OpenAI"
     }
   ]
