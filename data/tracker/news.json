@@ -6121,20 +6121,6 @@
       "uid": "897be7a558057623",
       "url": "https://openai.com/index/introducing-gpt-6-1-sol",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-29T20:51:21.481663+00:00",
-      "importance": "major",
-      "label": "OpenAI News",
-      "published": "2026-09-29T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Dots by OpenAI are a proactive assistant that can keep working across complex projects and everyday tasks. Learn how dots help you stay in control while work moves forward.",
-      "summary_ja": "OpenAIが新しいAIアシスタント「Dots」を導入\n複雑な業務や日常の仕事を継続して処理\n作業を進めつつ利用者が管理できる",
-      "summary_source": "gemini",
-      "title": "Introducing dots",
-      "uid": "e16224e1ee18641c",
-      "url": "https://openai.com/index/introducing-dots",
-      "vendor": "OpenAI"
     }
   ]
 }
