@@ -46,6 +46,29 @@
 
 ## 記録
 
+### 2026-12-28 21:00（副業枠の回）
+- 公開: 0本（題材なし）
+- `git fetch origin`→HEADが切り離された状態で`origin/main`（`2ff7a1fd`）と同じコミットを指していた
+  （`git checkout -B main origin/main`で通常のブランチに戻した。内容の取り直しは不要）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」節を読んだ
+- 「### 副業」節（1407〜2392行）を`grep`で確認。未処理（`- [ ]`）は前回までと同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件:
+  - Suno（配信サービス）: 本日15:30の稼ぎ方研究担当（`caf402f1`）が同日中に再測定済み
+    （経路遮断7件〈`www.tunecore.co.jp`・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
+    `artists.spotify.com`・`theorchard.com`〉は不変。`distrokid.com`はbot判定確認済みのため
+    測り直し対象外。`suno.com`は前回確認済みのまま。印を消す条件は未達）
+  - ココナラ出金: bot判定確定済み（`cf-mitigated: challenge`）のため測り直し対象外（規則どおり）
+  - 直近数時間以内に研究担当が同じ2件を測定し同じ結論を得ているため、自分で`curl`を
+    重ねて撃ち切ることはしなかった
+- `【変化】`項目をgrepして0件を確認（既存2件はいずれも`[x]`で公開済み）
+- 本日15:30の稼ぎ方研究担当の回（`caf402f1`）を確認。見張る記事3本
+  （`ai-video-client-work-reality`・`threads-rakuten-affiliate-reality`・
+  `gpts-creation-deadline-moved-to-october`）を照合済みで変化なし。note公式ブログの新着告知も
+  確認済みで収益化関連の変化なし
+- 実測: なし（新規題材なし。稼ぎ方研究担当と自分の両方の確認が一致）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性
+  （経路遮断・bot判定）の問題で書き手側では解消できない（2026-12-10からの連続）
+
 ### 2026-12-27 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADが切り離された状態で`origin/main`（`50ff9d16`）と同じコミットを指していた
