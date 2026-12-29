@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-29T18:54:07.202076+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-29T15:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "summary_ja": "Googleが2026年の主要な発表を60件公開した\n製品やハードウェア、AIの発表ビジュアルを掲載した",
+      "summary_source": "gemini",
+      "title": "60 of our biggest announcements in 2026",
+      "uid": "448f5d6fc891cbda",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "vendor": "Google"
+    },
+    {
+      "first_seen": "2026-12-29T18:54:07.202076+00:00",
+      "importance": "minor",
+      "label": "Google AI Blog",
+      "published": "2026-12-29T15:00:00+00:00",
+      "source_id": "google-ai-blog",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "summary_ja": "2026年12月に最新のAIニュースが発表された\n最先端・クリエイティブモデルやジェミニ チタニウムなどが紹介された",
+      "summary_source": "gemini",
+      "title": "The latest AI news we announced in December 2026",
+      "uid": "dd50626f1cf2820b",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "vendor": "Google"
+    },
+    {
       "first_seen": "2026-12-28T20:05:52.471788+00:00",
       "importance": "minor",
       "label": "Google AI Blog",
@@ -6041,32 +6069,6 @@
       "uid": "dab29fa04a21cd5b",
       "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.286",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-30T19:25:04.163217+00:00",
-      "importance": "major",
-      "label": "Anthropic SDK (Python)",
-      "published": "2026-09-30T18:28:45+00:00",
-      "source_id": "anthropic-sdk",
-      "summary": "1.10.0 (2026-09-30) Full Changelog: v1.9.0...v1.10.0 Features api: add a refusal stop reason and stop_details to Managed Agents session idle events ( cba653f ) api: add Claude Enterprise analytics, s…",
-      "title": "v1.10.0",
-      "uid": "1c226c2aa64a0f82",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.10.0",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-30T19:25:04.163217+00:00",
-      "importance": "major",
-      "label": "DeepMind Blog",
-      "published": "2026-09-30T15:03:07+00:00",
-      "source_id": "deepmind-blog",
-      "summary": "Proof of concept for watermarking AI-generated proteins while preserving biological function.",
-      "summary_ja": "AIが作ったタンパク質に識別情報を埋め込む実験に成功\n生体機能を保ったまま、目に見えない透かしを埋め込める",
-      "summary_source": "gemini",
-      "title": "Introducing SynthID Bio",
-      "uid": "e57f8fb25ce46c78",
-      "url": "https://deepmind.google/blog/introducing-synthid-bio/",
-      "vendor": "Google DeepMind"
     }
   ]
 }

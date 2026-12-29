@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-29T18:54:07.202076+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-29T14:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。 続きを読む...",
+      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
+      "uid": "afc625e12ad7f392",
+      "url": "https://gigazine.net/news/20261229-openbot/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-29T11:10:36.489069+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2387,18 +2399,6 @@
       "uid": "de220620c301cb59",
       "url": "https://ai.watch.impress.co.jp/docs/news/2167344.html",
       "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T06:05:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIの進化に伴いサイバー攻撃の件数は劇的に増加しており、AIを利用したハッキングが2026年7月から11月にかけて91倍に増加したとも報告されています。あまりにサイバー攻撃に関する報告が相次いだ結果、サイバーセキュリティ企業が顧客の受け入れを拒否しなければいけない状況に陥っていることが明らかになりました。 続きを読む...",
-      "title": "AIハッキングの急増に伴い対応能力の限界に達したサイバーセキュリティ企業が顧客の受け入れを拒否する状況に陥っている",
-      "uid": "9b64f5f335018d70",
-      "url": "https://gigazine.net/news/20261223-ai-cyberattacks-overwhelming-cyber-defense-firms/",
-      "vendor": "GIGAZINE"
     }
   ]
 }
