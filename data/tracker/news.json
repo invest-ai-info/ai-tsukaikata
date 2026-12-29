@@ -6067,34 +6067,6 @@
       "uid": "e57f8fb25ce46c78",
       "url": "https://deepmind.google/blog/introducing-synthid-bio/",
       "vendor": "Google DeepMind"
-    },
-    {
-      "first_seen": "2026-09-30T19:25:04.163217+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-30T10:30:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Learn how OpenAI disrupted a campaign to extract protected model reasoning and is strengthening defenses against adversarial distillation.",
-      "summary_ja": "OpenAIがAIの情報を盗む攻撃を阻止した\nAIの思考過程を不正に引き出す活動を阻止\nAIに対する防御策をさらに強化している",
-      "summary_source": "gemini",
-      "title": "Disrupting a coordinated model-distillation campaign",
-      "uid": "d4b6632f466eb6a6",
-      "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-30T19:25:04.163217+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-09-30T10:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "OpenAI is partnering with America’s SBDC to expand hands-on AI training and local support for small businesses, alongside a new report on how small teams are using AI.",
-      "summary_ja": "OpenAIが中小企業向けにAI活用支援を開始した\nアメリカのSBDCと組み、AIの体験学習や地域支援を提供\n中小チームのAI活用に関する新しい報告書も公開した",
-      "summary_source": "gemini",
-      "title": "Helping small businesses put AI to work",
-      "uid": "5d068456834d506b",
-      "url": "https://openai.com/index/helping-small-businesses-put-ai-to-work",
-      "vendor": "OpenAI"
     }
   ]
 }

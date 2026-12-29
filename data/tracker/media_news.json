@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-29T11:10:36.489069+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-29T10:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対策を講じている旨をAirbnbに書面で証…",
+      "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+      "uid": "77d1f4f826de71d6",
+      "url": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-29T11:10:36.489069+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-29T09:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "自分の専門分野の数学をプログラミング言語のLeanを用いて形式化するプロジェクトに関する解説を、数学教授・量子トポロジストのデビッド・ジョーダン氏がAnthropicのサイトに投稿しました。Anthropicのエンジニアと協力して高品質な形式化数学を大規模に構築・テスト・監査するためのツールキット「ゴールデンライブラリ」が開発されました。ゴールデンライブラリはこれまでLeanがほとんど関与してい…",
+      "title": "数学教授がAnthropicと共同でLeanを用いて量子トポロジーを形式化し証明を大規模に検証・監査するためのツールを開発した経緯について詳しく解説",
+      "uid": "48a13df0bb1a943f",
+      "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-29T11:10:36.489069+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-29T04:19:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Anthropicの生成AI「Claude」の公式デスクトップアプリに、パソコンの識別情報やセキュリティ設定などを調べ、その結果を同社のサーバーに送信する非公表の機能が組み込まれていたことが分かった。外部の開発者がアプリを解析して発見した。同社は一部のアカウントを対象に実施した試験だったと説明しており、最新版では当該プログラムが削除されたことも確認されている。",
+      "title": "Claude、利用者のPC情報をひそかに収集　発覚後に機能を削除",
+      "uid": "38d2666001b04b7d",
+      "url": "https://japan.cnet.com/article/35257123/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-29T11:10:36.489069+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-29T03:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "中国AlibabaのQwenチームや香港科技大学（HKUST）などに所属する研究者らが発表した論文「E-Commerce Bench: Evaluating LLM Agents on Long-Horizon Autonomous Business Operation」は、AIモデルに1年間のネットショップ経営を任せ、その長期的なビジネス運用能力を検証した研究報告だ。",
+      "title": "AIに200万円渡してネットショップを1年運営させてみた──Alibabaの研究者らがシミュレーション　資産14倍の例も",
+      "uid": "c1b599169573d0c0",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-29T11:10:36.489069+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2026-12-29T03:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "AuthenticAIは12月23日、ブランドビジネス向けの生成AIプラットフォーム「Maison AI」に、服の平絵やロゴなどを作成・編集できる「ベクターエディター」を追加したと発表した。",
+      "title": "Maison AI、服の平絵やロゴを作れる機能を追加 写真編集や素材検索など、制作アプリは4種類に",
+      "uid": "e8ac84090b0556aa",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167586.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
       "first_seen": "2026-12-29T03:00:42.827288+00:00",
       "importance": "minor",
       "label": "ITmedia AI+",
@@ -2338,66 +2398,6 @@
       "title": "AIハッキングの急増に伴い対応能力の限界に達したサイバーセキュリティ企業が顧客の受け入れを拒否する状況に陥っている",
       "uid": "9b64f5f335018d70",
       "url": "https://gigazine.net/news/20261223-ai-cyberattacks-overwhelming-cyber-defense-firms/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T05:46:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "フランスのAIスタートアップ・Mistralが、オープンなAI開発を掲げた新しい研究チーム「Mistral Discovery」を発足しました。 続きを読む...",
-      "title": "「どの科学者が最先端のAIを使えるかを少数のAI企業だけが決めるのは極めて非科学的で危険」としてMistralが「Mistral Discovery」を発足、科学の進歩を加速するAIのオープンな開発へ",
-      "uid": "a6ef7d4c6c2e2e0b",
-      "url": "https://gigazine.net/news/20261223-mistral-discovery/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T05:30:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "Anthropicが2026年12月21日、未公開の内部AIモデル「モデル8」の学習が完了したことを明らかにしました。さらに新たなAIモデルの学習完了から14日間は次世代AIの性能向上を目的とした研究への利用を制限する取り組みを試験的に実施し、初回の試験結果も公開しています。 続きを読む...",
-      "title": "Anthropicが未公開の最先端AI「モデル8」の学習完了を公表、AIの自己改善を抑える14日間の利用制限も試験実施",
-      "uid": "722ead4175671d8d",
-      "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T05:14:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AI企業のAnthropicが、AIによってより高性能なAIを開発する「再帰的自己改善(RSI)」が早ければ2027年夏までに実現し、ホワイトカラーの仕事をこなせるAIモデルを開発できるようになると予測していることが、Financial Timesの報道で明らかになりました。 続きを読む...",
-      "title": "Anthropicは自己改善型AIが2027年夏までに登場すると予想、ホワイトカラーの仕事をこなせるAIモデルをAI自身が開発可能に",
-      "uid": "9c8fade8001087bf",
-      "url": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "ジオテクノロジーズは12月23日、世の中のトレンドや街の新たな魅力に出会えるWebサイト「Commu-city（コミュシティ）」の提供を開始した。同社が長年培ってきた独自のデジタル地図データの強みを活かし、発見・体験・つながりが得られる場として展開する。公開にあわせて、欲しい商品がどこで売っていたかをユーザー同士で教え合える新サービス「かえるトコ」の提供もサイト内で開始した。",
-      "title": "ジオテクノロジーズ、街の魅力やトレンドに出会える新サイト「Commu-city」 地図と1日約50万枚のレシート情報を活用した「かえるトコ」も同時提供",
-      "uid": "5ea3fcf3f8ea8471",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2166732.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "高性能AI「Claude」の開発で知られるAnthropicは、特定のAIモデルで出力が生成されたことを証明する仕組み「FlashProve」を開発しています。新たにAnthropicが、FlashProveの安全対策や効率性を向上させるアップデートを行いました。 続きを読む...",
-      "title": "特定のAIモデルで出力されたことを証明する「FlashProve」をAnthropicがアップデート、アーキテクチャの隠ぺいや効率性向上など",
-      "uid": "fe86c15229c6ba8a",
-      "url": "https://gigazine.net/news/20261223-anthropic-flashprove-update/",
       "vendor": "GIGAZINE"
     }
   ]
