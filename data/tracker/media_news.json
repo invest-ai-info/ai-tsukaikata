@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-30T22:12:09.357136+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-30T21:42:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米Metaの最高AI責任者（CAIO）を務めるアレクサンダー・ワン氏は12月29日、AIが人間よりも事業を築くのがうまくなると語った際に、知的障害者に対する侮蔑語を使ったことを謝罪した。米紙ニューヨーク・タイムズが同日、夏の非公開会合での発言を報じた。",
+      "title": "知的障害者への侮蔑語で人間を揶揄　MetaのAI責任者が謝罪",
+      "uid": "21c87fc086487284",
+      "url": "https://japan.cnet.com/article/35257162/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2026-12-30T22:12:09.357136+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-30T21:09:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米紙ニューヨーク・タイムズは12月30日、米SpaceXが自社の対話型AI「Grok」の学習に、競合する米AnthropicのAI「Claude」の回答を秘密裏に使っていたと報じた。SpaceXを率いるイーロン・マスク氏は同日、報道に反論したが、Claudeの回答をGrokの学習に使ったこと自体は明確に否定しなかった。",
+      "title": "SpaceX、Claudeを「蒸留」してGrokを学習させていたと米報道　マスク氏は反論",
+      "uid": "67d01d879a48b184",
+      "url": "https://japan.cnet.com/article/35257159/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-30T16:13:11.349457+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2375,30 +2399,6 @@
       "uid": "0a4833a8ed17554b",
       "url": "https://japan.cnet.com/article/35256899/",
       "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-23T17:25:44.611610+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T12:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "AIモデルの性能評価を手がけるVals AIが、OpenAIの「GPT-Ada」で動作する200体のCodexエージェントを使い、学習を一切行わずに1億パラメータ規模の言語モデル「Loch Ericht」を構築することに成功したと発表しました。構築にかかった時間はわずか73時間で、120桁の数値の足し算や数学の文章問題にも対応できるとのことです。 続きを読む...",
-      "title": "200体のAIエージェントが1億パラメータを直接「記入」して学習なしで言語モデルを構築することに成功、かかった時間はわずか73時間",
-      "uid": "a4f863dedf671ed4",
-      "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T17:25:44.611610+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T11:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "NVIDIAのジェンスン・フアンCEOがポッドキャスト番組「No Priors」に出演し、「不倫騒動についての後悔や教訓」「NVIDIAと国家安全保障」「なぜオープンソースがAIサイバーセキュリティにおいて重要なのか」などについて語りました。 続きを読む...",
-      "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も",
-      "uid": "9259037bf7d29d79",
-      "url": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
-      "vendor": "GIGAZINE"
     }
   ]
 }
