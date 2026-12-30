@@ -1244,18 +1244,6 @@
    "summarized_at": "2026-11-17T08:26:08.887672+00:00"
   },
   {
-   "video_id": "B7b_2LaWOzs",
-   "title": "This App Made Over $100K in 1 Year",
-   "url": "https://www.youtube.com/watch?v=B7b_2LaWOzs",
-   "published": "2026-11-15T18:00:33+00:00",
-   "channel_key": "starter-story",
-   "channel_name": "Starter Story",
-   "default_category": "earn",
-   "first_seen": "2026-11-15T19:04:35.364908+00:00",
-   "status": "skipped",
-   "attempts": 0
-  },
-  {
    "video_id": "PoEJ9t9rUb4",
    "title": "How I Built It: $600K/Month SaaS",
    "url": "https://www.youtube.com/watch?v=PoEJ9t9rUb4",
@@ -4093,71 +4081,129 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-29T20:25:12.664096+00:00"
+  },
+  {
+   "video_id": "5Dn96WzdtAs",
+   "title": "【めっちゃ儲かる副業3選】1日30分！無料AI「Muse」で月10万円を達成する副業3選｜ログインからガチで売れるところまで全部見せます",
+   "url": "https://www.youtube.com/watch?v=5Dn96WzdtAs",
+   "published": "2026-12-30T12:04:06+00:00",
+   "channel_key": "honami",
+   "channel_name": "ほなみ【在宅ワーク・副業のトリセツ】",
+   "default_category": "earn",
+   "first_seen": "2026-12-30T19:52:22.178545+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "無料AIツール「Muse」を活用し、夜30分ほどで取り組める副業としてリサーチ代行やThreadsアフィリエイトなどを紹介している。",
+    "ココナラでのリサーチ代行出品や、Museのブラウジング機能を使って競合店舗の料金調査から納品資料作成まで行う実演をしている。",
+    "Threadsと楽天アフィリエイトを連携させ、アカウント停止リスクを避けながらMuseで投稿文を作成・自動化する手順を解説している。"
+   ],
+   "for_whom": "無料のAIツールを活用して在宅ワークや副業を始めたい初心者",
+   "caution": "動画内で紹介されるプロンプトや特典の受け取りのために公式LINEへの登録へ誘導している点や、試算されている収益額は実際の成果を保証するものではない点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-30T19:52:22.178545+00:00"
+  },
+  {
+   "video_id": "M3FvTC7ubz0",
+   "title": "【2027年最新】AI×有料noteの作り方を全公開。初心者が稼ぐならこの方法一択【1/17まで限定】",
+   "url": "https://www.youtube.com/watch?v=M3FvTC7ubz0",
+   "published": "2026-12-30T09:00:13+00:00",
+   "channel_key": "uto",
+   "channel_name": "うと-在宅スキルアップの講座",
+   "default_category": "earn",
+   "first_seen": "2026-12-30T19:52:22.178545+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "AIを活用した有料note販売において、勝てるジャンル選びやClaude等での自己分析によるテーマ決定が重要だと解説している。",
+    "note市場の相場や読者の悩みをリサーチし、適正な価格設定や後発でも勝てる切り口をAIで見つける手順を紹介している。",
+    "AIっぽさを消すキャラ設定を行った上で、有料部分の本文から執筆し、最後に無料部分を整えて手直しする手法を説明している。"
+   ],
+   "for_whom": "AIを活用して有料noteを作成・販売し、在宅で副業収入を得たい初心者向け。",
+   "caution": "動画内で語られる月40万円などの収益実績は投稿者の主張であり、成果を保証するものではありません。また、概要欄からLINE登録を介した限定ワークショップへの誘導が行われている点にご注意ください。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-30T19:52:22.178545+00:00"
+  },
+  {
+   "video_id": "vJwTtUSi4NE",
+   "title": "How I Built It: $25K/Month Mobile App",
+   "url": "https://www.youtube.com/watch?v=vJwTtUSi4NE",
+   "published": "2026-12-30T18:00:20+00:00",
+   "channel_key": "starter-story",
+   "channel_name": "Starter Story",
+   "default_category": "earn",
+   "first_seen": "2026-12-30T19:52:22.178545+00:00",
+   "status": "skipped",
+   "attempts": 0
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-29T20:25:12.664096+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
+   "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-29T20:25:12.664096+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
+   "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-29T20:25:12.664096+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
+   "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-29T20:25:12.664096+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
+   "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-29T20:25:12.664096+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
+   "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-29T20:25:12.664096+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
+   "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-30T07:10:38.817703+00:00",
+   "last_ok": "2026-12-30T19:52:22.178545+00:00",
    "fail_streak": 0
   }
  }
