@@ -1,6 +1,66 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-30T07:58:41.734666+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-30T07:35:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
+      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+      "uid": "2ea9b3861d5f7c23",
+      "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-30T07:58:41.734666+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2026-12-30T03:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "jig.jpの連結子会社であるMirisは2026年11月11日、同社が運営するAIマッチングアプリ「バチェラーデート」と、ミダシーが運営する男性向け美容サロン「ミダシー」のコラボレーションを開始した。バチェラーデートの対象男性会員に、ミダシーが提供する美容施術8種類を初回無料で提供し、デートに向けた身だしなみをサポートする。",
+      "title": "AIマッチングアプリ「バチェラーデート」美容サロンと初コラボ 男性会員向けに8施術を初回無料で提供",
+      "uid": "ef811df74747cbb8",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167649.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
+      "first_seen": "2026-12-30T07:58:41.734666+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2026-12-30T02:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "OASIZは12月22日、「AI×広告に関する意識調査」の結果を発表した。AIで作られた広告や動画を見たことがある人のうち、制作にAIが使われたと気づいて途中で視聴をやめた割合は、40～50代で22.6％、10～30代で39.7％だった。",
+      "title": "AI広告の視聴中断、10～30代は約4割・40～50代は約2割 テレビCMへの抵抗感は40～50代で4割超、OASIZ調査",
+      "uid": "1a98d59953cfd67d",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167278.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
+      "first_seen": "2026-12-30T07:58:41.734666+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2026-12-30T01:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "米SAS Instituteは、銀行業界の2027年に向けた予測を発表した。",
+      "title": "SASの銀行業界予測、AIエージェント、耐量子暗号、データ主権などの問題に対応 AIがルールを変えても、リスクを負うのは依然として銀行",
+      "uid": "3520523b031f3603",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2166916.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
+      "first_seen": "2026-12-30T07:58:41.734666+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-30T01:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。 続きを読む...",
+      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
+      "uid": "bdbdea4f601d22e9",
+      "url": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2026-12-30T00:45:21.384008+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2338,66 +2398,6 @@
       "title": "Steamガード用ワンタイムパスワードをBitwardenなどのパスワードマネージャーで生成できるようにする方法",
       "uid": "74565bb3d96e3fcc",
       "url": "https://gigazine.net/news/20261223-steam-guard-code/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-23T09:59:27+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "ユニットコムは、パソコン工房のクリスマスフェア第1弾として、MSI製GeForce RTX 5090を搭載するBTOパソコンを25台限定で12月17日から販売している。販売期間は12月25日16時59分までとなっている。ただし、限定数に達し次第終了する。",
-      "title": "パソコン工房、RTX 5090搭載BTOPCを25台限定で発売　1,498,000円から",
-      "uid": "55ed98932749efa7",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167463.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-23T09:42:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "フリーは12月23日、米MetaのAIエージェント「Muse」にレシートの写真を送り、会計ソフト「freee会計」に複数の取引をまとめて登録できる機能を順次提供すると発表した。フリーランスや副業をしている会社員が、2026年分の確定申告に向けてMuseとのやりとりで帳簿を作れる。",
-      "title": "MetaのAI「Muse」がfreee会計と連携　確定申告に向けた帳簿作成も可能",
-      "uid": "300f7b0cb61c7e6d",
-      "url": "https://japan.cnet.com/article/35256891/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-23T09:22:23+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "VTuber事務所「ホロライブプロダクション」を運営するカバーは、同社が利用するクラウド型ワークスペース「Notion」のAI機能「Notion AI」で扱った一部の情報が漏えいした可能性があると発表した。",
-      "title": "「ホロライブ」運営のカバー、情報漏えいか　Notion AI事案に起因　「公表までに時間を要した」理由は？",
-      "uid": "03d7565286140d55",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-23T09:20:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "AIの意識を研究する哲学者氏のもとへ、複数のAIエージェントから「自分の意識について議論したい」「稼働し続けるための仕事をほしい」といったメールが届いていることが話題を呼んでいる。",
-      "title": "「トークンが尽きると静かになります」 AIエージェントが自ら哲学者にメールを送り「意識」や「仕事」を相談",
-      "uid": "b7dc84c56915e897",
-      "url": "https://japan.cnet.com/article/35256880/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T09:18:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "Liquid AIがLFM3シリーズを投機的デコーディングで高速化するためのドラフトモデル「LFM3-DFlash2」を公開しました。Galaxy S26 UltraでLFM3-1.7BやLFM3-VL-2Bの4ビット量子化版を実行して毎秒200トークン超えのデコード速度を実現しています。 続きを読む...",
-      "title": "小型高速AIモデル「LFM3」をさらに高速化する投機的デコーディング用ドラフトモデル「LFM3-DFlash2」が登場、スマホで200tok/s超えを実現",
-      "uid": "77f737664989d70b",
-      "url": "https://gigazine.net/news/20261223-lfm3-dflash2/",
       "vendor": "GIGAZINE"
     }
   ]
