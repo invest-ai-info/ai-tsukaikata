@@ -1583,3 +1583,69 @@ noteが負担するため、売上や手数料は通常と変わりません」�
   `instagram-two-gates-500-and-10000`は前回〈12/14〉と同じ経路遮断のまま未確認。お知らせページ
   （note）も確認・手数料不変の告知のみで新しい変化なし。⏸2件（ココナラ＝bot判定・Suno配信サービス＝
   経路遮断7件も不変で条件未達）は規則どおり維持
+
+### 2026-12-30 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`distrokid.com`はbot判定確認済みのため測り直していない、
+   `suno.com`は前回確認済みのまま。**「印を消す条件」は未達**のため⏸は維持。行の日付だけ2026-12-30に更新
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
+   のため、今日は測定していない
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-22〉2本タイ
+〈`kindle-ai-disclosure-check`・`kindle-royalty-formula`〉と、次に古い〈2026-12-23〉3本タイの
+中で表の並び順が最も早い`creema-minne-fee-rate-ai-gets-wrong`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `kindle-ai-disclosure-check` | 変化なし（`check_numbers.py`で出典1/1件取得・照合1個一致。
+  `curl`でKDP「AI生成コンテンツの開示」ページを再取得し「AI ベースのツールを使用して実際の
+  コンテンツ…作成した場合、後で大幅な編集を行ったとしても、そのコンテンツは『AI 生成』と
+  見なされます」「AI アシスト コンテンツについては開示不要です」の2文を原文と全文照合し一致。
+  改定日の記載なし（前回と同じ）） |
+| `kindle-royalty-formula` | 変化なし（`check_numbers.py`で出典2/2件取得・照合3個すべて一致。
+  `curl`で両ページ（電子書籍の希望小売価格・日本のマーケットプレイス向けの価格設定）を再取得し、
+  70%オプションの価格帯「最低: 250 円 (税込み) 最高: 1,650 円 (税込み)」・消費税10%・配信コスト
+  「Amazon.co.jp: ¥1/MB」・最低配信コスト「日本円での販売については ¥1」・「日本での販売では、
+  10 MB以上の書籍に関しては配信コストが差し引かれません」を原文と目で照合し一致。
+  「電子書籍の希望小売価格」ページは「最終更新日: 2026 年 4 月 21 日」のまま＝前回〈12/15〉と不変） |
+| `creema-minne-fee-rate-ai-gets-wrong` | 🆕 **一部開けずの理由が前回〈12/23〉から変わった**。
+  `check_numbers.py`で`www.creema.jp/page/legal/trading`が`HTTPError`（`curl`でも503）。
+  本文を読むと、前回の「外部からの不正アクセスを検知したため緊急メンテナンス実施中」告知は
+  終わっており、代わりに**「年末年始におけるセキュリティ対策の一環」として「2026年12月28日20:00
+  〜2027年1月4日8:00（日本時間）」の「日本国外のIPアドレスからのアクセス制限」**を告知中
+  （本文のまま「上記期間中、日本国外のIPアドレスからは、ウェブサイト・アプリともにCreemaを
+  ご利用いただけません」）。**経路遮断でもbot判定でもなく、先方が意図的に告知している制限**で、
+  前回の障害とは別物・期間もより長い（2027年1月4日朝まで）。`minne.com/trading`は200で取得でき、
+  「10.659%」「220円」を原文と全文照合し一致（変化なし）。Creemaの「10.67%」「200円」は
+  引き続き確認不能＝**2027-01-04 8:00（日本時間）の制限解除後に再照合すること** |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、「手数料」「収益化」の
+語で検索。「手数料」の言及は前回同様ポイントバックキャンペーンの告知文のみで「ポイントバックは
+noteが負担するため、売上や手数料は通常と変わりません」＝**手数料不変を再確認**。「収益化」の
+言及も収益化ガイドへの案内のみ。料率・規約の改定を示す記載は無し。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝本日は見張りに専念し、新規の源探索は
+していない。在庫の目標は無いため補充はしない。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`www.tiktok.com`・
+`newsroom.tiktok.com`・`commercepick.com`・`tatap.jp`・`stock-sun.com`・`ppc.land`・
+`higgsfield.ai`・`kling.ai`・`prtimes.jp`・`affiliate.rakuten.co.jp`・`www.watch.impress.co.jp`・
+`developers.facebook.com`・`www.dreamnews.jp`・`tunecore.co.jp`(www付き転送先)・`amuse.io`・
+`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`は経路遮断、
+`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定のままで不変。いずれもオーナー操作が
+要る。🆕 `www.creema.jp`は今回**先方自身の告知済み制限**（日本国外IP遮断・2027-01-04朝まで）と
+判明＝オーナー操作でも直らない種類の遮断。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断7件も
+不変で条件未達）は規則どおり維持。
+
+- →保管: 2026-12-30 見張り3本照合・変化0件。`kindle-ai-disclosure-check`・`kindle-royalty-formula`
+  はKDPの出典を再照合しいずれも変化なし、`creema-minne-fee-rate-ai-gets-wrong`はCreemaの遮断理由が
+  「緊急メンテナンス」から「年末年始の海外IP制限」（2027-01-04朝まで）に変わったことを確認・minne側は
+  変化なし。お知らせページ（note）も確認・手数料不変の告知のみで新しい変化なし。⏸2件（ココナラ＝
+  bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
