@@ -6019,56 +6019,6 @@
       "uid": "ea4b5b0c1c827a0a",
       "url": "https://www.anthropic.com/news/barclays-scales-claude",
       "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-10-01T23:55:07.714679+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-10-01T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "As it opens a new location, the social club prepares grant applications in 2 hours instead of 3 days and liquor-license materials in 3 hours instead of 4 days.",
-      "summary_ja": "ソーシャルクラブ「The Den」がAIを導入\n週10～15時間分の業務時間短縮に成功\n助成金申請が3日→2時間、酒類許可が4日→3日に",
-      "summary_source": "gemini",
-      "title": "The Den frees up 10-15 hours a week to grow with ChatGPT Work",
-      "uid": "24c3f7e7831ad691",
-      "url": "https://openai.com/index/the-den-family-social",
-      "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-09-30T23:54:33.788131+00:00",
-      "importance": "major",
-      "label": "Anthropic SDK (Python)",
-      "published": "2026-09-30T22:58:09+00:00",
-      "source_id": "anthropic-sdk",
-      "summary": "1.11.0 (2026-09-30) Full Changelog: v1.10.0...v1.11.0 Features api: add list spend limits endpoint ( e8f0cac ) Chores client: deprecate sonnet 4.5 ( 22b36b1 )",
-      "title": "v1.11.0",
-      "uid": "6975092497dcfc6a",
-      "url": "https://github.com/anthropics/anthropic-sdk-python/releases/tag/v1.11.0",
-      "vendor": "Anthropic"
-    },
-    {
-      "first_seen": "2026-09-30T23:54:33.788131+00:00",
-      "importance": "major",
-      "label": "DeepMind Blog",
-      "published": "2026-09-30T20:01:45+00:00",
-      "source_id": "deepmind-blog",
-      "summary": "",
-      "title": "Gemini 4 Argon: our next era of frontier intelligence",
-      "uid": "c8d2a0c48c3bb051",
-      "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "vendor": "Google DeepMind"
-    },
-    {
-      "first_seen": "2026-09-30T19:25:04.163217+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-09-30T19:10:13+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Added a count such as \"2 of 5\" to the permission prompt when several permission requests stack up Added mouse support for the \"N more\" rows of lists in fullscreen mode: click one to ju…",
-      "title": "v2.1.286",
-      "uid": "dab29fa04a21cd5b",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.286",
-      "vendor": "Anthropic"
     }
   ]
 }
