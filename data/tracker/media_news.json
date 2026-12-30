@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-30T16:13:11.349457+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-30T14:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース…",
+      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "uid": "0ed5e269c079ed40",
+      "url": "https://gigazine.net/news/20261230-open-notebook/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-30T16:13:11.349457+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2026-12-30T11:48:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "消費者庁は12月25日、AIによる暗号資産の自動運用で日利0.5％の利息が付くとうたう投資勧誘に注意を呼びかけた。当初は出金できても、やがて出金できなくなり、追加の入金を求められる手口だ。同庁は全国の消費生活センターに寄せられた相談などを分析し、過去の消費者被害に類似する7つの勧誘手口を早期警戒情報にまとめた。",
+      "title": "「AIで暗号資産を自動運用、日利0.5％」　出金できず追加請求も　消費者庁が注意喚起",
+      "uid": "ce317f9418c8c5a5",
+      "url": "https://japan.cnet.com/article/35257042/",
+      "vendor": "CNET Japan"
+    },
+    {
       "first_seen": "2026-12-30T07:58:41.734666+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2374,30 +2398,6 @@
       "title": "NVIDIAのジェンスン・フアンCEOが「なぜオープンソースがAIサイバーセキュリティに重要なのか」を語る、不倫騒動の後悔と教訓も",
       "uid": "9259037bf7d29d79",
       "url": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T17:25:44.611610+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T10:50:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "中東地域にあるアメリカ軍施設の攻撃に用いられたイラン製ドローンの残骸を調査したところ、NVIDIA製AIチップファミリーの「Jetson Orin」や「Jetson Thor」が搭載されていたことがわかりました。 続きを読む...",
-      "title": "アメリカ軍への攻撃に使用されたイラン製ドローンの残骸からNVIDIA製AIチップ発見",
-      "uid": "b1a5632b3442f40b",
-      "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-23T10:14:26.601778+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-23T10:00:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "PCゲーム配信プラットフォームのSteamでは、アカウントを保護するための認証機能「Steamガード」が提供されています。Steamガードが発行する認証コードは一般的なTOTP(時刻ベースのワンタイムパスワード)とは形式が異なりますが、オープンソースのツール「steamguard-cli」を使えば、対応するパスワードマネージャーや認証アプリに認証データを登録できます。実際にWindows搭載PC…",
-      "title": "Steamガード用ワンタイムパスワードをBitwardenなどのパスワードマネージャーで生成できるようにする方法",
-      "uid": "74565bb3d96e3fcc",
-      "url": "https://gigazine.net/news/20261223-steam-guard-code/",
       "vendor": "GIGAZINE"
     }
   ]
