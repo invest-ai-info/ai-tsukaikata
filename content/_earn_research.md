@@ -1583,3 +1583,68 @@ noteが負担するため、売上や手数料は通常と変わりません」�
   「緊急メンテナンス」から「年末年始の海外IP制限」（2027-01-04朝まで）に変わったことを確認・minne側は
   変化なし。お知らせページ（note）も確認・手数料不変の告知のみで新しい変化なし。⏸2件（ココナラ＝
   bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
+
+### 2026-12-31 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`distrokid.com`はbot判定確認済みのため測り直していない、
+   `suno.com`は前回確認済みのまま。**「印を消す条件」は未達**のため⏸は維持。行の日付だけ2026-12-31に更新
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
+   のため、今日は測定していない
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-23〉2本タイ
+〈`note-fee-before-you-sell`・`capcut-commercial-sounds-tiktok-only`〉と、次に古い〈2026-12-24〉
+3本タイの中で表の並び順が最も早い`note-ai-reference-compensation-unknown-to-ai`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `note-fee-before-you-sell` | 開けず＝経路遮断（`check_numbers.py`で出典1/1件が`URLError`。
+  `curl`で`help-note.com`・`www.help-note.com`とも再確認し`CONNECT tunnel failed, response 403`、
+  agent-proxyログも`connect_rejected, HTTP 403`＝許可リスト外。前回〈12/23〉と同じ状態） |
+| `capcut-commercial-sounds-tiktok-only` | 変化なし（`check_numbers.py`で出典3/3件取得・
+  照合できる数字0個〈AIの実測記事のため〉。`curl`で`www.capcut.com/clause/material-license-agreement`・
+  `filmora.wondershare.com/filmora-commercial-use-license.html`を再取得し、「Commercial Users may
+  show or share their video that includes a Commercial Sound within CapCut, TikTok and TikTok for
+  Business ("Permitted Plaforms")」（原文のタイポ"Plaforms"も不変）「Brand sponsorship: Videos
+  produced in cooperation with brands for product placement, brand promotion, or direct
+  sponsorship」の各文を原文と全文照合し一致。前回〈12/23〉と同じ状態） |
+| `note-ai-reference-compensation-unknown-to-ai` | 変化なし（出典1/1件取得・`check_numbers.py`は
+  照合できる数字0個〈AIの実測記事のため〉。`curl`で`note.com/info/n/n19e062e42e9e`を再取得し、
+  受取方法「銀行振込またはAmazonギフトカード」・支払い時期「2026年12月中旬を予定」・辞退可能の
+  案内を原文と全文照合し一致。⚠️ 年末（12/31）時点でも「予定」のままで、実際の支払い実施を
+  告げる別ページは見当たらず＝次回以降も要再照合（前回〈12/24〉と同じ状態）） |
+
+🆕 **表の抜けを発見した。**`scene: money`の記事を`grep -rl "scene: money" content/recipes
+content/tools`で機械的に洗い出し、表の全slugと突き合わせたところ、公式ページを出典とする
+2本が表に無かった＝`mercor-hourly-week20-formula`（checked: 2026-09-18・出典`work.mercor.com`・
+`talent.docs.mercor.com`）・`money-map-three-routes`（checked: 2026-08-29・出典`help-note.com`・
+`kdp.amazon.co.jp`・`crowdworks.jp`等）。どちらも3〜4か月以上どこからも照合されていなかった。
+今回は表に「未」で追加しただけで照合はしていない（今日の3本枠は上記3件に使った）。
+**次回は「未」が最優先なのでこの2本が先頭に来る。**
+
+見張るお知らせページ（note）は時間の都合で今回は開いていない（優先した表の抜け発見・追加のほうが
+見落としの実害が大きいと判断した）。
+
+`_money_watch.md`の表を更新済み（3行の再照合＋2行の新規追加）。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝本日は見張りに専念し、新規の源探索は
+していない。在庫の目標は無いため補充はしない。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`www.tiktok.com`・
+`newsroom.tiktok.com`・`commercepick.com`・`tatap.jp`・`stock-sun.com`・`ppc.land`・
+`higgsfield.ai`・`kling.ai`・`prtimes.jp`・`affiliate.rakuten.co.jp`・`www.watch.impress.co.jp`・
+`developers.facebook.com`・`www.dreamnews.jp`・`tunecore.co.jp`(www付き転送先)・`amuse.io`・
+`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`は経路遮断、
+`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定のままで不変。いずれもオーナー操作が
+要る。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
+
+- →保管: 2026-12-31 見張り3本照合・変化0件。`note-fee-before-you-sell`は経路遮断で引き続き
+  確認不能、`capcut-commercial-sounds-tiktok-only`はCapCut・Filmoraの原文2文を再照合しいずれも
+  変化なし、`note-ai-reference-compensation-unknown-to-ai`は支払い時期が年末時点でも「予定」の
+  ままで変化なし。🆕 表に無かった`scene: money`記事2本（`mercor-hourly-week20-formula`・
+  `money-map-three-routes`）を発見し「未」で追加・次回優先。⏸2件（ココナラ＝bot判定・
+  Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
