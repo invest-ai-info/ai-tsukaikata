@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-31T18:50:38.696416+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2026-12-31T15:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "パーフェクトは、AI・AR技術を活用した写真・動画加工「YouCam（ユーカム）」アプリシリーズにて、2027年の正月に向けた新コンテンツの提供を開始した。",
+      "title": "年賀状まだ間に合う！ YouCamアプリ、生成AI活用の2027年お正月限定コンテンツが登場",
+      "uid": "f7e3fa5808104068",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167641.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
       "first_seen": "2026-12-31T11:07:23.864397+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2386,18 +2398,6 @@
       "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
       "uid": "3c36c17fbec8f554",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-24T00:23:21+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "Cloudflareは、AIエージェントを用いたサイバー攻撃の実態を報告した。インシデント対応チームへの依頼は12月1日以降で3000％増えたという。開発用サイトやエラー情報を足掛かりに侵入する手口を解説したほか、通信の異常をAIで検知して遮断ルールを提案する「Autonomous WAF」も発表した。",
-      "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
-      "uid": "01478af9869c2abc",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
       "vendor": "ITmedia AI+"
     }
   ]
