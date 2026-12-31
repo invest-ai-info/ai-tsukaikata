@@ -4139,72 +4139,153 @@
    "first_seen": "2026-12-30T19:52:22.178545+00:00",
    "status": "skipped",
    "attempts": 0
+  },
+  {
+   "video_id": "hxi5XcNMtAw",
+   "title": "【年越し配信】カウントダウン2027！まったり初詣",
+   "url": "https://www.youtube.com/watch?v=hxi5XcNMtAw",
+   "published": "2026-12-31T16:15:48+00:00",
+   "channel_key": "shizuma",
+   "channel_name": "ガチ検証｜シズマ",
+   "default_category": "earn",
+   "first_seen": "2026-12-31T20:10:16.712418+00:00",
+   "status": "skipped",
+   "attempts": 0
+  },
+  {
+   "video_id": "NP0lHNvfNOE",
+   "title": "【2027年激変】「何者でもない人」がひとり起業で稼ぐなら〇〇しかありません！起業後発組でもこれやれば勝てる！",
+   "url": "https://www.youtube.com/watch?v=NP0lHNvfNOE",
+   "published": "2026-12-31T09:00:16+00:00",
+   "channel_key": "muttyo",
+   "channel_name": "むっちょの副業月5万攻略",
+   "default_category": "earn",
+   "first_seen": "2026-12-31T20:10:16.712418+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "AIを活用したひとり起業は固定費や人間関係のストレスを抑えられ、長期的な事業成長に集中できると説明している。",
+    "未経験から始めるなら受託案件の単価が高く再現性があるAI動画生成が最適であると主張している。",
+    "初心者がいきなり自作コンテンツ販売や誰でも量産できる動画に手を出すのはリスクが高いと警告している。"
+   ],
+   "for_whom": "スキルゼロの状態からAIを活用したひとり起業や副業を始めたい人",
+   "caution": "紹介されている売上や高単価案件は個人の実績であり成果を保証するものではありません。また公式LINEへの登録や勉強会への誘導がある点にも留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-31T20:10:16.712418+00:00"
+  },
+  {
+   "video_id": "HXrD7kddf9A",
+   "title": "The 4 Best AI Startup Ideas to Make $2,740/day in 2027",
+   "url": "https://www.youtube.com/watch?v=HXrD7kddf9A",
+   "published": "2026-12-30T23:00:21+00:00",
+   "channel_key": "greg-isenberg",
+   "channel_name": "Greg Isenberg",
+   "default_category": "earn",
+   "first_seen": "2026-12-31T20:10:16.712418+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "参入障壁が低いビジネスほど圧倒的な卓越性が求められるため、参入障壁が高い領域を目指すべきだと論じている。",
+    "企業向けに小規模モデルを独自データでファインチューニングし、ローカル環境で運用代行するサービスを有望視している。",
+    "薬局など特定ニッチ業種の業務データを集めてクレンジングし、AI開発企業へライセンス提供するビジネスを提案している。"
+   ],
+   "for_whom": "AIを活用して参入障壁の高いビジネスを立ち上げたい起業家やエンジニア",
+   "caution": "タイトルに「日給2,740ドル」と記載されていますが、動画内では具体的な収益の実績明細などの客観的根拠は示されていません。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-31T20:10:16.712418+00:00"
+  },
+  {
+   "video_id": "q0GCb_3FcT0",
+   "title": "【未経験でOK】最新AI「Muse」を使った副業で月15万！ココナラで受注！写真のいらない物をAIが消してくれる！？収益化方法を初心者向けに完全解説【おすすめ 副業】",
+   "url": "https://www.youtube.com/watch?v=q0GCb_3FcT0",
+   "published": "2026-12-31T10:00:31+00:00",
+   "channel_key": "suzuki-chukonen",
+   "channel_name": "鈴木さん-中高年からのAI副業-",
+   "default_category": "earn",
+   "first_seen": "2026-12-31T20:10:16.712418+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "Meta社のAI「Muse」を使い、写真の不要物除去や背景差し替えを行う副業手順を解説している。",
+    "ココナラで写真加工サービスを出品し、案件を受注して納品するまでの流れを紹介している。",
+    "AI修正による意図しない改変を防ぐため、元画像と見比べる確認作業が重要だと説明している。"
+   ],
+   "for_whom": "画像生成AIを活用してココナラ等で写真加工の副業案件を受注したい人",
+   "caution": "動画内で月15万円超の収益実績が語られていますが成果を保証するものではなく、指示テンプレートの受け取りや相談のために公式LINEへの登録へ誘導しています。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2026-12-31T20:10:16.712418+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2026-12-30T19:52:22.178545+00:00",
-   "fail_streak": 1
+   "last_ok": "2026-12-31T20:10:16.712418+00:00",
+   "fail_streak": 0
   }
  }
 }
