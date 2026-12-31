@@ -46,6 +46,29 @@
 
 ## 記録
 
+### 2026-12-31 21:00（副業枠の回）
+- 公開: 0本（題材なし）
+- `git fetch origin`→HEADが`origin/main`（`ce22bac3`）と同じコミットを指していた
+  （取り直しは不要だった）
+- `content/_recipe_queue.md`冒頭🔢節・「担当が守ること」節を読んだ
+- 「### 副業」節を`grep`で確認。未処理（`- [ ]`）は前回までと同じ2件のみで、
+  **どちらも⏸（着手できない）が付いている**＝条件（`- [ ]`・⏸なし）を満たす題材は0件:
+  - Suno（配信サービス）: 自分でも`curl`で経路遮断7件
+    （`www.tunecore.co.jp`・`amuse.io`・`landr.com`・`awal.com`・`believedigital.com`・
+    `artists.spotify.com`・`theorchard.com`）を再測定。全件`CONNECT tunnel failed, response 403`
+    で不変。`distrokid.com`はサイト自体が403（bot判定・従来どおり）。`suno.com`は200のまま。
+    本日15:30の稼ぎ方研究担当（`dc454890`）も同日中に同じ結論で再測定済み。印を消す条件は未達
+  - ココナラ出金: `help.coconala.com`は302（経路は開通・bot判定確定済み規則どおり測り直し対象外）、
+    対照の`coconala.com`は200で不変
+- `【変化】`項目をgrepして0件を確認（既存2件はいずれも`[x]`で公開済み）
+- 本日15:30の稼ぎ方研究担当の回（`dc454890`）を確認。見張る記事3本（`note-fee-before-you-sell`・
+  `capcut-commercial-sounds-tiktok-only`・`note-ai-reference-compensation-unknown-to-ai`）を
+  照合済みで変化0件。`_money_watch.md`の表に未照合の2本（`mercor-hourly-week20-formula`・
+  `money-map-three-routes`）を「未」で追加したとの申し送りあり＝次回以降の優先対象
+- 実測: なし（新規題材なし。稼ぎ方研究担当と自分の両方の確認が一致）
+- 本数が0本の理由: 冒頭🔢節のとおり、公式の変化が出ておらず、残り2件の題材も到達性
+  （経路遮断・bot判定）の問題で書き手側では解消できない（2026-12-10からの連続）
+
 ### 2026-12-30 21:00（副業枠の回）
 - 公開: 0本（題材なし）
 - `git fetch origin`→HEADが`origin/main`（`c55bd74c`）と同じコミットを指していた
