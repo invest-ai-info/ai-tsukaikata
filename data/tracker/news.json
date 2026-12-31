@@ -5951,20 +5951,6 @@
       "uid": "fbce879e1b68ed84",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-september-2026/",
       "vendor": "Google"
-    },
-    {
-      "first_seen": "2026-10-02T18:27:27.101114+00:00",
-      "importance": "minor",
-      "label": "OpenAI News",
-      "published": "2026-10-02T00:00:00+00:00",
-      "source_id": "openai-news",
-      "summary": "Chatham Financial uses Codex and GPT-5.6 to build technology and redesign workflows, cutting trade validation from 30 minutes to under 4.",
-      "summary_ja": "Chatham FinancialがOpenAIを活用し業務改善\nCodexとGPT-5.6で技術開発と業務フローを再構築\n取引承認作業が30分から4分未満に短縮",
-      "summary_source": "gemini",
-      "title": "Chatham scales its capital markets expertise with OpenAI",
-      "uid": "57e4c12769c0c36f",
-      "url": "https://openai.com/index/chatham-financial",
-      "vendor": "OpenAI"
     }
   ]
 }
