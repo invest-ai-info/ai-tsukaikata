@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "first_seen": "2026-12-31T11:07:23.864397+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2026-12-31T06:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "AIエージェントでウェブ上の情報を継続的に収集しようとするとページの取得・データ抽出・変更監視・店舗や企業の調査など用途ごとに別々のツールを使い分ける必要があります。こうした作業を1つにまとめウェブページから情報を集めるスクレイピングやデータ抽出を手元の環境で動かせるセルフホスト型のオープンソースとして提供しつつ、公式クラウドサービスではページ変更監視・Googleマップの情報取得・人物や企業の…",
+      "title": "無料でAIエージェント向けのスクレイピング・データ抽出をセルフホストできる「Crawl4AI」、クラウド版はページ変更監視・Googleマップ情報取得・人物や企業の調査・有名サイト検索にも対応",
+      "uid": "b19e2af9b65243f4",
+      "url": "https://gigazine.net/news/20261231-crawl4ai/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2026-12-31T11:07:23.864397+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-31T03:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "米ジョージア工科大学やミシガン大学などに所属する研究者らが発表した論文「Learning by Chatting? Investigating the Impact of Generative AI on Information Seeking and Learning」は、AIチャットbotと検索エンジンではどちらが学習効果が高いかを検証した研究報告だ。",
+      "title": "ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？　8日間の実験で検証した研究",
+      "uid": "42fbd710949faef8",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2026-12-31T11:07:23.864397+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2026-12-31T03:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "iPresenceが企画・開発しアサヒ電子が試作段階から参画した卓上型AIテレプレゼンスロボット「kubi 2.0」を国内製造すると発表した。",
+      "title": "アサヒ電子、遠隔操作ロボット「kubi 2.0」が国内生産へ AIエージェント連携に対応、教育や医療での活用も想定",
+      "uid": "0e62a63309eeb0e4",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167746.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
       "first_seen": "2026-12-31T02:48:09.403809+00:00",
       "importance": "minor",
       "label": "Impress AI Watch",
@@ -2362,42 +2398,6 @@
       "title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
       "uid": "01478af9869c2abc",
       "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-23T23:48:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米Anthropicは12月21日、11月下旬には社内のAI研究開発の約半分で、人間の監督の下、AIが作業の大半を担うようになったと発表した。この割合は2月には1％未満で、8月には26％だった。",
-      "title": "Anthropic、AI研究開発の過半でAIが作業を主導　人間は監督役に",
-      "uid": "e8c04a3dca6773d7",
-      "url": "https://japan.cnet.com/article/35256907/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-23T23:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "フィジカルAIを現場に入れようとすると、「どうせPoCだけではないのか」「人件費の方が安いのではないか」といった疑問が出るという。導入を前に進めるには何から始め、効果をどう示せばよいのか。エヌビディア、日立製作所、日立ヴァンタラの担当者の議論から探る。",
-      "title": "フィジカルAIが「どうせPoCだけ」と言われる理由　成否を分けるのはロボットだけではなかった",
-      "uid": "344b8a7ee88b3e4e",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news019.html",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-23T23:00:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "フィジカルAIの社会実装が先鋭的な形で進む手術ロボット業界では、機械を売り切るモデルから、データとソフトウェアで価値を提供し続けるモデルへの転換が進んでいる。IT部門や経営層が持ち帰れる教訓を探る。",
-      "title": "フィジカルAIでも「ベンダーロックイン」は起きるのか？　手術ロボット市場に見る“教訓”",
-      "uid": "699807125c40ff84",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news012.html",
       "vendor": "ITmedia AI+"
     }
   ]
