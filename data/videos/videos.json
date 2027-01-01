@@ -4220,71 +4220,117 @@
    "summary_source": "gemini",
    "model": "gemini-3.8-flash",
    "summarized_at": "2026-12-31T20:10:16.712418+00:00"
+  },
+  {
+   "video_id": "rdC5l6Bwodw",
+   "title": "【2027年最新】ChatGPT Astraで簡単にかわいいアニメ風動画が作れる！AIエージェントの使い方を初心者向けに実演解説",
+   "url": "https://www.youtube.com/watch?v=rdC5l6Bwodw",
+   "published": "2027-01-01T11:37:41+00:00",
+   "channel_key": "maria",
+   "channel_name": "AI副業チャンネル AIクリエーターMARIA",
+   "default_category": "earn",
+   "first_seen": "2027-01-01T20:25:58.200368+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "tech",
+   "summary": [
+    "ChatGPTのAIエージェントを活用し、イラスト生成から吹き出し演出、BGMや動画編集までを一括で行う手順を実演して紹介している。",
+    "料金プランや推論モデルの選び方に触れ、作業内容や修正回数によってクレジット消費量が変動する仕組みを解説している。",
+    "外部ログイン不要な作業から試し、利用枠を確認しながらYouTubeやSNS向けのアニメ風動画へ応用することを勧めている。"
+   ],
+   "for_whom": "ChatGPTを使って動画編集ソフトなしでアニメ風動画を作りたい人",
+   "caution": "概要欄でプロンプト集をまとめた外部サイト（note）へ案内している点や、選択するモデルや動画の長さによってクレジット消費が変わる点に留意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2027-01-01T20:25:58.200368+00:00"
+  },
+  {
+   "video_id": "GidtYWNgNec",
+   "title": "【AI副業】YouTubeで月47万円稼いだ方法【在宅ワーク】",
+   "url": "https://www.youtube.com/watch?v=GidtYWNgNec",
+   "published": "2027-01-01T11:06:00+00:00",
+   "channel_key": "ai-youtube-michi",
+   "channel_name": "AIを使ってYouTubeで稼ぐ道",
+   "default_category": "earn",
+   "first_seen": "2027-01-01T20:25:58.200368+00:00",
+   "status": "done",
+   "attempts": 0,
+   "category": "earn",
+   "summary": [
+    "コンサル生のちゃいちゃい氏が、AIツールを活用してシニア系YouTubeジャンルで月約47万円の収益を達成したと紹介している。",
+    "サムネイルは手作業、台本や動画編集にはAIを活用しつつ、最後は自分で構成や演出を調整する制作手順を解説している。",
+    "AIで効率化して浮いた時間をリサーチに充て、視聴者心理を理解した独自企画を出すことが勝つために重要だと説明している。"
+   ],
+   "for_whom": "AIツールを活用してYouTubeの副業運営や収益化を目指したい人",
+   "caution": "月47万円の収益額は出演者の主張であり明細画面などの客観的根拠は示されていません。また、概要欄で特典付き公式LINEへの登録に誘導している点に注意が必要です。",
+   "summary_source": "gemini",
+   "model": "gemini-3.8-flash",
+   "summarized_at": "2027-01-01T20:25:58.200368+00:00"
   }
  ],
  "channels": {
   "shizuma": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "yuimama": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "honami": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "uto": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "muttyo": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "haruto": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "starter-story": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "greg-isenberg": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "abemutsuki": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "yura": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "suzuki-chukonen": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "maria": {
-   "last_ok": "2026-12-31T20:10:16.712418+00:00",
-   "fail_streak": 1
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
+   "fail_streak": 0
   },
   "ai-youtube-michi": {
-   "last_ok": "2027-01-01T07:34:31.226743+00:00",
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
    "fail_streak": 0
   },
   "hiroki": {
-   "last_ok": "2027-01-01T07:34:31.226743+00:00",
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
    "fail_streak": 0
   },
   "mira": {
-   "last_ok": "2027-01-01T07:34:31.226743+00:00",
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
    "fail_streak": 0
   },
   "liam-ottley": {
-   "last_ok": "2027-01-01T07:34:31.226743+00:00",
+   "last_ok": "2027-01-01T20:25:58.200368+00:00",
    "fail_streak": 0
   }
  }
