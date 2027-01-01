@@ -1,6 +1,78 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T23:46:38.900363+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2027-01-01T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+      "title": "膨らむ“AIコスト“にご用心　「4つの問い」で分かるAI投資の判断軸とは",
+      "uid": "5105a092b51a7666",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
+      "first_seen": "2027-01-01T23:46:38.900363+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2027-01-01T22:43:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "小型PCを手掛けるKhadasは12月31日、96GBのメモリーを搭載した小型PC「Mind Pro」を、2027年1月6〜9日に米ラスベガスで開かれるテクノロジー見本市「CES 2027」で披露すると発表した。容積はわずか0.43リットルで、クラウドに頼らず大規模言語モデルを端末上で動かす用途を想定する。",
+      "title": "手のひらサイズでメモリー96GB　小型AI PC「Mind Pro」をCESで披露へ",
+      "uid": "49824ea6d644671f",
+      "url": "https://japan.cnet.com/article/35257207/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2027-01-01T23:46:38.900363+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2027-01-01T22:31:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米OpenAIのAIコーディングツール「Codex」のデスクトップ版で、AIの学習へのデータ利用と分析データの収集をいずれも無効にしていても、端末内のコードの変更内容などが同社のサーバーに送信される不具合が見つかった。OpenAIは問題の機能を停止し、受信したデータの削除を進めているという。",
+      "title": "ChatGPTの「Codex」、学習利用を無効にしても端末内のコードを送信　研究者が報告",
+      "uid": "ee8c6a571e45ccae",
+      "url": "https://japan.cnet.com/article/35257206/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2027-01-01T23:46:38.900363+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2027-01-01T22:21:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "AIボイスレコーダーを手掛けるPlaudは12月31日、クラウドに保存されていた一部ユーザーの録音データや文字起こし、AIによる要約に第三者が不正アクセスしたと発表した。これらのデータが漏洩した可能性がある。ユーザーには順次メールで通知している。",
+      "title": "AIボイスレコーダー「Plaud」、録音データや文字起こしに不正アクセスを確認",
+      "uid": "9b926065f7673037",
+      "url": "https://japan.cnet.com/article/35257204/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2027-01-01T23:46:38.900363+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2027-01-01T21:08:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "Anthropicは、生成AI「Claude」のチャットやプロジェクト、アーティファクトのタイトルを、不正アカウント検知の委託先であるSiftへ約2年半にわたり誤って送信していたと公表した。",
+      "title": "Anthropic、2年半にわたり「Claude」のチャットタイトルを外部企業へ誤送信",
+      "uid": "2c114d36510570a1",
+      "url": "https://japan.cnet.com/article/35257203/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2027-01-01T23:46:38.900363+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2027-01-01T20:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "uid": "6b62274f5a24d1d7",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2027-01-01T17:30:48.219974+00:00",
       "importance": "minor",
       "label": "GIGAZINE",
@@ -2326,78 +2398,6 @@
       "title": "住友ゴムはなぜ米AI新興を買ったのか タイヤから「車両全体の故障予知」へ",
       "uid": "49ea3105bfa17af7",
       "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-24T02:41:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "日本のAI企業であるSakana AIが日本語音声合成モデル「LongTail-TTS」を公開しました。「吾輩」「麻布十番」「〆切」といった書き言葉を正しく読めるのが特徴です。 続きを読む...",
-      "title": "「吾輩」「麻布十番」「〆切」などを正しく読める日本語音声合成AI「LongTail-TTS」をSakana AIが無償公開",
-      "uid": "758d60f58a594afb",
-      "url": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-24T02:35:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "MicrosoftはAIエージェントを活用してWindowsの写真管理アプリ「フォト」のフロントエンドをゼロから書き直したことを2026年11月に発表しました。AIエージェントを活用した開発過程で得られた知見について、Microsoftが公式ブログ「Command Line」で解説しています。 続きを読む...",
-      "title": "Windows標準搭載の「フォト」をAIエージェントで高速化・高機能化した際に得た教訓をMicrosoftが解説",
-      "uid": "9c038cfa6862ef89",
-      "url": "https://gigazine.net/news/20261224-microsoft-photos-ai/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-24T02:30:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "AI搭載ペンダント「Friend」の料金が月額999ドル（約16万円）に。驚きの値上げの背景には、AI業界全体が抱える問題がある。",
-      "title": "AIペンダント「Friend」、まさかの月額約16万円に　「人を雇える」と騒然　一体なぜ？",
-      "uid": "e9d2335a981934f7",
-      "url": "https://japan.cnet.com/article/35256925/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-24T02:13:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "OpenAIがIntel搭載MacにおけるChatGPTのデスクトップアプリおよびCodex CLI、Codex IDE拡張機能のサポートを終了すると発表しました。 続きを読む...",
-      "title": "OpenAIがIntel搭載MacでのChatGPTとCodexのサポートを終了",
-      "uid": "d95a3845d36ab82b",
-      "url": "https://gigazine.net/news/20261224-intel-mac-support-chatgpt-codex-end/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-24T01:53:17+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "「写真のレシートをfreee会計に登録して」など自然な文章で指示を出すだけで、取引の登録など確定申告に向けた準備を進められる。",
-      "title": "Museで確定申告準備も　「写真のレシートを全部登録して」でfreee会計に登録・仕訳",
-      "uid": "28d2c33f3b3e565f",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-24T01:51:08+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "OpenAIのサム・アルトマンCEOは、最先端AIを監督する米連邦機関の新設をXで提案した。能力上限の設定や「safety case」の提出義務、検査権限を持たせ、将来的には人間に対するAIの「賢さ」にも上限が必要と主張。国際標準の策定も主導させたいとし、自主的な開発減速の現状にも言及した。",
-      "title": "サム・アルトマンCEO、AIの「賢さ」に上限を設ける連邦機関の新設を提案",
-      "uid": "5ce1684b723b4e8f",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
       "vendor": "ITmedia AI+"
     }
   ]

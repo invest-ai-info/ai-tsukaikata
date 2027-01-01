@@ -5885,18 +5885,6 @@
       "uid": "efd76f1c25b5cfee",
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
       "vendor": "OpenAI"
-    },
-    {
-      "first_seen": "2026-10-04T00:41:29.303028+00:00",
-      "importance": "minor",
-      "label": "Claude Code",
-      "published": "2026-10-03T23:07:17+00:00",
-      "source_id": "claude-code",
-      "summary": "What's changed Fixed a deny or ask rule on a nested part of a compound shell command not holding over a user-installed mod's approval on managed machines Fixed the terminal freezing on short code blo…",
-      "title": "v2.1.289",
-      "uid": "f17c62d8fe463811",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.289",
-      "vendor": "Anthropic"
     }
   ]
 }
