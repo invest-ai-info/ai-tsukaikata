@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T00:44:47.057291+00:00",
+      "importance": "major",
+      "label": "CNET Japan",
+      "published": "2026-12-31T23:12:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米SpaceX Super Intelligence（SpaceXSI）は12月31日、ソフトウェア開発や技術者の業務に重点を置いた最新AIモデル「Grok 5」のベータ版を発表した。テスラの自動車や人型ロボットのソフトウェア開発を想定した試験では、推論時の費用を抑えた設定でも、米OpenAIの「GPT-6.3 Astra」や米Anthropicの「Claude Fable 5.2」を上回ったと…",
+      "title": "SpaceXSI、最新AI「Grok 5」発表　テスラの開発試験でAstraやFable超え",
+      "uid": "e37dec58126fdbfa",
+      "url": "https://japan.cnet.com/article/35257182/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2027-01-01T00:44:47.057291+00:00",
+      "importance": "minor",
+      "label": "ITmedia AI+",
+      "published": "2026-12-31T23:00:00+00:00",
+      "source_id": "media-itmedia-aiplus",
+      "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "title": "図解で分かる「AI変革」のギモン　DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "uid": "732382888d516cbe",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "vendor": "ITmedia AI+"
+    },
+    {
       "first_seen": "2026-12-31T18:50:38.696416+00:00",
       "importance": "minor",
       "label": "Impress AI Watch",
@@ -2374,30 +2398,6 @@
       "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
       "uid": "e4df5a5c39d64b71",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-      "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-24T00:37:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米OpenAIのサム・アルトマン最高経営責任者（CEO）は12月23日（米国時間）、将来は人間の知能を基準に、AIの「賢さ」に上限を設ける必要があるとの考えを示した。Xへの投稿で、最先端のAI開発を監督する専門機関を米政府内に設けるよう提案した。",
-      "title": "アルトマン氏「AIはすでにいくつかの重要な点で人間より賢い」--「質的な変化」に危機感",
-      "uid": "2e47c9824e316947",
-      "url": "https://japan.cnet.com/article/35256917/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-24T00:30:00+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "「AI活用がなぜ成果につながらないのか」という問いに対し、「AI人材の不足」を挙げる企業は多い。では、AI活用を外販事業につなげている企業はAI人材をどのように確保しているのか。矢崎総業の丹下 博氏にその考え方と手法を聞いた。",
-      "title": "「どこもいない」AI人材、どう確保している？　AIソリューションを外販する矢崎総業に聞く",
-      "uid": "3c36c17fbec8f554",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
       "vendor": "ITmedia AI+"
     }
   ]
