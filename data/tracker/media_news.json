@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T17:30:48.219974+00:00",
+      "importance": "minor",
+      "label": "GIGAZINE",
+      "published": "2027-01-01T09:00:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "Claude CodeやCodexなどのAIコーディングエージェントで開発を進めていると利用上限に達して作業が止まったりAPI利用料がかさんだりすることがあります。そこで既存の定額プラン・割安API・無料枠の3段階を自動で切り替え、AIとのやり取りで消費する処理単位のトークンも公称で20％から65％抑えられる、MITライセンスの無料オープンソースAIルーターが「9Router」です。 続きを読む…",
+      "title": "無料でAIエージェントの利用先を定額プラン・割安API・無料枠の3段階で自動切り替えしトークン消費も抑えて作業を止めずに続けられるオープンソースのAIルーター「9Router」、40以上のプロバイダーに対応しセルフホストも可能",
+      "uid": "38de47101bb8364d",
+      "url": "https://gigazine.net/news/20270101-9router/",
+      "vendor": "GIGAZINE"
+    },
+    {
       "first_seen": "2027-01-01T08:27:46.208719+00:00",
       "importance": "minor",
       "label": "CNET Japan",
@@ -2387,18 +2399,6 @@
       "uid": "5ce1684b723b4e8f",
       "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
       "vendor": "ITmedia AI+"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-24T01:51:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "Anthropicが提供している無料AIセキュリティスキャンサービスの「OSS Scanner」が、リリースから2カ月で594のプロジェクトに使われたことが分かりました。合計で2万1337件のパッチ適用に役立ったそうです。 続きを読む...",
-      "title": "AnthropicがOSSの脆弱性をスキャンして2万1000件以上の修正パッチを提出したことを報告",
-      "uid": "4714f40b7b058ad1",
-      "url": "https://gigazine.net/news/20261224-oss-scanner-report/",
-      "vendor": "GIGAZINE"
     }
   ]
 }
