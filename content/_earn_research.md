@@ -1592,3 +1592,69 @@ content/tools`で機械的に洗い出し、表の全slugと突き合わせた�
   ままで変化なし。🆕 表に無かった`scene: money`記事2本（`mercor-hourly-week20-formula`・
   `money-map-three-routes`）を発見し「未」で追加・次回優先。⏸2件（ココナラ＝bot判定・
   Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
+
+### 2027-01-01 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`distrokid.com`は403だがトンネル自体は通っており＝bot判定
+   確認済みのため測り直していない。`suno.com`は200で前回確認済みのまま。**「印を消す条件」は
+   未達**のため⏸は維持。行の日付だけ2027-01-01に更新
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
+   のため、今日は測定していない
+
+**手順1〜4（見張る記事3本の照合）。**前回の発見で表に追加した「未」2本を最優先し、
+次に「最後に照合した日」が最も古い〈2026-12-24〉2本タイの中で表の並び順が早い
+`note-membership-monthly-formula`を選んだ:
+
+| slug | 結果 |
+|---|---|
+| `mercor-hourly-week20-formula` | 開けず＝経路遮断（`check_numbers.py`で出典4件のうち
+  `work.mercor.com`・`talent.docs.mercor.com`が`URLError`。`curl`で再確認すると両方とも
+  `CONNECT tunnel failed, response 403`＝許可リスト外のまま。checked: 2026-09-18から
+  3.5か月以上未照合のまま変わらず。残る2件〈JILPT調査PDF・GitHubの観測ミラー〉は取得できた・
+  照合できる数字25個中1個一致、24個〈$33.58・3.9%等〉はmercor.com側の数字で出典に届かず
+  確認不能） |
+| `money-map-three-routes` | 開けず＝経路遮断＋bot判定（`check_numbers.py`で出典6件のうち
+  `help.x.com`が`HTTPError`、`help-note.com`2件が`URLError`。`curl`で確認すると`help.x.com`は
+  `cf-mitigated: challenge`付き403＝bot判定、`www.help-note.com`は`CONNECT tunnel failed,
+  response 403`＝経路遮断。残る3件〈crowdworks.jp・kdp.amazon.co.jp等〉は取得できた・照合できる
+  数字4個一致。未照合の「70%」は別記事`kindle-royalty-formula`への参照表現で出典対象外。
+  checked: 2026-08-29から変わらず未照合） |
+| `note-membership-monthly-formula` | 変化なし（`check_numbers.py`で出典4件のうち
+  `help-note.com`3件が`URLError`〈前回と同じ〉。`curl`でも`www.help-note.com`が
+  `CONNECT tunnel failed, response 403`、agent-proxyログも`connect_rejected, HTTP 403`を確認。
+  残る1件〈JILPT調査PDF〉のみ取得・照合できる数字33個中32個一致、「37%」は記事の計算値で
+  出典に無くて当然。前回〈2026-12-24〉と同じ状態） |
+
+`mercor-hourly-week20-formula`・`money-map-three-routes`はどちらも出典の中核（mercor.com・
+help-note.com・help.x.com）が不通のため「変化なし」とは言い切れず「開けず」とした
+（公式の数字そのものを見られていないため）。
+
+時間が残ったので見張るお知らせページ（note公式ブログ）も`curl`で再確認した。「手数料」の
+言及は前回〈12/30〉と同じポイントバックキャンペーンの告知文のみ（「ポイントバックはnoteが
+負担するため、売上や手数料は通常と変わりません」）。料率・規約の改定を示す記載は見当たらず＝
+変化なし。
+
+`_money_watch.md`の表を更新済み（見張る記事3行＋お知らせページ1行）。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝本日は見張りに専念し、新規の源探索は
+していない。在庫の目標は無いため補充はしない。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`www.tiktok.com`・
+`newsroom.tiktok.com`・`commercepick.com`・`tatap.jp`・`stock-sun.com`・`ppc.land`・
+`higgsfield.ai`・`kling.ai`・`prtimes.jp`・`affiliate.rakuten.co.jp`・`www.watch.impress.co.jp`・
+`developers.facebook.com`・`www.dreamnews.jp`・`tunecore.co.jp`(www付き転送先)・`amuse.io`・
+`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`は経路遮断、
+`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定のままで不変。いずれもオーナー操作が
+要る。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
+
+- →保管: 2027-01-01 見張り3本照合・変化0件。`mercor-hourly-week20-formula`・
+  `money-map-three-routes`は前回発見した表の抜け2本を最優先で照合したが、いずれも出典の中核
+  （mercor.com・help-note.com・help.x.com）が不通のため変化の有無を確認できず「開けず」。
+  `note-membership-monthly-formula`は出典1/4件（JILPT PDF）のみ取得でき変化なし。note公式
+  ブログのお知らせも再確認し変化なし。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断7件も
+  不変で条件未達）は規則どおり維持
