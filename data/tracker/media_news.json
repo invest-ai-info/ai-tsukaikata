@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "first_seen": "2027-01-01T08:27:46.208719+00:00",
+      "importance": "minor",
+      "label": "CNET Japan",
+      "published": "2027-01-01T07:16:00+00:00",
+      "source_id": "media-cnet-japan",
+      "summary": "米OpenAIは12月31日、未公開のAIモデルが、物理学者ロジャー・ペンローズ氏の提唱した「宇宙検閲官仮説」の反例を数学的に構成したと発表した。一般相対性理論の枠内で、重力崩壊によってブラックホールに隠れない特異点が生じ得ることや、同じ初期条件から将来の時空が一意に定まらない場合があることを示したという。",
+      "title": "OpenAIのAI、「宇宙検閲官仮説」に反例を提示　ブラックホールに隠れない特異点",
+      "uid": "1526fba1e7692e10",
+      "url": "https://japan.cnet.com/article/35257193/",
+      "vendor": "CNET Japan"
+    },
+    {
+      "first_seen": "2027-01-01T08:27:46.208719+00:00",
+      "importance": "major",
+      "label": "GIGAZINE",
+      "published": "2027-01-01T06:54:00+00:00",
+      "source_id": "media-gigazine",
+      "summary": "SpaceX Super Intelligence(SpaceXSI)がAIモデル「Grok 5」を現地時間の2026年12月31日に発表しました。OpenAIやAnthropicのフラッグシップモデルと競合する性能を備えており、記事作成時点ではベータ版として一部のユーザーに提供されています。 続きを読む...",
+      "title": "「Grok 5」のベータ版がリリースされる、Claude Opus 5.6やGPT-6.3 Astraと競る性能でコスパ良好",
+      "uid": "8afba76893b7629d",
+      "url": "https://gigazine.net/news/20270101-grok-5-beta/",
+      "vendor": "GIGAZINE"
+    },
+    {
+      "first_seen": "2027-01-01T08:27:46.208719+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2027-01-01T03:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "今や当たり前の存在になってきたスマホやパソコンで使えるAIツール。まだ本格的に触れたことがない人でも、便利に使いこなすためのヒントをお届けします。",
+      "title": "日沼諭史の「AI活用入門塾」 スマホで、その場で自分専用アプリを作る！ が可能になった「Antigravity」",
+      "uid": "7c38bf3c4db8a7c5",
+      "url": "https://ai.watch.impress.co.jp/docs/serial/beginner/2168471.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
+      "first_seen": "2027-01-01T08:27:46.208719+00:00",
+      "importance": "minor",
+      "label": "Impress AI Watch",
+      "published": "2027-01-01T01:00:00+00:00",
+      "source_id": "media-impress-ai",
+      "summary": "アルとロッテは、共同で提供する生成AIサービス「ビックリマン AIグッズメーカー」において、特別プラン「ビックリマンAI名刺&シールセット」を1月5日に順次販売を開始する。背景デザインの異なる第一弾と第二弾が用意されており、価格は各9,990円。各弾1,500セットの数量限定でなくなり次第終了となる。",
+      "title": "「ビックリマンAIグッズメーカー」初のシール付き限定プラン 新規描き起こしの「開運2027」「バレンタイン」デザインを選択可能",
+      "uid": "239f78f4725d5e3b",
+      "url": "https://ai.watch.impress.co.jp/docs/news/2167609.html",
+      "vendor": "Impress AI Watch"
+    },
+    {
       "first_seen": "2027-01-01T00:44:47.057291+00:00",
       "importance": "major",
       "label": "CNET Japan",
@@ -2351,54 +2399,6 @@
       "uid": "4714f40b7b058ad1",
       "url": "https://gigazine.net/news/20261224-oss-scanner-report/",
       "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "Impress AI Watch",
-      "published": "2026-12-24T01:42:20+00:00",
-      "source_id": "media-impress-ai",
-      "summary": "EpopSoftは、Android/iOS用AI英語学習アプリ「Epop」において、セール「日本100万ダウンロード突破記念 大感謝祭」を12月24日より2027年1月10日まで開催する。",
-      "title": "AI英語学習アプリ「Epop」、最大59％OFFの大感謝祭セールを開催",
-      "uid": "c3e3863bad5b4092",
-      "url": "https://ai.watch.impress.co.jp/docs/news/2167541.html",
-      "vendor": "Impress AI Watch"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "GIGAZINE",
-      "published": "2026-12-24T01:30:00+00:00",
-      "source_id": "media-gigazine",
-      "summary": "中国企業のZ.aがAIモデル「GLM-5.4」をオープンウェイトモデルとして公開しました。 続きを読む...",
-      "title": "中国製高性能AIモデル「GLM-5.4」がオープンウェイトモデルとして無償公開される",
-      "uid": "c967bd68b62af1a8",
-      "url": "https://gigazine.net/news/20261224-glm-5-4-open-weight/",
-      "vendor": "GIGAZINE"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "CNET Japan",
-      "published": "2026-12-24T00:59:00+00:00",
-      "source_id": "media-cnet-japan",
-      "summary": "米ハーバード大学医学部のデビッド・シンクレア教授は、全身の若返りを目指す薬の臨床試験を早ければ2027年にも始められるとの見通しを示した。必要な研究資金を確保し、残る1つの動物実験を終えることが条件という。",
-      "title": "「全身の若返り」目指す薬、早ければ2027年に臨床試験も　AIの助けもあり「予測より40年先行」　ハーバード大教授",
-      "uid": "9e31a4fbcd202bfc",
-      "url": "https://japan.cnet.com/article/35256919/",
-      "vendor": "CNET Japan"
-    },
-    {
-      "first_seen": "2026-12-24T03:21:52.248564+00:00",
-      "importance": "minor",
-      "label": "ITmedia AI+",
-      "published": "2026-12-24T00:40:42+00:00",
-      "source_id": "media-itmedia-aiplus",
-      "summary": "「Claude Code」の開発を担当するAnthropicのボリス・チェルニー氏が、自身の使い方12個をXで紹介した。",
-      "title": "Claude Code開発者「今の私の使い方」12選を紹介　「1年前から大きく変わった」",
-      "uid": "e4df5a5c39d64b71",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004363/",
-      "vendor": "ITmedia AI+"
     }
   ]
 }
