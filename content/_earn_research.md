@@ -1400,67 +1400,7 @@ Outlier（原文の言い回しのまま）＝「Rates vary by expertise, projec
 
 - →保管: 2026-12-28 — 見張り: 3本照合・変化0件
 
-### 2026-12-29 — 見張り: 3本照合・変化0件
-
-**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
-
-1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
-   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
-   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
-   `connect_rejected, HTTP 403`）。`distrokid.com`はbot判定確認済みのため測り直していない、
-   `suno.com`は前回確認済みのまま。**「印を消す条件」は未達**のため⏸は維持。行の日付だけ2026-12-29に更新
-2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
-   のため、今日は測定していない
-
-**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-21〉2本タイ
-〈`gpts-retirement-check-the-source`・`a8net-minimum-payout-is-5000-not-1000`〉と、次に古い
-〈2026-12-22〉3本タイの中で表の並び順が最も早い`instagram-two-gates-500-and-10000`を選んだ）:**
-
-| slug | 結果 |
-|---|---|
-| `gpts-retirement-check-the-source` | 変化なし（`check_numbers.py`で出典5/5件取得・照合できる
-  数字0個〈AIの実測記事のため〉。`curl`で`20001519`・`8554397`・`sharing-and-publishing-gpts`・
-  `apps-sdk/build/monetization`〈`/plugins/build/monetization`へ301転送〉を再取得し、「Oct 26, 2026」
-  「Dec 11, 2026」「Feb 28, 2027」「Voice with custom GPTs ended on December 11, 2026」「Admin plugin
-  until February 28, 2027」「New GPT creation and publishing are not available on personal ChatGPT
-  accounts, including Free, Go, Plus, and Pro.」「While current approval is limited to plugins for
-  physical goods purchases」を原文と全文照合し一致。revenue・monetiz・payout は`sharing-and-publishing-gpts`
-  で引き続き0件） |
-| `a8net-minimum-payout-is-5000-not-1000` | 変化なし（`check_numbers.py`で出典6/6件取得・照合できる
-  数字0個〈AIの実測記事のため〉。`curl`で5ページ〈`as.html`・`as_3.html`・`post_78.html`・
-  `post_168.html`・`post_1914.html`〉を再取得し、支払方式〈5,000円支払方式・1,000円支払方式〉、
-  振込手数料〈ゆうちょ銀行一律66円・他行3万円未満495円/3万円以上660円〉、振込日「翌々月15日
-  （金融機関休日は翌営業日）」、入会審査「A8.netによる入会時の審査はございません」を目で原文と
-  照合し一致） |
-| `instagram-two-gates-500-and-10000` | 開けず＝経路遮断（`check_numbers.py`で出典4件
-  〈`help.instagram.com`〉が`URLError`。`curl`でも`CONNECT tunnel failed, response 403`、
-  agent-proxyログも`connect_rejected, HTTP 403`＝許可リスト外のまま。前回〈2026-12-14〉と
-  同じ状態。残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字9個は一致、未照合3個
-  〈$300・$1,200・$6,000〉は記事の計算値で出典に無くて当然） |
-
-🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、「手数料」「収益化」の
-語で検索。「手数料」の言及は前回同様ポイントバックキャンペーンの告知文のみで「ポイントバックは
-noteが負担するため、売上や手数料は通常と変わりません」＝**手数料不変を再確認**。「収益化」の
-言及も収益化ガイドへの案内のみ。料率・規約の改定を示す記載は無し。
-
-`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
-キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝本日は見張りに専念し、新規の源探索は
-していない。在庫の目標は無いため補充はしない。
-
-詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
-`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`www.tiktok.com`・
-`newsroom.tiktok.com`・`commercepick.com`・`tatap.jp`・`stock-sun.com`・`ppc.land`・
-`higgsfield.ai`・`kling.ai`・`prtimes.jp`・`affiliate.rakuten.co.jp`・`www.watch.impress.co.jp`・
-`developers.facebook.com`・`www.dreamnews.jp`・`tunecore.co.jp`(www付き転送先)・`amuse.io`・
-`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`は経路遮断、
-`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定のままで不変。いずれもオーナー操作が
-要る。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断候補も不変で条件未達）は規則どおり維持。
-
-- →保管: 2026-12-29 見張り3本照合・変化0件。`gpts-retirement-check-the-source`・
-  `a8net-minimum-payout-is-5000-not-1000`はOpenAI・A8.netの出典を再照合しいずれも変化なし、
-  `instagram-two-gates-500-and-10000`は前回〈12/14〉と同じ経路遮断のまま未確認。お知らせページ
-  （note）も確認・手数料不変の告知のみで新しい変化なし。⏸2件（ココナラ＝bot判定・Suno配信サービス＝
-  経路遮断7件も不変で条件未達）は規則どおり維持
+- →保管: 2026-12-29 — 見張り: 3本照合・変化0件
 
 ### 2026-12-30 — 見張り: 3本照合・変化0件
 
