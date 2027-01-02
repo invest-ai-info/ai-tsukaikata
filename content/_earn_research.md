@@ -1598,3 +1598,58 @@ help-note.com・help.x.com）が不通のため「変化なし」とは言い切
   `note-membership-monthly-formula`は出典1/4件（JILPT PDF）のみ取得でき変化なし。note公式
   ブログのお知らせも再確認し変化なし。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断7件も
   不変で条件未達）は規則どおり維持
+
+### 2027-01-02 — 見張り: 3本照合・変化0件
+
+**手順0（⏸の測り直し）。**副業節で`⏸ **いま着手できない**`が付いた項目は2件のまま:
+
+1. **Suno配信サービス**＝経路遮断7件（`www.tunecore.co.jp`・`amuse.io`・`landr.com`・
+   `awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`）を`curl`で
+   再測定。すべて変わらず`CONNECT tunnel failed, response 403`（agent-proxyログも
+   `connect_rejected, HTTP 403`）。`distrokid.com`・`suno.com`はbot判定・到達済みを確認済みのため
+   測り直していない。**「印を消す条件」は未達**のため⏸は維持
+2. **ココナラ出金**（`help.coconala.com`）＝bot判定確定済み（規則により「以後測り直さない」）
+   のため、今日は測定していない
+
+**手順1〜4（見張る記事3本の照合。「最後に照合した日」が最も古い〈2026-12-24〉の
+`udemy-97-or-37-who-brings-the-student`と、次に古い〈2026-12-25〉3本タイの中で表の並び順が
+早い`ai-stock-images-adobe-vs-pixta`・`x-pay-before-you-earn`を選んだ）:**
+
+| slug | 結果 |
+|---|---|
+| `udemy-97-or-37-who-brings-the-student` | 開けず＝経路遮断（`check_numbers.py`で出典3件のうち
+  `support.udemy.com`2件が`URLError`。`curl`で再確認すると`CONNECT tunnel failed, response 403`
+  「no rule or network setting allows this host」＝許可リスト外のまま。前回〈12/24〉と同じ状態。
+  残る1件〈JILPT調査PDF〉のみ取得・照合できる数字11個中8個一致、3個〈3.9%・6.9%・10.8%〉は
+  記事の計算値で出典に無くて当然） |
+| `ai-stock-images-adobe-vs-pixta` | 開けず＝経路遮断（`check_numbers.py`で出典4件のうち
+  `pixta.jp`・`helpx.adobe.com`（3件）が`URLError`。`curl`で再確認すると`CONNECT tunnel failed,
+  response 403`＝許可リスト外のまま。前回〈12/25〉と同じ状態。GitHubのエビデンスミラー1件のみ
+  取得・照合できる数字13個は一致、未照合2個〈$119・$356〉は記事の計算値で出典に無くて当然） |
+| `x-pay-before-you-earn` | 開けず＝bot判定（`check_numbers.py`で出典5件のうち`help.x.com`4件が
+  `HTTPError`。`curl`で確認すると`cf-mitigated: challenge`付き403＝前回〈12/25〉と同じ状態。
+  残る1件〈GitHubのエビデンスミラー〉のみ取得・照合できる数字4個一致、67.8%は記事の計算値） |
+
+🆕 **見張るお知らせページも確認した。**`note.com/info`を`curl`で開き、「手数料」「収益化」の
+語で検索。「手数料」の言及は前回同様ポイントバックキャンペーンの告知文のみで「ポイントバックは
+noteが負担するため、売上や手数料は通常と変わりません」＝**手数料不変を再確認**。「収益化」の
+言及も収益化ガイドへの案内のみ。料率・規約の改定を示す記載は無し。
+
+`_money_watch.md`の表4行（見張る記事3行＋お知らせページ1行）を更新済み。公式の変化は見つからず、
+キューの「### 副業」節への追加は無し。手順1以降（題材探し）＝本日は見張りに専念し、新規の源探索は
+していない。在庫の目標は無いため補充はしない。
+
+詰まったところ＝従来の`pixta.jp`・`helpx.adobe.com`・`help-note.com`・`support.udemy.com`・
+`help.instagram.com`・`work.mercor.com`・`talent.docs.mercor.com`・`www.tiktok.com`・
+`newsroom.tiktok.com`・`commercepick.com`・`tatap.jp`・`stock-sun.com`・`ppc.land`・
+`higgsfield.ai`・`kling.ai`・`prtimes.jp`・`affiliate.rakuten.co.jp`・`www.watch.impress.co.jp`・
+`developers.facebook.com`・`www.dreamnews.jp`・`tunecore.co.jp`(www付き転送先)・`amuse.io`・
+`landr.com`・`awal.com`・`believedigital.com`・`artists.spotify.com`・`theorchard.com`は経路遮断、
+`help.coconala.com`・`help.x.com`・`distrokid.com`はbot判定のままで不変。いずれもオーナー操作が
+要る。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は規則どおり維持
+
+- →保管: 2027-01-02 見張り3本照合・変化0件。`udemy-97-or-37-who-brings-the-student`・
+  `ai-stock-images-adobe-vs-pixta`・`x-pay-before-you-earn`はいずれも出典の中核が不通
+  （経路遮断2本・bot判定1本）のまま前回と同じ状態で変化なし。note公式ブログのお知らせも
+  再確認し変化なし。⏸2件（ココナラ＝bot判定・Suno配信サービス＝経路遮断7件も不変で条件未達）は
+  規則どおり維持
